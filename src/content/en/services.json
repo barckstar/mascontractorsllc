@@ -297,7 +297,72 @@
         "Valleys, dormers, skylights, and complexity"
       ]
     },
-    "faq": [
+    "guide": {
+            "title": "Roof Replacement in Chesterfield & Richmond: What to Know Before You Start",
+            "intro": "A roof is a system, not just shingles: underlayment, waterproofing at the edges and valleys, drip edge, ventilation and flashing all have to work together. Here is what the code, Chesterfield County and the shingle manufacturers say, so you know what to ask before you sign.",
+            "items": [
+                {
+                    "title": "Do you need a permit?",
+                    "text": "Virginia's statewide building code (13VAC5-63-80, Section 108) exempts replacing any amount of roof covering on a one- or two-family home from a permit, unless the home is in an area where the design wind speed is greater than 100 mph, and it exempts replacing up to 256 square feet of roof decking. Replacing 100 square feet or less of roof covering is exempt in all wind zones. Chesterfield County lists re-roofing and shingles among the work that does not need a permit. A permit can still be required in a historic district or a special flood hazard area, for structural repairs, and for removing or disturbing asbestos. Henrico and the City of Richmond may differ, so confirm with them."
+                },
+                {
+                    "title": "No permit does not mean no rules",
+                    "text": "A permit-free re-roof still has to meet the building code: flashing, underlayment, fastening and ventilation included. Since no county inspector checks it, ask your contractor how each of those will be done, in writing."
+                },
+                {
+                    "title": "What goes into a replacement",
+                    "text": "Expect tear-off of the old layers, a check of the decking once it is exposed, new underlayment, a self-adhering waterproof membrane at the eaves and valleys, drip edge, new flashing at chimneys, walls and pipes, and ventilation that matches the attic. Ask each company to list those items with brands, so two estimates compare the same work."
+                },
+                {
+                    "title": "Roofers measure in squares",
+                    "text": "A square is 100 square feet of roof. Owens Corning's technical page for its Duration shingles lists 3 bundles per square, so a quote in squares is talking about area, not about the number of bundles on the truck."
+                },
+                {
+                    "title": "Where the roof meets a wall",
+                    "text": "At a roof-to-sidewall joint, the roof gets step flashing, and where the roof edge ends against the wall a kickout flashing turns water away from the siding. The James Hardie installation document cites the International Residential Code, R905.2.8.3, for that kickout: at least 4 inches high and 4 inches wide. A missing kickout is a common cause of rot inside the wall below."
+                },
+                {
+                    "title": "Winter installs",
+                    "text": "Owens Corning's cold-weather bulletin covers installs at or below 40°F: the self-sealing strips may not activate right away, and shingles may need to be hand-sealed to resist wind lift. Winter roofing is possible, but it should follow that procedure."
+                },
+                {
+                    "title": "Choose color with a sample",
+                    "text": "Owens Corning notes that screens show colors differently and recommends a physical sample. Look at it outdoors, next to your siding and trim, before you decide."
+                },
+                {
+                    "title": "Older roofs: asbestos",
+                    "text": "The U.S. EPA says asbestos may be found in older roofing and siding shingles, and that exposure can happen when the material is disturbed. Removing or disturbing asbestos needs a permit under the state code, so we check older roofs before tear-off."
+                }
+            ],
+            "reviewed": "2026-11-28",
+            "references": [
+                {
+                    "name": "Virginia Administrative Code 13VAC5-63-80: Uniform Statewide Building Code, Section 108 (permits and exemptions)",
+                    "url": "https://law.lis.virginia.gov/admincode/title13/agency5/chapter63/section80/"
+                },
+                {
+                    "name": "Chesterfield County: Residential Permits and Inspections Process",
+                    "url": "https://www.chesterfield.gov/4030/Residential-Permits-and-Inspections-Proc"
+                },
+                {
+                    "name": "Owens Corning: Cold Weather Shingle Installation (technical bulletin)",
+                    "url": "https://www.owenscorning.com/dms/10022497"
+                },
+                {
+                    "name": "Owens Corning: Duration shingles, technical characteristics",
+                    "url": "https://www.owenscorning.com/en-us/roofing/shingles/duration"
+                },
+                {
+                    "name": "James Hardie: HardieTrim installation requirements (kickout flashing detail, effective September 2013)",
+                    "url": "https://images.thdstatic.com/catalog/pdfImages/0b/0bce4aa8-3ce7-4b79-81cd-c35984e8441c.pdf"
+                },
+                {
+                    "name": "U.S. EPA: Learn About Asbestos",
+                    "url": "https://www.epa.gov/asbestos/learn-about-asbestos"
+                }
+            ]
+        },
+        "faq": [
       {
         "question": "How do I know if I need a roof repair or full replacement?",
         "answer": "Signs you need a replacement include: shingles older than 20 years, widespread granule loss, sagging decking, or recurring leaks in multiple areas. Localized damage like missing shingles or flashing failure can often be repaired. We offer free roof inspections with a photo report so you have clear, honest information before making a decision."
@@ -308,7 +373,7 @@
       },
       {
         "question": "What roofing materials do you recommend for Virginia's climate?",
-        "answer": "For residential properties, we recommend Class 4 impact-resistant architectural shingles for durability against Virginia hail and wind. They offer a 25–30 year lifespan in Virginia's climate. For flat or low-slope commercial roofs, TPO is our top choice for energy efficiency and longevity."
+        "answer": "For homes, architectural asphalt shingles are the most common choice, and impact-resistant (Class 4) shingles are worth asking about because some insurers offer a discount for them. Metal is another option for homes, and for flat or low-slope roofs we install TPO and EPDM membranes. We help you compare products on your house during the free inspection."
       },
       {
         "question": "Do you handle insurance claims for storm damage?",
@@ -316,7 +381,7 @@
       },
       {
         "question": "How long does a roof last in Virginia?",
-        "answer": "In Virginia's climate — hot/humid summers, heavy rainfall, and winter freeze-thaw cycles — architectural asphalt shingles typically last 20–30 years, depending on ventilation, installation quality, and shade. Metal roofs commonly last 40–70+ years. 3-tab shingles typically reach 15–20 years. If your roof is over 15 years old, we recommend an annual inspection to catch wear before it becomes an active leak."
+        "answer": "It depends on the material, the ventilation, the installation and how much sun the roof gets. In our experience in the Richmond area, architectural shingles usually last about 20 to 30 years and metal roofs much longer, but read the warranty of the product you choose for its terms. If your roof is over 15 years old, an inspection helps catch wear before it turns into a leak. For more detail, see our guide on how long a roof lasts in Virginia."
       },
       {
         "question": "What's the best time of year to replace a roof in Richmond?",
@@ -358,7 +423,7 @@
       "Ask your insurer whether a Class 4 impact-resistant shingle qualifies for a homeowner's insurance discount before choosing your shingle.",
       "At or below 40°F, follow the manufacturer's cold-weather installation procedure — the self-sealing strips may not activate right away, and shingles may need hand-sealing to resist wind lift.",
       "Clean gutters every spring and fall in Richmond — clogged gutters cause ice dams in January and wood rot at the fascia year-round.",
-      "Replace all pipe boot flashings when re-roofing — they're rubber and fail within 10–15 years, often before the shingles do, and are cheap to swap during a full installation.",
+      "Replace the rubber pipe boots when you re-roof: in our experience they often wear out before the shingles, and they are easy to change while the roof is open.",
       "After any major storm in Virginia, inspect your attic for hail damage — it shows as light spots in the decking and is often invisible from the ground."
     ],
     "safetyGear": [
@@ -622,9 +687,9 @@
     "img": "/gallery/Siding.jpeg",
     "imgAlt": "Hardie board fiber cement siding installation for home exterior in Richmond VA by MAS Contractors",
     "description": "New siding does more than improve your home's appearance — it's your primary defense against Virginia's humidity, wind, and temperature swings. MAS Contractors LLC installs and replaces siding on homes across Richmond, North Chesterfield, and Midlothian with precision that protects your investment for decades.",
-    "description2": "We specialize in James Hardie fiber cement siding, vinyl siding, and LP SmartSide engineered wood — all installed with proper moisture barriers, flashing, and trim work. We're a certified Hardie board installer, which means manufacturer warranty support and verified installation standards.",
+    "description2": "We specialize in James Hardie fiber cement siding, vinyl siding, and LP SmartSide engineered wood — all installed with proper moisture barriers, flashing, and trim work, following each manufacturer's installation instructions.",
     "benefits": [
-      "James Hardie fiber cement siding (certified installer)",
+      "James Hardie fiber cement siding",
       "Vinyl siding installation & replacement",
       "LP SmartSide engineered wood siding",
       "Full moisture barrier & house wrap installation",
@@ -665,7 +730,72 @@
         "Gutter and fascia replacement needs"
       ]
     },
-    "faq": [
+    "guide": {
+            "title": "Siding in Chesterfield & Richmond: What to Know Before You Start",
+            "intro": "Siding is your home's rain jacket. The panels you see are only part of it: what keeps water out is the barrier behind them and the flashing at every window, door and roof line. Here is what the code, the county and the manufacturers say, so you can compare offers on equal terms.",
+            "items": [
+                {
+                    "title": "Do you need a permit?",
+                    "text": "Virginia's statewide building code (13VAC5-63-80, Section 108) exempts replacing any amount of siding on a one- or two-family home from a permit, unless the home is in an area where the design wind speed is greater than 100 mph. The building official may still require a permit in a locally designated historic district or in a special flood hazard area. Chesterfield County lists repairing siding among the work that does not need a permit. Work that touches structure, such as replacing wall framing, or that removes or disturbs asbestos needs a permit. Henrico and the City of Richmond may handle things differently, so confirm with their building departments."
+                },
+                {
+                    "title": "No permit does not mean no rules",
+                    "text": "A permit-free siding job still has to meet the building code, but no county inspector comes to check it. That makes the installation details below, and your contractor's habits, the only quality control your house gets."
+                },
+                {
+                    "title": "Fiber cement: paint deadline and cut edges",
+                    "text": "James Hardie's installation document says its primed products must be painted within 180 days, and unprimed ones within 90 days, with 100% acrylic paint, and that every cut edge must be caulked, painted or primed. Ask who is responsible for that paint schedule before the job starts. Pre-finished ColorPlus products skip the painting step."
+                },
+                {
+                    "title": "Vinyl: it moves",
+                    "text": "The Vinyl Siding Institute's installation manual says vinyl can expand and contract 1/2 inch or more over a 12 ft 6 in panel with normal temperature changes. It has to hang loose on its nails, with gaps at openings, and it is not a water barrier on its own: it goes over one."
+                },
+                {
+                    "title": "Where roof meets wall",
+                    "text": "The James Hardie installation document calls the roof-to-sidewall joint one of the most critical flashing details. It asks for step flashing along the roof, a kickout flashing where the roof ends (it cites the International Residential Code, R905.2.8.3: at least 4 inches high and 4 inches wide), and a 1 to 2 inch gap between the siding and the roofing. It also asks for 1 to 2 inches of clearance above decks, paths, steps and driveways, and the clearance to grade that the local code requires."
+                },
+                {
+                    "title": "Silica dust from fiber cement",
+                    "text": "James Hardie says its products contain respirable crystalline silica. Its instructions call for cutting outdoors, with fiber cement shears or a dust-reducing saw connected to a HEPA vacuum, an N-95 or better mask, and no dry sweeping. On our jobs the cutting station stays outside and away from open windows."
+                },
+                {
+                    "title": "Older homes: asbestos",
+                    "text": "The U.S. EPA says asbestos may be found in older siding and roofing shingles, and that exposure can happen when the material is disturbed. If your siding is original on an older home, we check before any cutting or removal, and removing it is permitted, specialized work."
+                },
+                {
+                    "title": "Warranty terms",
+                    "text": "James Hardie lists a 30-year non-prorated warranty on its fiber cement siding and a 15-year finish warranty on ColorPlus products. Vinyl and engineered wood warranties vary by manufacturer and product line, so ask for the brand and product name in writing and read that warranty."
+                }
+            ],
+            "reviewed": "2026-11-28",
+            "references": [
+                {
+                    "name": "Virginia Administrative Code 13VAC5-63-80: Uniform Statewide Building Code, Section 108 (permits and exemptions)",
+                    "url": "https://law.lis.virginia.gov/admincode/title13/agency5/chapter63/section80/"
+                },
+                {
+                    "name": "Chesterfield County: Residential Permits and Inspections Process",
+                    "url": "https://www.chesterfield.gov/4030/Residential-Permits-and-Inspections-Proc"
+                },
+                {
+                    "name": "James Hardie: HardieTrim installation requirements, primed and ColorPlus products (effective September 2013)",
+                    "url": "https://images.thdstatic.com/catalog/pdfImages/0b/0bce4aa8-3ce7-4b79-81cd-c35984e8441c.pdf"
+                },
+                {
+                    "name": "James Hardie: Lifetime Value Siding Products (warranty terms)",
+                    "url": "https://www.jameshardie.com/why-james-hardie/lifetime-value-siding-products/"
+                },
+                {
+                    "name": "Vinyl Siding Institute: Vinyl Siding Installation Manual (2022)",
+                    "url": "https://polymericexteriors.org/wp-content/uploads/2022/10/2022-Vinyl-Siding-Installation-Manual-ENGLISH_100322_LR.pdf"
+                },
+                {
+                    "name": "U.S. EPA: Learn About Asbestos",
+                    "url": "https://www.epa.gov/asbestos/learn-about-asbestos"
+                }
+            ]
+        },
+        "faq": [
       {
         "question": "What's the best siding for homes in Richmond, VA?",
         "answer": "James Hardie fiber cement siding is our top recommendation for Richmond's climate. It resists moisture, insects, fire, and UV fading far better than vinyl or wood, and comes with a 30-year warranty. Vinyl is a more budget-friendly option with low maintenance requirements."
@@ -719,8 +849,8 @@
         "desc": "Cutting James Hardie siding with a standard circular saw generates crystalline silica dust — a serious lung hazard. We use fiber cement shears or score-and-snap methods with appropriate respiratory protection on every Hardie project, no exceptions."
       },
       {
-        "title": "Clearance Requirements for Fiber Cement",
-        "desc": "James Hardie requires a minimum 6-inch clearance from grade and 1-inch clearance from roofing materials. Homes where landscaping has built up against the foundation frequently fail these clearances, requiring grading work before installation begins."
+        "title": "Clearances at Roofs, Decks and Grade",
+        "desc": "James Hardie's installation document asks for a 1 to 2 inch gap between its products and the roofing, and above decks, paths, steps and driveways, plus the clearance to grade that the local code requires. Homes where soil or mulch has built up against the wall often need that corrected before installation begins."
       },
       {
         "title": "Flashing at Every Penetration",
@@ -729,7 +859,7 @@
     ],
     "proTips": [
       "Prime all fiber cement cut ends in the field immediately after cutting — unpainted Hardie edges absorb moisture and swell within one rain season.",
-      "Add rigid foam insulation board under new siding when doing a full exterior replacement — it improves R-value by 3–5 points and pays for itself in energy savings within 5–7 years.",
+      "Ask how the house wrap and window flashing will be done, not just which siding goes on: the water barrier behind the panels is what keeps the wall dry.",
       "Inspect and correct all window and door flashing before new siding goes up. Fixing flashing after siding is installed costs far more than doing it during the siding project.",
       "Hardie board in ColorPlus (factory pre-painted) carries a 15-year finish warranty — the factory finish can save you a full paint job for years.",
       "Check for active wood rot at corners, windows, and the bottom course before installation — every piece of rotted OSB or framing must be replaced before new siding goes on."

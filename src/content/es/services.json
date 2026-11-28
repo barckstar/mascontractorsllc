@@ -297,7 +297,72 @@
         "Limahoyas, buhardillas, tragaluces y complejidad"
       ]
     },
-    "faq": [
+    "guide": {
+            "title": "Cambio de techo en Chesterfield y Richmond: lo que debe saber antes de empezar",
+            "intro": "Un techo es un sistema, no solo tejas: la membrana de base, la impermeabilización en aleros y limahoyas, el borde de goteo, la ventilación y los tapajuntas tienen que funcionar juntos. Esto es lo que dicen el código, el condado de Chesterfield y los fabricantes de tejas, para que sepa qué preguntar antes de firmar.",
+            "items": [
+                {
+                    "title": "¿Necesita permiso?",
+                    "text": "El código de construcción estatal de Virginia (13VAC5-63-80, Sección 108) exime de permiso el reemplazo de cualquier cantidad de cubierta de techo en una vivienda de una o dos familias, salvo que la casa esté en una zona con velocidad de viento de diseño mayor de 100 mph, y también el reemplazo de hasta 256 pies cuadrados de tablero (decking). Cambiar 100 pies cuadrados o menos de cubierta está exento en todas las zonas de viento. El condado de Chesterfield incluye el cambio de techo y de tejas entre los trabajos que no necesitan permiso. Aun así puede pedirse permiso en un distrito histórico o en una zona especial de riesgo de inundación, para reparaciones estructurales y para retirar o alterar asbesto. Henrico y la ciudad de Richmond pueden ser distintos, así que confírmelo con ellos."
+                },
+                {
+                    "title": "Sin permiso no quiere decir sin reglas",
+                    "text": "Un cambio de techo sin permiso igual tiene que cumplir el código de construcción, incluidos los tapajuntas, la membrana de base, la fijación y la ventilación. Como ningún inspector del condado lo revisa, pida a su contratista por escrito cómo se hará cada cosa."
+                },
+                {
+                    "title": "Qué incluye un cambio de techo",
+                    "text": "Cuente con retirar las capas viejas, revisar el tablero cuando queda al descubierto, membrana de base nueva, una membrana impermeable autoadhesiva en aleros y limahoyas, borde de goteo, tapajuntas nuevos en chimeneas, paredes y tubos, y una ventilación adecuada para el ático. Pida a cada empresa que liste esas partidas con marcas, para que dos presupuestos comparen el mismo trabajo."
+                },
+                {
+                    "title": "Los techos se miden en cuadros",
+                    "text": "Un cuadro (square) son 100 pies cuadrados de techo. La página técnica de Owens Corning de sus tejas Duration indica 3 paquetes por cuadro, así que un presupuesto en cuadros habla de superficie, no de cuántos paquetes trae el camión."
+                },
+                {
+                    "title": "Donde el techo toca una pared",
+                    "text": "En la unión entre el techo y una pared lateral se ponen tapajuntas escalonados, y donde el borde del techo termina contra la pared un desviador de agua (kickout) aleja el agua del revestimiento. El documento de instalación de James Hardie cita el International Residential Code, R905.2.8.3, para ese desviador: al menos 4 pulgadas de alto y 4 de ancho. La falta de este desviador es una causa común de podredumbre dentro de la pared de abajo."
+                },
+                {
+                    "title": "Instalar en invierno",
+                    "text": "El boletín de clima frío de Owens Corning trata las instalaciones a 40 °F o menos: las tiras autoadhesivas pueden no activarse enseguida y puede hacer falta sellar las tejas a mano para que resistan el viento. Se puede techar en invierno, pero siguiendo ese procedimiento."
+                },
+                {
+                    "title": "Elija el color con una muestra",
+                    "text": "Owens Corning advierte que las pantallas muestran los colores de forma distinta y recomienda pedir una muestra física. Mírela al aire libre, junto al revestimiento y las molduras, antes de decidir."
+                },
+                {
+                    "title": "Techos antiguos: asbesto",
+                    "text": "La EPA de EE. UU. dice que puede haber asbesto en tejas y revestimientos antiguos, y que la exposición puede ocurrir cuando el material se altera. Retirar o alterar asbesto requiere permiso según el código estatal, por eso revisamos los techos antiguos antes de quitarlos."
+                }
+            ],
+            "reviewed": "2026-11-28",
+            "references": [
+                {
+                    "name": "Código Administrativo de Virginia 13VAC5-63-80: Código de Construcción Uniforme Estatal, Sección 108 (permisos y exenciones)",
+                    "url": "https://law.lis.virginia.gov/admincode/title13/agency5/chapter63/section80/"
+                },
+                {
+                    "name": "Condado de Chesterfield: proceso de permisos e inspecciones residenciales",
+                    "url": "https://www.chesterfield.gov/4030/Residential-Permits-and-Inspections-Proc"
+                },
+                {
+                    "name": "Owens Corning: instalación de tejas en clima frío (boletín técnico)",
+                    "url": "https://www.owenscorning.com/dms/10022497"
+                },
+                {
+                    "name": "Owens Corning: tejas Duration, características técnicas",
+                    "url": "https://www.owenscorning.com/en-us/roofing/shingles/duration"
+                },
+                {
+                    "name": "James Hardie: requisitos de instalación de HardieTrim (detalle del desviador kickout, vigente desde septiembre de 2013)",
+                    "url": "https://images.thdstatic.com/catalog/pdfImages/0b/0bce4aa8-3ce7-4b79-81cd-c35984e8441c.pdf"
+                },
+                {
+                    "name": "EPA de EE. UU.: información sobre el asbesto",
+                    "url": "https://www.epa.gov/asbestos/learn-about-asbestos"
+                }
+            ]
+        },
+        "faq": [
       {
         "question": "¿Cómo sé si mi techo necesita reparación o reemplazo completo?",
         "answer": "Señales de que necesita reemplazo: tejas de más de 20 años, pérdida de gránulos en muchas zonas, cubierta hundida o goteras que se repiten en varios puntos. Los daños localizados, como tejas faltantes o fallas en los tapajuntas, muchas veces se pueden reparar. Ofrecemos inspecciones gratis con informe fotográfico para que decida con información clara y honesta."
@@ -308,7 +373,7 @@
       },
       {
         "question": "¿Qué materiales de techo recomiendan para el clima de Virginia?",
-        "answer": "Para casas recomendamos tejas arquitectónicas resistentes al impacto Clase 4, por su durabilidad frente al granizo y el viento de Virginia. Duran de 25 a 30 años en este clima. Para techos comerciales planos o de poca pendiente, el TPO es nuestra primera opción por su eficiencia energética y su duración."
+        "answer": "Para casas, las tejas asfálticas arquitectónicas son la opción más común, y vale la pena preguntar por las tejas resistentes al impacto (Clase 4), porque algunas aseguradoras dan un descuento por ellas. El metal es otra opción para casas, y en techos planos o de poca pendiente instalamos membranas TPO y EPDM. Le ayudamos a comparar productos para su casa durante la inspección gratis."
       },
       {
         "question": "¿Ayudan con reclamos al seguro por daños de tormenta?",
@@ -316,7 +381,7 @@
       },
       {
         "question": "¿Cuánto dura un techo en Virginia?",
-        "answer": "Con el clima de Virginia (veranos calurosos y húmedos, lluvias intensas y ciclos de congelación y deshielo en invierno), las tejas asfálticas arquitectónicas suelen durar de 20 a 30 años, según la ventilación, la calidad de la instalación y la sombra. Los techos de metal suelen durar de 40 a 70 años o más. Las tejas de tres lengüetas suelen llegar a 15–20 años. Si su techo tiene más de 15 años, recomendamos una inspección anual para detectar el desgaste antes de que se convierta en una gotera activa."
+        "answer": "Depende del material, la ventilación, la instalación y cuánto sol recibe el techo. Según nuestra experiencia en la zona de Richmond, las tejas arquitectónicas suelen durar unos 20 a 30 años y los techos de metal mucho más, pero lea la garantía del producto que elija para conocer sus condiciones. Si su techo tiene más de 15 años, una inspección ayuda a detectar el desgaste antes de que se convierta en una gotera. Para más detalle, vea nuestra guía sobre cuánto dura un techo en Virginia."
       },
       {
         "question": "¿Cuál es la mejor época del año para cambiar el techo en Richmond?",
@@ -358,7 +423,7 @@
       "Pregunte a su aseguradora si una teja resistente al impacto Clase 4 da derecho a un descuento en el seguro de vivienda antes de elegir la teja.",
       "A 40 °F (4 °C) o menos, siga el procedimiento de instalación en clima frío del fabricante: las tiras autosellantes pueden no activarse de inmediato y las tejas pueden necesitar sellado manual para resistir el levantamiento por viento.",
       "Limpie las canaletas cada primavera y cada otoño en Richmond: las canaletas tapadas causan represas de hielo en enero y pudrición de la fascia todo el año.",
-      "Cambie todos los sellos de tubería al poner techo nuevo: son de caucho, fallan a los 10–15 años (muchas veces antes que las tejas) y cambiarlos durante una instalación completa cuesta poco.",
+      "Cambie los sellos de goma de las tuberías al poner techo nuevo: según nuestra experiencia muchas veces se gastan antes que las tejas, y es fácil cambiarlos con el techo abierto.",
       "Después de cualquier tormenta fuerte en Virginia, revise el ático en busca de daños por granizo: se ven como manchas claras en la cubierta y muchas veces no se notan desde el suelo."
     ],
     "safetyGear": [
@@ -622,9 +687,9 @@
     "img": "/gallery/Siding.jpeg",
     "imgAlt": "Instalación de revestimiento de fibrocemento Hardie en el exterior de una casa en Richmond VA por MAS Contractors",
     "description": "Un revestimiento nuevo hace más que mejorar la apariencia de su casa: es su principal defensa contra la humedad, el viento y los cambios de temperatura de Virginia. MAS Contractors LLC instala y reemplaza revestimiento en casas de Richmond, North Chesterfield y Midlothian con una precisión que protege su inversión por décadas.",
-    "description2": "Nos especializamos en revestimiento de fibrocemento James Hardie, revestimiento de vinilo y madera de ingeniería LP SmartSide, siempre instalados con barreras contra la humedad, tapajuntas y molduras correctos. Somos instaladores certificados de Hardie, lo que significa respaldo de la garantía del fabricante y estándares de instalación verificados.",
+    "description2": "Nos especializamos en revestimiento de fibrocemento James Hardie, revestimiento de vinilo y madera de ingeniería LP SmartSide, siempre instalados con barreras contra la humedad, tapajuntas y molduras correctos, siguiendo las instrucciones de instalación de cada fabricante.",
     "benefits": [
-      "Revestimiento de fibrocemento James Hardie (instaladores certificados)",
+      "Revestimiento de fibrocemento James Hardie",
       "Instalación y reemplazo de revestimiento de vinilo",
       "Revestimiento de madera de ingeniería LP SmartSide",
       "Instalación completa de barrera contra la humedad y envoltura",
@@ -665,7 +730,72 @@
         "Reemplazo necesario de canaletas y fascia"
       ]
     },
-    "faq": [
+    "guide": {
+            "title": "Revestimiento en Chesterfield y Richmond: lo que debe saber antes de empezar",
+            "intro": "El revestimiento es el impermeable de su casa. Los paneles que se ven son solo una parte: lo que detiene el agua es la barrera que va detrás y los tapajuntas en cada ventana, puerta y unión con el techo. Esto es lo que dicen el código, el condado y los fabricantes, para que pueda comparar ofertas en igualdad de condiciones.",
+            "items": [
+                {
+                    "title": "¿Necesita permiso?",
+                    "text": "El código de construcción estatal de Virginia (13VAC5-63-80, Sección 108) exime de permiso el reemplazo de cualquier cantidad de revestimiento en una vivienda de una o dos familias, salvo que la casa esté en una zona con velocidad de viento de diseño mayor de 100 mph. El funcionario de construcción puede pedir permiso en un distrito histórico designado por la localidad o en una zona especial de riesgo de inundación. El condado de Chesterfield incluye la reparación de revestimiento entre los trabajos que no necesitan permiso. Los trabajos que tocan la estructura, como cambiar el armazón de una pared, o que retiran o alteran asbesto sí necesitan permiso. Henrico y la ciudad de Richmond pueden manejarlo distinto, así que confírmelo con sus departamentos de construcción."
+                },
+                {
+                    "title": "Sin permiso no quiere decir sin reglas",
+                    "text": "Un trabajo de revestimiento sin permiso igual tiene que cumplir el código de construcción, pero ningún inspector del condado viene a revisarlo. Por eso los detalles de instalación de abajo, y la forma de trabajar de su contratista, son el único control de calidad que tiene su casa."
+                },
+                {
+                    "title": "Fibrocemento: plazo de pintura y bordes cortados",
+                    "text": "El documento de instalación de James Hardie dice que sus productos con imprimación deben pintarse dentro de los 180 días, y los que no la tienen dentro de los 90 días, con pintura 100 % acrílica, y que cada borde cortado debe sellarse, pintarse o imprimarse. Pregunte quién se encarga de ese calendario de pintura antes de empezar. Los productos ColorPlus vienen pintados de fábrica y no necesitan ese paso."
+                },
+                {
+                    "title": "Vinilo: se mueve",
+                    "text": "El manual de instalación del Vinyl Siding Institute dice que el vinilo puede dilatarse y contraerse 1/2 pulgada o más en un panel de 12 pies 6 pulgadas con los cambios normales de temperatura. Tiene que quedar suelto en sus clavos, con holgura en las aberturas, y no es una barrera contra el agua por sí solo: va encima de una."
+                },
+                {
+                    "title": "Donde el techo se une con la pared",
+                    "text": "El documento de instalación de James Hardie dice que la unión entre el techo y la pared es uno de los detalles de tapajuntas más críticos. Pide tapajuntas escalonados a lo largo del techo, un desviador de agua (kickout) donde termina el techo (cita el International Residential Code, R905.2.8.3: al menos 4 pulgadas de alto y 4 de ancho) y una separación de 1 a 2 pulgadas entre el revestimiento y el techo. También pide de 1 a 2 pulgadas de separación sobre decks, caminos, escalones y entradas de auto, y la separación del suelo que exija el código local."
+                },
+                {
+                    "title": "Polvo de sílice del fibrocemento",
+                    "text": "James Hardie dice que sus productos contienen sílice cristalina respirable. Sus instrucciones piden cortar al aire libre, con tijeras para fibrocemento o una sierra que reduzca el polvo conectada a una aspiradora HEPA, una mascarilla N-95 o mejor y sin barrer en seco. En nuestras obras el área de corte queda afuera y lejos de las ventanas abiertas."
+                },
+                {
+                    "title": "Casas antiguas: asbesto",
+                    "text": "La EPA de EE. UU. dice que puede haber asbesto en revestimientos y tejas antiguas, y que la exposición puede ocurrir cuando el material se altera. Si su casa es antigua y el revestimiento es el original, lo revisamos antes de cortar o retirar nada; retirarlo es un trabajo especializado que requiere permiso."
+                },
+                {
+                    "title": "Garantías",
+                    "text": "James Hardie indica una garantía de 30 años no prorrateada para su revestimiento de fibrocemento y una garantía de 15 años para el acabado de los productos ColorPlus. Las garantías del vinilo y de la madera de ingeniería varían según el fabricante y la línea de producto, así que pida por escrito la marca y el nombre del producto y lea esa garantía."
+                }
+            ],
+            "reviewed": "2026-11-28",
+            "references": [
+                {
+                    "name": "Código Administrativo de Virginia 13VAC5-63-80: Código de Construcción Uniforme Estatal, Sección 108 (permisos y exenciones)",
+                    "url": "https://law.lis.virginia.gov/admincode/title13/agency5/chapter63/section80/"
+                },
+                {
+                    "name": "Condado de Chesterfield: proceso de permisos e inspecciones residenciales",
+                    "url": "https://www.chesterfield.gov/4030/Residential-Permits-and-Inspections-Proc"
+                },
+                {
+                    "name": "James Hardie: requisitos de instalación de HardieTrim, productos con imprimación y ColorPlus (vigente desde septiembre de 2013)",
+                    "url": "https://images.thdstatic.com/catalog/pdfImages/0b/0bce4aa8-3ce7-4b79-81cd-c35984e8441c.pdf"
+                },
+                {
+                    "name": "James Hardie: Lifetime Value Siding Products (condiciones de garantía)",
+                    "url": "https://www.jameshardie.com/why-james-hardie/lifetime-value-siding-products/"
+                },
+                {
+                    "name": "Vinyl Siding Institute: manual de instalación de revestimiento de vinilo (2022)",
+                    "url": "https://polymericexteriors.org/wp-content/uploads/2022/10/2022-Vinyl-Siding-Installation-Manual-ENGLISH_100322_LR.pdf"
+                },
+                {
+                    "name": "EPA de EE. UU.: información sobre el asbesto",
+                    "url": "https://www.epa.gov/asbestos/learn-about-asbestos"
+                }
+            ]
+        },
+        "faq": [
       {
         "question": "¿Cuál es el mejor revestimiento para casas en Richmond, VA?",
         "answer": "El revestimiento de fibrocemento James Hardie es nuestra primera recomendación para el clima de Richmond. Resiste la humedad, los insectos, el fuego y la decoloración por el sol mucho mejor que el vinilo o la madera, y tiene garantía de 30 años. El vinilo es una opción más económica y de poco mantenimiento."
@@ -719,8 +849,8 @@
         "desc": "Cortar el revestimiento James Hardie con una sierra circular común genera polvo de sílice cristalina, un riesgo serio para los pulmones. En cada proyecto Hardie usamos cizallas para fibrocemento o el método de marcar y quebrar, con protección respiratoria adecuada. Sin excepciones."
       },
       {
-        "title": "Distancias mínimas del fibrocemento",
-        "desc": "James Hardie exige al menos 6 pulgadas de separación del suelo y 1 pulgada de los materiales del techo. En las casas donde el jardín ha subido contra la cimentación, muchas veces no se cumplen esas distancias y hay que nivelar el terreno antes de instalar."
+        "title": "Separación del techo, los decks y el suelo",
+        "desc": "El documento de instalación de James Hardie pide una separación de 1 a 2 pulgadas entre sus productos y el techo, y sobre decks, caminos, escalones y entradas de auto, además de la separación del suelo que exija el código local. En las casas donde la tierra o el mantillo han subido contra la pared, muchas veces hay que corregirlo antes de instalar."
       },
       {
         "title": "Tapajuntas en cada abertura",
@@ -729,7 +859,7 @@
     ],
     "proTips": [
       "Selle con imprimante los extremos cortados del fibrocemento justo después de cortarlos: los bordes de Hardie sin pintar absorben humedad y se hinchan en una sola temporada de lluvias.",
-      "Agregue paneles rígidos de espuma aislante bajo el revestimiento cuando cambie todo el exterior: mejoran el valor R de 3 a 5 puntos y se pagan solos con el ahorro de energía en 5 a 7 años.",
+      "Pregunte cómo se harán la envoltura de la casa y los tapajuntas de las ventanas, no solo qué revestimiento se pondrá: la barrera contra el agua detrás de los paneles es lo que mantiene seca la pared.",
       "Inspeccione y corrija todo el sellado de ventanas y puertas antes de colocar el revestimiento nuevo. Corregir el sellado después de instalar el revestimiento cuesta mucho más que hacerlo durante el proyecto.",
       "El Hardie con ColorPlus (pintado de fábrica) tiene una garantía de acabado de 15 años; el acabado de fábrica puede ahorrarle una pintura completa durante años.",
       "Busque pudrición activa en esquinas, ventanas y la hilera inferior antes de instalar: cada pieza de OSB o de estructura podrida debe cambiarse antes de poner el revestimiento nuevo."

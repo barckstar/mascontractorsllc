@@ -11,10 +11,11 @@ import { BiRightArrowAlt } from "react-icons/bi";
 import { useI18n } from "@/i18n/I18nProvider";
 import { EASE, PrimaryCta, GlowCard } from "./ui";
 import CountUp from "./CountUp";
+import { formatDate } from "./BlogContent";
 
 export default function ServicePageContent({ service, services: relatedServices, posts = [] }) {
     const [activeIndex, setActiveIndex] = useState(null);
-    const { t, href } = useI18n();
+    const { t, href, lang } = useI18n();
     const s = t.serviceDetail;
 
     return (
@@ -298,6 +299,53 @@ export default function ServicePageContent({ service, services: relatedServices,
                                 </div>
                             </m.div>
                         </div>
+                    </div>
+                </section>
+            )}
+
+            {/* ── Before you hire: sourced local guide ────────────── */}
+            {service.guide && (
+                <section className="py-24" aria-labelledby="service-guide">
+                    <div className="container mx-auto max-w-5xl px-6 lg:px-16">
+                        <div className="mb-12 text-center">
+                            <span className="text-secondary font-contrax tracking-[0.3em] uppercase text-xs mb-4 block">
+                                {s.guideEyebrow}
+                            </span>
+                            <h2 id="service-guide" className="text-2xl md:text-4xl font-contrax text-white uppercase tracking-wide">
+                                {service.guide.title}
+                            </h2>
+                            <p className="mt-6 text-gray-400 font-body text-lg leading-relaxed max-w-3xl mx-auto">
+                                {service.guide.intro}
+                            </p>
+                        </div>
+                        <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+                            {service.guide.items.map((item) => (
+                                <div key={item.title} className="bg-[#1a1a1a] rounded-2xl p-6 border border-white/5">
+                                    <h3 className="text-white font-contrax text-sm uppercase tracking-wider mb-3">{item.title}</h3>
+                                    <p className="text-gray-400 font-body text-sm leading-relaxed">{item.text}</p>
+                                </div>
+                            ))}
+                        </div>
+                        {service.guide.references?.length > 0 && (
+                            <aside className="mt-12 pt-8 border-t border-white/10" aria-labelledby="service-references">
+                                <h3 id="service-references" className="text-base font-contrax text-white uppercase tracking-wide mb-4">
+                                    {s.references}
+                                </h3>
+                                <ol className="list-decimal pl-6 space-y-2 text-sm text-gray-400 font-body leading-relaxed">
+                                    {service.guide.references.map((ref) => (
+                                        <li key={ref.url}>
+                                            <a href={ref.url} target="_blank" rel="noopener noreferrer" className="underline underline-offset-2 hover:text-secondary break-words">
+                                                {ref.name}
+                                            </a>
+                                        </li>
+                                    ))}
+                                </ol>
+                                <div className="mt-4 space-y-1 text-sm text-gray-500 font-body leading-relaxed">
+                                    {service.guide.reviewed && <p>{s.verifiedOn} {formatDate(service.guide.reviewed, lang)}</p>}
+                                    <p>{s.legalNote}</p>
+                                </div>
+                            </aside>
+                        )}
                     </div>
                 </section>
             )}
