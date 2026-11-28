@@ -10,7 +10,9 @@ export default function GoogleTagManager() {
     return (
         <>
             <Script id="gtm" strategy="afterInteractive">
-                {`window.dataLayer=window.dataLayer||[];window.dataLayer.push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=document.getElementsByTagName('script')[0],j=document.createElement('script');j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id=${GTM_ID}';f.parentNode.insertBefore(j,f);`}
+                {/* Solo en el dominio real: en localhost y en los previews de Vercel cada
+                    prueba se contaba en GA4 como una visita "Direct". */}
+                {`window.dataLayer=window.dataLayer||[];if(location.hostname==='mascontractors.com'){window.dataLayer.push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=document.getElementsByTagName('script')[0],j=document.createElement('script');j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id=${GTM_ID}';f.parentNode.insertBefore(j,f);}`}
             </Script>
             <noscript>
                 <iframe
