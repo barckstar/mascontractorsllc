@@ -76,6 +76,18 @@
       {
         "question": "¿Cómo elijo entre encimeras de cuarzo y de granito?",
         "answer": "El cuarzo es un material fabricado, no poroso y que no necesita sellado: es la opción más popular en Richmond para cocinas de mucho uso. El granito es piedra natural con vetas únicas, necesita sellarse una vez al año y resiste un poco mejor el calor. Los dos aumentan el valor de reventa. El precio depende de la losa, el canto y los cortes, así que le llevamos muestras a su casa e incluimos el material exacto en su presupuesto gratis."
+      },
+      {
+        "question": "¿Un contratista de remodelación de cocinas necesita licencia en Virginia?",
+        "answer": "Sí. La ley de Virginia dice que nadie puede realizar ni ofrecer trabajos de contratista en el estado sin licencia de contratista (§ 54.1-1103). La clase depende del tamaño del trabajo: Clase C para un contrato de más de $1,000 y menos de $30,000, Clase B de $30,000 a menos de $150,000, y Clase A desde $150,000, contando también el total anual (§ 54.1-1100). La misma sección exige licencia de maestro de oficio a los contratistas de electricidad, plomería y climatización. Pida el número y la clase de la licencia antes de firmar."
+      },
+      {
+        "question": "¿Podemos seguir viviendo en la casa durante la remodelación de la cocina?",
+        "answer": "Muchas familias lo hacen, pero cuente con polvo y con un tiempo sin cocina. En una casa construida antes de 1978, las prácticas seguras con el plomo de la EPA piden aislar el área de trabajo: sacar o sellar los objetos de la casa, cubrir el piso con plástico, cerrar y sellar las puertas, apagar la calefacción y el aire acondicionado por ductos y tapar las rejillas, y mantener a la familia fuera del área. Pregunte a la empresa cómo va a separar la cocina del resto de la casa, y prepare un rincón provisional para el microondas y la cafetera."
+      },
+      {
+        "question": "¿Se puede poner azulejo nuevo sobre el salpicadero viejo?",
+        "answer": "A veces. El Tile Council of North America explica que colocar azulejo sobre azulejo cerámico existente es algo habitual cuando el grosor de la pared no es un problema y el azulejo viejo está bien adherido. No todos los adhesivos se pegan directamente al azulejo, y a veces hay que lijar o rayar el azulejo viejo, algo que normalmente se decide con una prueba de adherencia. El TCNA advierte además que lijar azulejo puede soltar partículas finas dañinas si se respiran. En una cocina, el grosor extra también debe cuadrar con los tomacorrientes, el marco de la ventana y el borde de la encimera."
       }
     ],
     "keywords": [
@@ -116,7 +128,128 @@
       "Guantes de trabajo",
       "Botas con punta de acero",
       "Protección auditiva (cortadora de azulejo)"
-    ]
+    ],
+    "guide": {
+      "title": "Remodelación de cocina en Chesterfield y Richmond: lo que debe saber antes de empezar",
+      "intro": "Una remodelación de cocina mezcla acabados que no necesitan permiso con cambios de plomería, cableado, gas y paredes que sí lo necesitan. Esto es lo que dicen el código de construcción de Virginia, el condado de Chesterfield y la EPA, para que sepa qué partes de su plan requieren permiso y qué preguntar antes de firmar.",
+      "chapters": [
+        {
+          "title": "Permisos y reglas",
+          "items": [
+            {
+              "title": "Gabinetes, encimeras y pisos",
+              "text": "El código de construcción estatal de Virginia (13VAC5-63-80, Sección 108) incluye entre los trabajos sin permiso instalar o reemplazar gabinetes o molduras, e instalar o reemplazar acabados de piso. El condado de Chesterfield da como ejemplos de trabajo sin permiso instalar o renovar gabinetes y colocar pisos nuevos, como vinilo o madera. Eso cubre buena parte de una renovación de cocina. El trabajo igual tiene que cumplir el código, y aún puede pedirse permiso en una zona especial de riesgo de inundación."
+            },
+            {
+              "title": "Mover el fregadero es trabajo de plomería",
+              "text": "La misma sección considera el reemplazo de aparatos sanitarios una reparación ordinaria solo cuando no se alteran los sistemas de suministro de agua, desagüe y ventilación. El condado de Chesterfield exige permiso de plomería para instalar tubería o aparatos nuevos, para reemplazar tubos de agua o de desagüe y para instalar o reubicar aparatos, con una inspección preliminar (rough-in) cuando la tubería queda oculta en paredes o techos. Cambiar el grifo del mismo fregadero es una cosa; llevar el fregadero a una isla es otra."
+            },
+            {
+              "title": "Paredes, cableado y gas",
+              "text": "El condado de Chesterfield exige permiso de construcción para mover, agregar o quitar una pared o tabique, y para alterar cualquier elemento estructural, como muros de carga, viguetas de piso o vigas. Instalar o reemplazar cableado eléctrico requiere permiso eléctrico, y agregar luces, interruptores o tomacorrientes está en la lista del condado de proyectos eléctricos con inspección preliminar y final. Reemplazar o modificar la tubería de gas requiere permiso de gas. Henrico y la ciudad de Richmond pueden ser distintos, así que confírmelo con ellos."
+            }
+          ]
+        },
+        {
+          "title": "Antes de sacar la cocina vieja",
+          "items": [
+            {
+              "title": "Casas construidas antes de 1978: pintura con plomo",
+              "text": "La regla de Renovación, Reparación y Pintura de la EPA exige que las empresas que alteran pintura con plomo en casas construidas antes de 1978 estén certificadas por la EPA o por el estado y usen renovadores certificados que sigan prácticas de trabajo seguras con el plomo. La EPA indica que una casa anterior a 1978 puede tener pintura con plomo, y que cuanto más antigua, más probable es. Si su casa es de esa época, pida a cada empresa su certificación antes de la demolición."
+            },
+            {
+              "title": "Pisos viejos y asbesto",
+              "text": "La EPA incluye las losetas de vinilo, el respaldo del vinilo en rollo y los adhesivos entre los lugares donde puede haber asbesto, y explica que la exposición puede ocurrir cuando ese material se altera durante reparaciones y remodelaciones. El código de construcción de Virginia exige permiso para retirar o alterar cualquier material con asbesto durante una obra. Si el piso de la cocina tiene capas viejas de vinilo, pregunte cómo va a averiguar la empresa de qué son antes de levantarlas."
+            },
+            {
+              "title": "Lo que van a esconder las paredes",
+              "text": "El condado de Chesterfield programa la inspección eléctrica preliminar con el cableado instalado y antes de colocar aislamiento y paneles de yeso, y las de plomería y gas con la tubería oculta instalada y probada, antes de cerrar las paredes. Cuando se mueve una pared, la inspección del armazón viene después de aprobar esas inspecciones preliminares. Pida por escrito el orden del trabajo, para que no se coloque drywall antes de una inspección."
+            }
+          ]
+        },
+        {
+          "title": "Planificar el trabajo",
+          "img": "/gallery/the_haven1.jpg",
+          "imgAlt": "Renovación de cocina y sala en Richmond, VA, por MAS Contractors",
+          "items": [
+            {
+              "title": "Electrodomésticos: reemplazar o agregar",
+              "text": "El condado de Chesterfield incluye entre los trabajos sin permiso reemplazar parrillas, estufas y cocinas eléctricas, y sus reglas de gas indican que las parrillas, estufas y cocinas no necesitan permiso de gas para reemplazarse. Lo que cambia eso es el trabajo nuevo detrás del aparato: el cableado nuevo requiere permiso eléctrico, y reemplazar o modificar la tubería de gas requiere permiso de gas con inspección preliminar y final. Llevar la estufa a una pared sin conexión significa instalar una nueva."
+            },
+            {
+              "title": "A nombre de quién va el permiso",
+              "text": "Según la Sección 108 del código, el permiso lo puede solicitar el dueño o el contratista, y antes de emitirlo el solicitante debe demostrar que tiene licencia de contratista de Virginia o presentar una declaración escrita de que no la necesita. En una vivienda de una o dos familias, el permiso nombra un agente de gravamen de construcción (mechanics' lien agent) si el solicitante lo pide; si no, dice \"None Designated\" (ninguno designado). Pregunte quién va a solicitar el permiso antes de empezar."
+            },
+            {
+              "title": "Cambios después del permiso",
+              "text": "El condado de Chesterfield advierte que, si hay cambios durante la obra, puede requerirse una enmienda o revisión, y el código permite enmendar una solicitud en cualquier momento antes de terminar el trabajo. Mover una isla o una línea de tomacorrientes cuando ya hay inspecciones programadas puede significar más trámites y otra inspección. Definir la distribución, la lista de electrodomésticos y el plan de iluminación antes de la demolición mantiene el permiso de acuerdo con la obra."
+            }
+          ]
+        }
+      ],
+      "layers": [
+        {
+          "name": "Encimera",
+          "note": "La superficie de trabajo. Se apoya en los gabinetes, que deben quedar nivelados antes.",
+          "kind": "stone"
+        },
+        {
+          "name": "Gabinetes bajos",
+          "note": "Instalar o reemplazar gabinetes no requiere permiso en Virginia.",
+          "kind": "cabinet"
+        },
+        {
+          "name": "Acabado de piso",
+          "note": "No requiere permiso; el vinilo viejo de abajo puede contener asbesto.",
+          "kind": "tile"
+        },
+        {
+          "name": "Subpiso",
+          "note": "Los paneles de madera sobre los que descansan el piso y los gabinetes.",
+          "kind": "osb"
+        },
+        {
+          "name": "Viguetas de piso",
+          "note": "Son estructurales. Modificarlas requiere permiso de construcción.",
+          "kind": "studs"
+        }
+      ],
+      "reviewed": "2026-11-28",
+      "references": [
+        {
+          "name": "Código Administrativo de Virginia 13VAC5-63-80: Código de Construcción Uniforme Estatal, Sección 108 (permisos y exenciones)",
+          "url": "https://law.lis.virginia.gov/admincode/title13/agency5/chapter63/section80/"
+        },
+        {
+          "name": "Condado de Chesterfield: proceso de permisos e inspecciones residenciales",
+          "url": "https://www.chesterfield.gov/4030/Residential-Permits-and-Inspections-Proc"
+        },
+        {
+          "name": "EPA de EE. UU.: reglas del programa de Renovación, Reparación y Pintura con plomo",
+          "url": "https://www.epa.gov/lead/lead-renovation-repair-and-painting-program-rules"
+        },
+        {
+          "name": "EPA de EE. UU.: renovaciones seguras con el plomo para quienes lo hacen ellos mismos",
+          "url": "https://www.epa.gov/lead/renovation-repair-and-painting-program-do-it-yourselfers"
+        },
+        {
+          "name": "EPA de EE. UU.: Información sobre el asbesto",
+          "url": "https://www.epa.gov/asbestos/learn-about-asbestos"
+        },
+        {
+          "name": "Código de Virginia § 54.1-1100: contratistas, definiciones y clases de licencia",
+          "url": "https://law.lis.virginia.gov/vacode/title54.1/chapter11/section54.1-1100/"
+        },
+        {
+          "name": "Código de Virginia § 54.1-1103: obligación de tener licencia",
+          "url": "https://law.lis.virginia.gov/vacode/title54.1/chapter11/section54.1-1103/"
+        },
+        {
+          "name": "Tile Council of North America: preguntas frecuentes, azulejo existente",
+          "url": "https://tcnatile.com/resource-center/faq/existing-ceramic-tile/"
+        }
+      ]
+    }
   },
   {
     "slug": "bathroom-remodeling",
@@ -199,6 +332,18 @@
       {
         "question": "¿Remodelan baños principales en Chesterfield y Richmond?",
         "answer": "Sí. Renovar el baño principal es una parte central de nuestro trabajo en baños: duchas de azulejo a medida, tinas de remojo o independientes, tocadores nuevos, piso, iluminación e impermeabilización, todo con un solo equipo. Empezamos con un presupuesto gratis en su casa y cotizamos el alcance que usted elija."
+      },
+      {
+        "question": "¿Pueden convertir mi bañera en una ducha?",
+        "answer": "Sí. Convertir una bañera en ducha es parte de nuestro trabajo en baños. Si necesita permiso depende de la plomería: el código de construcción de Virginia (13VAC5-63-80) exime el reemplazo de aparatos sanitarios cuando no se alteran los sistemas de suministro de agua, desagüe y ventilación, mientras que el condado de Chesterfield exige permiso de plomería para tubería nueva y para instalar o reubicar aparatos. Si hay que mover el desagüe o la válvula de la ducha, cuente con permiso e inspecciones."
+      },
+      {
+        "question": "¿Qué pasa si encuentran moho o daño por agua detrás del azulejo viejo?",
+        "answer": "Paramos y se lo mostramos antes de seguir. La guía de la EPA es arreglar primero el problema del agua, porque el moho que se limpia sin corregir la humedad lo más probable es que vuelva, y secar las áreas mojadas en 24 a 48 horas. La EPA también dice que si el moho cubre más de unos 10 pies cuadrados, o hubo mucho daño por agua, se aplica su guía de remediación para trabajos más grandes."
+      },
+      {
+        "question": "Mi casa es antigua. ¿Puede haber asbesto en el baño?",
+        "answer": "Puede haberlo. La EPA incluye las baldosas de vinilo, el respaldo de los pisos de vinilo en rollo, los adhesivos y la pintura texturizada y los compuestos para resanar paredes y techos entre los lugares donde puede encontrarse asbesto, y dice que la exposición ocurre cuando el material se altera, como en una remodelación. El código de construcción de Virginia exige permiso para retirar o alterar materiales con asbesto, así que en casas antiguas lo revisamos antes de demoler."
       }
     ],
     "keywords": [
@@ -242,7 +387,108 @@
       "Guantes resistentes a químicos",
       "Protección auditiva (cortadora de azulejo)",
       "Botas de trabajo antideslizantes"
-    ]
+    ],
+    "guide": {
+      "title": "Remodelación de baño en Chesterfield y Richmond: lo que debe saber antes de empezar",
+      "intro": "El baño es el cuarto más húmedo de la casa, así que lo más importante es lo que ya no se ve cuando se coloca el azulejo. Esto es lo que dicen el código de construcción de Virginia, el condado de Chesterfield y la EPA, para que sepa qué necesita permiso y qué preguntar antes de firmar.",
+      "chapters": [
+        {
+          "title": "Permisos y reglas",
+          "items": [
+            {
+              "title": "Cambiar aparatos vs. moverlos",
+              "text": "El código de construcción estatal de Virginia (13VAC5-63-80, Sección 108) trata el reemplazo de aparatos sanitarios como una reparación ordinaria que no necesita permiso, siempre que no se alteren los sistemas de suministro de agua, desagüe y ventilación. El condado de Chesterfield exige permiso de plomería para instalar tubería o aparatos nuevos, para reemplazar cualquier tubo de agua o de desagüe y para instalar o reubicar aparatos. Cambiar un inodoro en el mismo lugar es una cosa; mover la ducha o el lavamanos es otra."
+            },
+            {
+              "title": "Lo que no necesita permiso",
+              "text": "La misma sección del código incluye entre los trabajos sin permiso instalar o reemplazar acabados de piso, gabinetes o molduras, y acabados de paredes interiores. El condado de Chesterfield da como ejemplos nuevos revestimientos de piso e instalar o renovar gabinetes. El trabajo igual tiene que cumplir el código, y aún puede pedirse permiso en una zona especial de riesgo de inundación."
+            },
+            {
+              "title": "Cuando un baño necesita más que un plomero",
+              "text": "El condado de Chesterfield exige permiso de construcción para mover, agregar o quitar una pared y para alterar cualquier elemento estructural de la casa, y permiso eléctrico para instalar o reemplazar cableado. Un baño que se agranda hacia el pasillo o recibe circuitos nuevos puede necesitar permisos de construcción, plomería y electricidad a la vez. Henrico y la ciudad de Richmond pueden ser distintos, así que confírmelo con ellos."
+            }
+          ]
+        },
+        {
+          "title": "Qué hay dentro de la pared",
+          "items": [
+            {
+              "title": "Una ducha es un sistema",
+              "text": "El azulejo y la lechada no son lo que impide que el agua llegue a la pared. Debajo van la capa de pegado, una capa impermeable, la placa de base y el armazón. Pida a cada empresa que nombre el producto de cada capa para que dos presupuestos comparen el mismo trabajo."
+            },
+            {
+              "title": "Inspecciones del trabajo oculto",
+              "text": "Las inspecciones de plomería del condado de Chesterfield incluyen una inspección preliminar (rough-in), obligatoria cuando la tubería queda oculta en paredes o techos, que se hace con la tubería instalada y probada y antes de colocar aislamiento y paneles de yeso, y una inspección final con los aparatos instalados y funcionando. El trabajo eléctrico sigue el mismo patrón. Esas inspecciones son la única vez que alguien revisa lo que esconde la pared."
+            }
+          ]
+        },
+        {
+          "title": "Humedad, moho y planificación",
+          "img": "/gallery/Bathroom.jpeg",
+          "imgAlt": "Remodelación de baño con ducha de azulejo en el condado de Chesterfield, VA, por MAS Contractors",
+          "items": [
+            {
+              "title": "Controlar la humedad es controlar el moho",
+              "text": "La EPA afirma que la clave para controlar el moho es controlar la humedad, y que las áreas mojadas deben secarse en 24 a 48 horas para evitar que crezca. Si se limpia el moho pero no se arregla el problema del agua, lo más probable es que vuelva."
+            },
+            {
+              "title": "Ventilación",
+              "text": "Cuando el moho de una ducha reaparece, el consejo de la EPA para el baño es aumentar la ventilación, con un extractor o abriendo una ventana, y limpiar con más frecuencia. Al planificar una remodelación, pregunte hacia dónde sale el aire del extractor y si se va a reemplazar."
+            },
+            {
+              "title": "Planifique el orden del trabajo",
+              "text": "Como la plomería, la electricidad y los cambios de pared tienen cada uno su inspección, el calendario depende de esas inspecciones y no solo de la cuadrilla. Pida la secuencia por escrito: demolición, instalaciones ocultas, inspecciones, paredes e impermeabilización, azulejo, aparatos e inspección final."
+            }
+          ]
+        }
+      ],
+      "layers": [
+        {
+          "name": "Azulejo y lechada",
+          "note": "El acabado que se ve y se toca.",
+          "kind": "tile"
+        },
+        {
+          "name": "Capa de pegado",
+          "note": "Une el azulejo a lo que hay detrás.",
+          "kind": "thinset"
+        },
+        {
+          "name": "Impermeabilización",
+          "note": "La capa que impide que el agua llegue a la pared.",
+          "kind": "membrane"
+        },
+        {
+          "name": "Placa de base",
+          "note": "La base plana y resistente al agua para el azulejo.",
+          "kind": "board"
+        },
+        {
+          "name": "Armazón de la pared",
+          "note": "Los montantes. Moverlos requiere permiso de construcción.",
+          "kind": "studs"
+        }
+      ],
+      "reviewed": "2026-11-28",
+      "references": [
+        {
+          "name": "Código Administrativo de Virginia 13VAC5-63-80: Código de Construcción Uniforme Estatal, Sección 108 (permisos y exenciones)",
+          "url": "https://law.lis.virginia.gov/admincode/title13/agency5/chapter63/section80/"
+        },
+        {
+          "name": "Condado de Chesterfield: proceso de permisos e inspecciones residenciales",
+          "url": "https://www.chesterfield.gov/4030/Residential-Permits-and-Inspections-Proc"
+        },
+        {
+          "name": "EPA de EE. UU.: Guía breve sobre moho, humedad y su hogar",
+          "url": "https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home"
+        },
+        {
+          "name": "EPA de EE. UU.: Información sobre el asbesto",
+          "url": "https://www.epa.gov/asbestos/learn-about-asbestos"
+        }
+      ]
+    }
   },
   {
     "slug": "roofing",
@@ -557,6 +803,18 @@
       {
         "question": "¿Una ampliación sube los impuestos de mi propiedad en Chesterfield?",
         "answer": "Por lo general sí: agregar pies cuadrados terminados normalmente aumenta el valor tasado de su casa, lo que sube los impuestos a la propiedad. El aumento suele ser modesto en relación con el valor agregado. Animamos a nuestros clientes a pedir un cálculo específico a la Oficina de Tasación de Bienes Raíces del condado de Chesterfield antes de empezar."
+      },
+      {
+        "question": "¿A qué distancia del lindero puedo construir una ampliación?",
+        "answer": "Las páginas de permisos de Chesterfield no dan un número único; el retiro depende de su lote, y la guía del condado le pide consultar al Departamento de Planificación los retiros y servidumbres antes de ubicar la ampliación. Luego la solicitud del permiso necesita un plano del terreno con la medida desde el punto más cercano de la ampliación a cada lindero, y el condado indica que no se puede ubicar ninguna estructura en zonas de amortiguamiento, servidumbres o zonas inundables. Revisamos el plano del lote y esos límites antes de dibujar nada. Henrico y la ciudad de Richmond pueden ser distintos, así que confírmelo con ellos."
+      },
+      {
+        "question": "¿Tengo que poner toda mi casa al día con el código si construyo una ampliación?",
+        "answer": "En Chesterfield, no. La guía del condado para casas y ampliaciones lo responde directamente: solo las partes del trabajo cubiertas por el permiso deben construirse según el código vigente. El condado indica que aplica la edición 2021 de los códigos de construcción de Virginia, así que la ampliación se construye e inspecciona según esa edición. Donde la ampliación se une a la casa, por ejemplo aberturas nuevas en un muro existente, ese trabajo también forma parte del permiso."
+      },
+      {
+        "question": "¿Cuándo podemos empezar a usar el espacio nuevo?",
+        "answer": "Según la guía de Chesterfield, en ampliaciones y espacios terminados puede ocupar el área nueva cuando se completan todas las inspecciones finales: las finales eléctrica, de plomería, mecánica y de gas, y después la final de construcción. El Certificado de Ocupación se emite para casas nuevas; para trabajos en una casa que ya lo tiene, el condado emite una Carta de Terminación si se solicita. Pídala al final; es un registro sencillo de que la ampliación fue aprobada."
       }
     ],
     "keywords": [
@@ -599,7 +857,124 @@
       "Protección contra caídas (estructura del segundo piso)",
       "Protección auditiva",
       "Chaleco de alta visibilidad"
-    ]
+    ],
+    "guide": {
+      "title": "Ampliaciones de casas en Chesterfield y Richmond: lo que debe saber antes de empezar",
+      "intro": "Una ampliación es construcción nueva pegada a una casa existente, así que pasa por todo el proceso del condado: plano del terreno, estudio de suelo, revisión de planos y una serie de inspecciones desde la zanja de la zapata hasta la final. Esto es lo que dicen el condado de Chesterfield y la ley de Virginia, para que sepa qué esperar y qué preguntar antes de firmar.",
+      "chapters": [
+        {
+          "title": "Permisos y reglas",
+          "items": [
+            {
+              "title": "Empiece por el terreno, no por el plano",
+              "text": "El condado de Chesterfield incluye construir una ampliación entre los proyectos que necesitan permiso de construcción, y además pueden hacer falta permisos eléctricos, de gas, mecánicos o de plomería. La solicitud lleva un plano del terreno con la distancia desde el punto más cercano de la ampliación a cada lindero, más las zonas de amortiguamiento, servidumbres o zonas inundables del lote, donde el condado indica que no se puede ubicar ninguna estructura. La guía del condado le pide llamar al Departamento de Planificación para conocer los retiros y servidumbres antes de decidir dónde va la ampliación. Henrico y la ciudad de Richmond pueden ser distintos, así que confírmelo con ellos."
+            },
+            {
+              "title": "¿Necesita arquitecto o ingeniero?",
+              "text": "Según el § 54.1-402 del Código de Virginia, los planos de viviendas de una o dos familias de hasta tres pisos no necesitan un arquitecto o ingeniero con licencia, siempre que indiquen el nombre, la dirección y la ocupación de quien los hizo; los sistemas eléctricos y mecánicos quedan fuera de esa exención. La misma ley dice que cualquier diseño único de elementos estructurales de pisos, muros, techos o cimentaciones no está exento. Chesterfield también pide que los muros de dos pisos de altura completa, de más de 12 pies, los diseñe un profesional de diseño registrado, y que las hojas de las cerchas lleven su sello en la inspección."
+            },
+            {
+              "title": "El estudio de suelo",
+              "text": "Los requisitos de suelo y zapatas de Chesterfield (actualizados el 1 de julio de 2022) piden un estudio de suelo hecho por un profesional de diseño registrado en Virginia, entregado con la solicitud del permiso, para toda vivienda nueva y toda ampliación. Las excepciones son las ampliaciones de deck y de porche con malla, las ampliaciones en la zona que el mapa del condado marca con menor probabilidad de suelos expansivos, y los proyectos donde el profesional diseña la zapata en obra durante la excavación y lo documenta. Si el suelo es expansivo, la zapata la debe diseñar ese profesional. Pregunte pronto si su lote está en la parte del mapa con mayor probabilidad."
+            }
+          ]
+        },
+        {
+          "title": "Planos, licencia y papeleo",
+          "items": [
+            {
+              "title": "Lo que el condado revisa en los planos",
+              "text": "Para una ampliación, Chesterfield pide al menos dos juegos de planos de construcción: plano de zapatas y cimentación, planos de pisos y de estructura, plano del techo y de su estructura, cortes estructurales, alzados y un plano que muestre la ampliación respecto a los linderos. Las plantas deben identificar los muros de carga, cada viga y el tamaño y la dirección de las viguetas de piso y de techo, además de las líneas de muros arriostrados con sus cálculos. El condado no revisa planos eléctricos, de plomería ni mecánicos de viviendas; esos trabajos los revisan los inspectores en obra."
+            },
+            {
+              "title": "Compare la clase de licencia con el contrato",
+              "text": "Virginia clasifica a los contratistas según el valor de un solo contrato (§ 54.1-1100): Clase C para más de $1,000 y menos de $30,000, Clase B desde $30,000 hasta menos de $150,000, y Clase A para $150,000 o más. La mayoría de las ampliaciones pasan el límite de la Clase C, así que pida el número y la clase de licencia y búsquela en el sitio del DPOR. El código de construcción estatal (13VAC5-63-80, Sección 108.4) también exige que quien solicita el permiso demuestre esa licencia o presente una declaración de que no está sujeto a ella."
+            },
+            {
+              "title": "Si los planos cambian durante la obra",
+              "text": "Las ampliaciones suelen cambiar cuando se abren las paredes. La guía de Chesterfield distingue dos casos: una enmienda, con costo, cuando el cambio afecta a otros departamentos, como cambiar el tamaño o la huella de la ampliación; y una revisión estructural, sin costo, para cambios como otros materiales estructurales, otra distribución de cuartos o un clóset nuevo. En ambos casos el cambio se aprueba antes de construirlo, y los planos aprobados deben quedarse en la obra para el inspector."
+            }
+          ]
+        },
+        {
+          "title": "Inspecciones, de principio a fin",
+          "img": "/gallery/RoomAddition-FootingTrench.jpeg",
+          "imgAlt": "Zanja de zapata y pilares de bloque para la ampliación de una casa en Richmond, VA, por MAS Contractors",
+          "items": [
+            {
+              "title": "El orden de las inspecciones",
+              "text": "Para espacio habitable adicional, la tabla de Chesterfield incluye las inspecciones de zapata, proyección, cimentación, revestimiento exterior, estructura, aislamiento y final de construcción, más las de losa cuando hay losa. La zapata se inspecciona con la zanja abierta y el refuerzo puesto, antes del concreto; en las ampliaciones la hace el condado. La de estructura va después de aprobar las instalaciones de cada oficio y antes de que el aislamiento o el drywall tapen el trabajo; el aislamiento se revisa antes de cubrirlo. La final de construcción va después de las finales eléctrica, de plomería, mecánica y de gas."
+            },
+            {
+              "title": "Cómo funcionan las inspecciones",
+              "text": "El condado pide que el permiso esté a la vista y que los planos aprobados estén en la obra en cada inspección de construcción. Las inspecciones se pueden programar hasta con cinco días hábiles de anticipación, por teléfono o en línea, con el número de permiso. Si el trabajo no está listo cuando llega el inspector, el condado puede cobrar un cargo por no estar listo, y puede aplicarse un cargo por reinspección a partir de la tercera inspección del mismo tipo. Programar bien mantiene la ampliación en marcha."
+            },
+            {
+              "title": "Antes de excavar: llame al 811",
+              "text": "La guía de ampliaciones de Chesterfield recuerda llamar a Miss Utility (811) antes de excavar. Es un servicio gratuito que marca las líneas subterráneas de las empresas de servicios afiliadas en la zona donde piensa excavar, y la guía dice que hay que avisar al menos 48 horas antes de cualquier excavación. En una ampliación eso va antes de abrir la zanja de la zapata, así que pida a su contratista que le muestre el número de aviso."
+            }
+          ]
+        }
+      ],
+      "layers": [
+        {
+          "name": "Cubierta del techo",
+          "note": "Se une al techo existente con tapajuntas en la junta.",
+          "kind": "shingle"
+        },
+        {
+          "name": "Tableros",
+          "note": "Paneles de muros y techo. La inspección del revestimiento exterior va cuando ya están tableros, tapajuntas, ventanas y puertas.",
+          "kind": "osb"
+        },
+        {
+          "name": "Estructura de muros",
+          "note": "Se inspecciona después de aprobar las instalaciones, antes del aislamiento.",
+          "kind": "studs"
+        },
+        {
+          "name": "Sistema de piso",
+          "note": "El tamaño y la dirección de las viguetas tienen que estar en los planos.",
+          "kind": "osb"
+        },
+        {
+          "name": "Zapata y cimentación",
+          "note": "La primera inspección: zanja abierta y acero puesto, antes del concreto.",
+          "kind": "block"
+        }
+      ],
+      "reviewed": "2026-11-28",
+      "references": [
+        {
+          "name": "Condado de Chesterfield: proceso de permisos e inspecciones residenciales",
+          "url": "https://www.chesterfield.gov/4030/Residential-Permits-and-Inspections-Proc"
+        },
+        {
+          "name": "Condado de Chesterfield: requisitos de proyectos residenciales y presentación de solicitudes",
+          "url": "https://www.chesterfield.gov/4403/Residential-Project-Requirements-and-App"
+        },
+        {
+          "name": "Condado de Chesterfield: requisitos para construir una casa o ampliación, o terminar un espacio (PDF)",
+          "url": "https://www.chesterfield.gov/DocumentCenter/View/1422/Requirements-for-Building-a-House-or-Addition-PDF"
+        },
+        {
+          "name": "Condado de Chesterfield: requisitos de estudio de suelo y diseño de zapatas residenciales (PDF, actualizado el 1 de julio de 2022)",
+          "url": "https://www.chesterfield.gov/DocumentCenter/View/28533"
+        },
+        {
+          "name": "Código de Virginia § 54.1-402: exenciones de licencia de arquitecto e ingeniero",
+          "url": "https://law.lis.virginia.gov/vacode/title54.1/chapter4/section54.1-402/"
+        },
+        {
+          "name": "Código de Virginia § 54.1-1100: clases de licencia de contratista",
+          "url": "https://law.lis.virginia.gov/vacode/title54.1/chapter11/section54.1-1100/"
+        },
+        {
+          "name": "Código Administrativo de Virginia 13VAC5-63-80: Código Uniforme de Construcción del Estado, Sección 108 (permisos)",
+          "url": "https://law.lis.virginia.gov/admincode/title13/agency5/chapter63/section80/"
+        }
+      ]
+    }
   },
   {
     "slug": "decks-porches",
@@ -678,6 +1053,18 @@
       {
         "question": "¿Un deck aumenta el valor de mi casa en Richmond?",
         "answer": "El retorno en la reventa varía según el diseño, los materiales y el barrio, por eso no prometemos un porcentaje. Los decks de composite ofrecen durabilidad y poco mantenimiento, y los compradores del área de Richmond valoran el espacio exterior funcional, sobre todo con la primavera y el otoño suaves de la zona."
+      },
+      {
+        "question": "¿Qué pasa si se construye un deck sin permiso en Chesterfield?",
+        "answer": "El resumen de tarifas residenciales de Chesterfield (1/7/2026–30/6/2027) agrega una tarifa de investigación cuando la obra empieza sin el permiso requerido: la mayor entre el 25 % de la tarifa del permiso o $57, además del propio permiso. Según la ley de Virginia (§ 36-106), infringir el código de construcción es un delito menor que se castiga con una multa de hasta $2,500, y un tribunal puede ordenar que se corrija. Más allá de las sanciones, nadie revisa las zapatas ni la viga de carga, que son las partes que fallan. Nosotros sacamos el permiso antes de empezar."
+      },
+      {
+        "question": "¿Mi deck nuevo puede soportar un jacuzzi?",
+        "answer": "No con un diseño de deck estándar. La guía de decks de Chesterfield está escrita para decks básicos de un solo nivel y sus tablas de armazón suponen una carga viva de 40 libras por pie cuadrado; para un spa o jacuzzi indica buscar a un profesional de diseño registrado. La página de solicitudes de deck del condado pide un diseño sellado por un profesional de diseño registrado que demuestre que el deck aguanta las cargas del jacuzzi. El condado también indica que puede requerirse un permiso eléctrico, según el trabajo. Cuéntenos del jacuzzi en la primera visita, no cuando el deck ya esté construido."
+      },
+      {
+        "question": "¿Se puede unir un deck a una casa de ladrillo o piedra, o a una casa prefabricada?",
+        "answer": "La guía de decks de Chesterfield dice que la viga de carga no puede fijarse sobre ni a través de una chapa de piedra o ladrillo, y que un deck o porche no puede unirse a una casa prefabricada (manufactured home): debe ser independiente, lo que la guía describe como tener al menos dos vigas sobre sus propios postes. Cuando la viga de carga sí se une, la casa necesita una viga perimetral de madera tratada a lo largo de la unión, y la guía tiene un detalle aparte para fijarlo a un muro de cimentación de mampostería. Revisamos qué hay detrás de su revestimiento antes de elegir entre un deck unido o independiente."
       }
     ],
     "keywords": [
@@ -719,7 +1106,119 @@
       "Protección contra caídas (a más de 6 pies)",
       "Protección auditiva",
       "Mascarilla contra polvo (madera tratada a presión)"
-    ]
+    ],
+    "guide": {
+      "title": "Decks y porches en Chesterfield y Richmond: lo que debe saber antes de empezar",
+      "intro": "Un deck es una pequeña estructura sobre la que la gente camina por encima del suelo, y el condado de Chesterfield la trata como tal: planos, permiso e inspecciones. Esto es lo que pide la propia guía de decks del condado, para que pueda comparar constructores en los detalles que de verdad sostienen un deck.",
+      "chapters": [
+        {
+          "title": "Permisos y reglas",
+          "items": [
+            {
+              "title": "En Chesterfield todo deck necesita permiso",
+              "text": "El condado de Chesterfield exige permiso de construcción para construir, reemplazar, ampliar o reparar estructuralmente un deck, esté o no unido a la casa, y para construir un porche, un deck, escalones o una rampa. Reparar o cambiar el piso de un deck o porche y los pasamanos no lo requiere, pero cambiar partes estructurales, postes o barandales de protección sí. Convertir un deck o porche en un cuarto de sol también requiere permiso: la guía del condado dice que un porche cerrado con paredes sólidas para hacer espacio habitable cuenta como ampliación. Henrico y la ciudad de Richmond pueden manejarlo distinto, así que confírmelo con ellos."
+            },
+            {
+              "title": "Qué revisa e inspecciona el condado",
+              "text": "Para un deck, Chesterfield pide un plano del terreno con la distancia del deck a cada lindero y al menos dos copias de los planos de construcción que muestren cómo se une el deck a la casa, el armazón del piso, las zapatas, el armazón del barandal y los balaustres, y el tamaño y la ubicación de los postes. Un deck tiene una inspección de zapatas antes de vaciar el concreto y una inspección final. La guía del condado dice que ambas pueden hacerse en una sola visita si las zapatas son bloques de concreto macizo que quedan a la vista del inspector. Un porche nuevo tiene más inspecciones, entre ellas la del armazón."
+            },
+            {
+              "title": "Dónde puede ir el deck en su terreno",
+              "text": "La guía de decks de Chesterfield indica consultar las distancias mínimas a los linderos del Departamento de Planificación antes de decidir dónde va el deck, y consultar al Departamento de Salud del estado si tiene pozo o sistema séptico, porque limitan qué tan cerca puede estar una estructura. Las zapatas no pueden construirse sobre líneas de servicios ni sobre un campo séptico, y la guía dice que llame a Miss Utility al 811 antes de empezar. En nuestros proyectos, la ubicación se revisa contra el plano del terreno antes de cavar un solo hoyo."
+            }
+          ]
+        },
+        {
+          "title": "Cómo se construye un deck para que aguante",
+          "items": [
+            {
+              "title": "La viga de carga (ledger): donde el deck se une a la casa",
+              "text": "Si el deck va unido a la casa, la guía de Chesterfield pide una viga perimetral de madera tratada a lo largo de toda la unión (no se acepta contrachapado) y una viga de carga de al menos 2x8 de pino del sur tratado. Se fija con tirafondos galvanizados en caliente de 1/2 pulgada, alternados, cuya punta pase por completo el interior de la viga perimetral, o con pernos pasantes, a no menos de 2 pulgadas de los bordes. El tapajuntas tiene que mantener el agua fuera de la viga perimetral y subir al menos 6 pulgadas detrás del revestimiento; no se permite tapajuntas de aluminio brillante. La viga de carga no puede ir sobre ni a través de una chapa de piedra o ladrillo."
+            },
+            {
+              "title": "Zapatas y postes",
+              "text": "La guía del condado dice que cada zapata debe apoyarse en suelo no removido a 18–20 pulgadas bajo el nivel terminado, y que una zapata a menos de 4 pies de la casa debe ir al menos tan profunda como la zapata de la casa. Chesterfield no permite los bloques de deck sobre el suelo, esos bloques de concreto en forma de pirámide que se ponen encima de la tierra. Los postes necesitan al menos 12 pulgadas de relleno alrededor o un conector mecánico a la zapata. Las tablas de armazón de la guía suponen una carga viva de 40 libras por pie cuadrado; por eso cualquier cosa más pesada necesita su propio diseño."
+            },
+            {
+              "title": "Madera y herrajes que funcionan juntos",
+              "text": "La guía de Chesterfield exige madera tratada o composite hecho para decks exteriores, y dice que cada extremo cortado de madera tratada debe recibir un preservante aprobado, como el naftenato de cobre. La madera tratada con borato no puede tocar el suelo. Tornillos, pernos, clavos y soportes deben ser galvanizados en caliente (ASTM A153 o B695, Clase 55), de acero inoxidable o de un recubrimiento aprobado para madera tratada, porque la madera tratada corroe el acero común. Pregúntele a su constructor qué tornillería y soportes lleva el plano."
+            }
+          ]
+        },
+        {
+          "title": "Barandales, escaleras y la superficie terminada",
+          "img": "/gallery/Deck.jpeg",
+          "imgAlt": "Deck de composite con barandal construido en el condado de Chesterfield, VA, por MAS Contractors",
+          "items": [
+            {
+              "title": "Barandales de protección",
+              "text": "La guía de Chesterfield exige barandal de protección donde la superficie para caminar está a más de 30 pulgadas del suelo, medidas a 36 pulgadas del borde del deck. Sus detalles muestran un barandal de al menos 36 pulgadas de alto, balaustres separados como máximo 4 pulgadas y postes del barandal que nunca se rebajan. El barandal tiene que resistir una carga de 200 libras en cualquier dirección; por eso la guía dedica varias páginas a cómo se atornillan y refuerzan los postes en el armazón."
+            },
+            {
+              "title": "Escaleras y pasamanos",
+              "text": "La guía del condado fija las reglas de las escaleras: contrahuellas de no más de 8 1/4 pulgadas y huellas de al menos 9 pulgadas, con no más de 3/8 de pulgada de diferencia entre la mayor y la menor. Las contrahuellas abiertas no pueden dejar huecos de más de 4 pulgadas. Las zancas son de madera tratada de al menos 2x12, tres para una escalera de 36 pulgadas de ancho. Las escaleras con más de tres contrahuellas necesitan pasamanos al menos de un lado, entre 34 y 38 pulgadas sobre el borde del escalón, y el poste de abajo va sobre una zapata de concreto de al menos 12 pulgadas de profundidad."
+            },
+            {
+              "title": "Las tablas del piso y su garantía",
+              "text": "Las tablas de composite traen sus propias reglas de instalación del fabricante para separación, tornillería y distancia entre vigas, y la garantía depende de cumplirlas. Trex, por ejemplo, indica garantías residenciales limitadas para sus tablas y barandales de 25 a 50 años según el producto, y permite registrar la garantía en línea. Pida por escrito la marca y la línea del producto, lea esa garantía y guarde juntos el recibo y el registro."
+            }
+          ]
+        }
+      ],
+      "layers": [
+        {
+          "name": "Tablas del piso",
+          "note": "Las tablas que pisa, de madera o composite.",
+          "kind": "decking"
+        },
+        {
+          "name": "Vigas",
+          "note": "El armazón bajo las tablas, colgado con soportes galvanizados.",
+          "kind": "studs"
+        },
+        {
+          "name": "Tapajuntas de la viga de carga",
+          "note": "Metal que aleja el agua de la casa donde se une el deck.",
+          "kind": "flash"
+        },
+        {
+          "name": "Zapata",
+          "note": "Concreto sobre suelo no removido, inspeccionado antes de vaciarlo.",
+          "kind": "concrete"
+        }
+      ],
+      "reviewed": "2026-11-28",
+      "references": [
+        {
+          "name": "Condado de Chesterfield: proceso de permisos e inspecciones residenciales",
+          "url": "https://www.chesterfield.gov/4030/Residential-Permits-and-Inspections-Proc"
+        },
+        {
+          "name": "Condado de Chesterfield: requisitos de proyectos residenciales y presentación de solicitudes (proyectos de deck)",
+          "url": "https://www.chesterfield.gov/4403/Residential-Project-Requirements-and-App"
+        },
+        {
+          "name": "Condado de Chesterfield: guía de decks, porches, escaleras y rampas (detalles de deck, escaleras y rampas, PDF, hojas del 4/4/24)",
+          "url": "https://www.chesterfield.gov/DocumentCenter/View/1501/Deck-Stair-and-Ramp-Details-PDF"
+        },
+        {
+          "name": "Condado de Chesterfield: proyectos de construcción y estructurales, inspecciones requeridas (PDF)",
+          "url": "https://www.chesterfield.gov/DocumentCenter/View/1678/Building-and-Structural-Projects---Required-Inspections-PDF"
+        },
+        {
+          "name": "Condado de Chesterfield: resumen de tarifas residenciales, 1/7/2026–30/6/2027 (PDF)",
+          "url": "https://www.chesterfield.gov/DocumentCenter/View/424/Residential-Fee-Schedule-PDF"
+        },
+        {
+          "name": "Código de Virginia § 36-106: la infracción es un delito menor; sanción civil",
+          "url": "https://law.lis.virginia.gov/vacode/title36/chapter6/section36-106/"
+        },
+        {
+          "name": "Trex: garantía",
+          "url": "https://www.trex.com/warranty/"
+        }
+      ]
+    }
   },
   {
     "slug": "siding",
@@ -1038,6 +1537,18 @@
       {
         "question": "¿Qué señales indican que necesito ventanas nuevas?",
         "answer": "Las señales principales son: corrientes de aire frío cerca de ventanas cerradas, condensación entre los vidrios (sello fallado), dificultad para abrir o asegurar las ventanas, pudrición o deformación visibles en el marco, facturas de energía notablemente más altas o ruido excesivo del exterior. Las ventanas de un solo vidrio y las de más de 20 años son buenas candidatas para reemplazo aun sin daño visible: pueden rendir menos que los estándares modernos de eficiencia."
+      },
+      {
+        "question": "¿Por qué mis ventanas nuevas tienen condensación?",
+        "answer": "El agua se condensa en la cara interior del vidrio cuando el vidrio está más frío que el punto de rocío del aire húmedo de la casa. ENERGY STAR indica que las ventanas certificadas resisten mejor la condensación, pero aun así pueden tenerla con frío. Sus consejos: asegurarse de que el espacio entre el marco y el hueco quede aislado durante la instalación, elegir cortinas o persianas que dejen circular el aire sobre el vidrio, sacar al exterior la ventilación de la secadora y de los extractores de cocina y baño, y dejar esos extractores encendidos 20 minutos después de cocinar o ducharse. En días calurosos y húmedos también puede formarse condensación por fuera del vidrio, porque el aire acondicionado enfría la cara exterior por debajo del punto de rocío."
+      },
+      {
+        "question": "¿Qué significan los números de la etiqueta NFRC de una ventana?",
+        "answer": "La etiqueta NFRC permite comparar ventanas con las mismas mediciones de prueba. El factor U mide qué tan bien la ventana evita que se escape el calor: cuanto más bajo el número, mejor lo conserva. El coeficiente de ganancia de calor solar (SHGC) mide cuánto calor del sol deja pasar: los números bajos lo frenan y los altos lo dejan entrar. La transmitancia visible indica cuánta luz natural pasa; un número más alto significa más luz. Algunas etiquetas también muestran la infiltración de aire y la resistencia a la condensación. ENERGY STAR fija sus límites de factor U y, cuando corresponde, de SHGC para cada zona climática con estas mismas mediciones."
+      },
+      {
+        "question": "¿Puedo eliminar las corrientes de aire sin cambiar las ventanas?",
+        "answer": "A veces. ENERGY STAR indica que las fugas de aire ocultas alrededor de ventanas, puertas, pasos de cables, luces empotradas, ventilaciones de plomería y accesos al ático pueden sumar un agujero del tamaño de una ventana abierta, y que sellarlas hace la casa más cómoda. También advierte que hasta la mejor ventana puede dejar pasar aire si está mal instalada. Si el aire entra por las rendijas alrededor del marco, sellarlas puede bastar. Si la hoja está deformada o podrida, o el vidrio se empañó entre los paneles, lo normal es que convenga una ventana nueva. En el presupuesto gratis revisamos cuál es su caso."
       }
     ],
     "keywords": [
@@ -1078,7 +1589,132 @@
       "Mascarilla contra polvo (casas anteriores a 1978, riesgo de plomo)",
       "Rodilleras (ventanas bajas)",
       "Protección auditiva"
-    ]
+    ],
+    "guide": {
+      "title": "Reemplazo de ventanas en Chesterfield y Richmond: lo que debe saber antes de empezar",
+      "intro": "Una ventana nueva rinde según cómo quede colocada en la pared: el hueco, la cinta de tapajuntas y el sellado alrededor del marco deciden si se mantiene seca y sin corrientes de aire. Esto es lo que dicen el código de construcción de Virginia, el condado de Chesterfield, la EPA, ENERGY STAR y la guía de instalación de un fabricante de ventanas, para que sepa qué preguntar antes de firmar.",
+      "chapters": [
+        {
+          "title": "Permisos y reglas",
+          "items": [
+            {
+              "title": "¿Necesita permiso?",
+              "text": "El código de construcción estatal de Virginia (13VAC5-63-80, Sección 108) exime de permiso el reemplazo de ventanas por otras de funcionamiento y medidas de abertura similares que no obliguen a modificar el hueco enmarcado existente, en viviendas de una o dos familias. El condado de Chesterfield incluye la instalación o el reemplazo de ventanas, contraventanas incluidas, sin cambios estructurales, entre los trabajos que no necesitan permiso. Agrandar el hueco de una ventana o abrir uno nuevo sí requiere permiso de construcción. En un distrito histórico designado por la localidad o en una zona especial de riesgo de inundación, el funcionario de construcción puede exigir permiso incluso para un reemplazo igual. Henrico y la ciudad de Richmond pueden manejarlo distinto, así que confírmelo con ellos."
+            },
+            {
+              "title": "Sin permiso no quiere decir sin reglas",
+              "text": "El condado de Chesterfield indica que el trabajo exento de permiso igual tiene que cumplir el código. En un cambio de ventana por otra igual, ningún inspector del condado revisa los tapajuntas ni el sellado, así que los pasos de instalación de abajo, y qué tan fielmente su contratista sigue las instrucciones del fabricante, son el único control de calidad que tiene su casa. Pida por escrito la marca y la línea de producto, para poder leer usted mismo la guía de instalación de ese fabricante."
+            },
+            {
+              "title": "Casas construidas antes de 1978: trabajo seguro con plomo",
+              "text": "La EPA indica que cerca de tres cuartas partes de las casas de EE. UU. construidas antes de 1978 todavía tienen algo de pintura con plomo, y que la pintura gastada en superficies que rozan, como los alféizares de las ventanas, puede soltar escamas y polvo peligrosos. Según la regla de Renovación, Reparación y Pintura (RRP) de la EPA, quien cobre por un trabajo que altere la pintura en una casa anterior a 1978 debe trabajar a través de una empresa certificada y con prácticas seguras frente al plomo, y el reemplazo de ventanas siempre está cubierto, sin importar cuánta pintura se toque. ENERGY STAR agrega que el contratista debe entregarle un folleto sobre los riesgos del plomo antes de empezar a cambiar las ventanas. Virginia no tiene un programa propio, así que aquí la regla la aplica la EPA."
+            }
+          ]
+        },
+        {
+          "title": "Cómo se coloca una ventana en la pared",
+          "items": [
+            {
+              "title": "Primero, el hueco",
+              "text": "La guía de instalación de Pella para ventanas con aleta de clavado empieza por el hueco, no por la ventana: confirmar que esté a plomo y a nivel, que la parte de abajo no tenga pendiente hacia el interior de la casa, y medir el ancho y el alto en varios puntos para detectar un dintel o un montante combado. Para ese producto, el hueco debe ser de 3/4 a 1 pulgada más grande que la ventana en ambas medidas. Pella pide corregir cualquier problema del hueco antes de seguir; por eso la pudrición que aparece al sacar la ventana vieja se repara primero."
+            },
+            {
+              "title": "Los tapajuntas llevan un orden",
+              "text": "Los tapajuntas se colocan en capas para que el agua siempre corra por encima de la pieza de abajo, nunca por detrás. En la secuencia de Pella, primero van dos piezas superpuestas de cinta de tapajuntas sobre el alféizar del hueco, subiendo 6 pulgadas por cada lado; luego se coloca y se fija la ventana; después va la cinta sobre las aletas laterales, luego sobre la de arriba, y la solapa de la envoltura de la casa se baja sobre la parte superior. Pella indica no cubrir con cinta la aleta de clavado inferior, para que el agua que se cuele detrás de la ventana pueda salir. Al final, el tapajuntas superior se integra con el revestimiento y la envoltura como exige el código."
+            },
+            {
+              "title": "El sellado por dentro",
+              "text": "El espacio entre el marco de la ventana y la estructura es parte del sellado contra el aire. Pella pide una espuma de poliuretano para ventanas y puertas de baja expansión y baja presión, y dice no usar espumas de alta presión ni de látex. ENERGY STAR incluye aislar ese espacio durante la instalación entre los pasos que reducen el riesgo de condensación en el vidrio. La moldura interior tapa ese sellado para siempre, así que pregunte cómo se hará antes de colocarla."
+            }
+          ]
+        },
+        {
+          "title": "Elegir la ventana",
+          "img": "/gallery/WindowReplacement-Exterior.jpeg",
+          "imgAlt": "Ventanas de guillotina de reemplazo en una casa de ladrillo en North Chesterfield, VA, instaladas por MAS Contractors",
+          "items": [
+            {
+              "title": "Qué significa la etiqueta ENERGY STAR",
+              "text": "Las ventanas con certificación ENERGY STAR las fabrica un socio de ENERGY STAR, se prueban y certifican de forma independiente a través del National Fenestration Rating Council (NFRC) y cumplen criterios de eficiencia de la EPA que cambian según la zona climática. La lista de zonas de ENERGY STAR ubica al condado de Chesterfield, al condado de Henrico y a la ciudad de Richmond en la zona North-Central (centro-norte). Una ventana puede estar certificada para una zona y no para otra, así que busque la etiqueta ENERGY STAR de su zona junto a la etiqueta NFRC en el vidrio, o pídala al hacer el pedido."
+            },
+            {
+              "title": "Hacia dónde mira la ventana",
+              "text": "ENERGY STAR sugiere elegir el vidrio según la orientación. Las ventanas que dan al este y al oeste deben tener un coeficiente de ganancia de calor solar (SHGC) bajo o estar sombreadas, sobre todo las del oeste, porque reciben el sol de verano en la hora más calurosa del día. Las ventanas que dan al norte reciben poco sol directo, así que ahí importa más un factor U bajo que el SHGC. No tiene que poner el mismo vidrio en todos los lados de la casa; pregunte qué opciones de vidrio ofrece la línea de producto que eligió."
+            },
+            {
+              "title": "Instrucciones y garantía",
+              "text": "ENERGY STAR exige que las ventanas certificadas traigan instrucciones de instalación, en la caja o en internet, y advierte que algunos fabricantes anulan la garantía si no se siguen esas instrucciones y que algunas garantías exigen un instalador certificado por el fabricante. Antes de firmar, pida por escrito la marca y la línea de producto, lea esa garantía y pregunte si su instalador cumple sus requisitos."
+            }
+          ]
+        }
+      ],
+      "layers": [
+        {
+          "name": "Ventana nueva",
+          "note": "Hoja y marco, a nivel y a escuadra en el hueco.",
+          "kind": "glass"
+        },
+        {
+          "name": "Cinta de tapajuntas",
+          "note": "Cinta autoadhesiva sobre las aletas: primero abajo, al final arriba.",
+          "kind": "membrane"
+        },
+        {
+          "name": "Envoltura de la casa",
+          "note": "La barrera contra el agua, bajada sobre la aleta superior.",
+          "kind": "wrap"
+        },
+        {
+          "name": "Entablado",
+          "note": "El panel de la pared detrás de la envoltura.",
+          "kind": "osb"
+        },
+        {
+          "name": "Hueco de la ventana",
+          "note": "La estructura alrededor de la ventana, revisada a plomo y a nivel.",
+          "kind": "studs"
+        }
+      ],
+      "reviewed": "2026-11-28",
+      "references": [
+        {
+          "name": "Código Administrativo de Virginia 13VAC5-63-80: Código Uniforme de Construcción del Estado, Sección 108 (permisos y exenciones)",
+          "url": "https://law.lis.virginia.gov/admincode/title13/agency5/chapter63/section80/"
+        },
+        {
+          "name": "Condado de Chesterfield: proceso de permisos e inspecciones residenciales",
+          "url": "https://www.chesterfield.gov/4030/Residential-Permits-and-Inspections-Proc"
+        },
+        {
+          "name": "EPA de EE. UU.: Programa de Renovación, Reparación y Pintura con plomo",
+          "url": "https://www.epa.gov/lead/renovation-repair-and-painting-program"
+        },
+        {
+          "name": "EPA de EE. UU.: Programa de Renovación, Reparación y Pintura para contratistas",
+          "url": "https://www.epa.gov/lead/renovation-repair-and-painting-program-contractors"
+        },
+        {
+          "name": "ENERGY STAR: ventanas, puertas y tragaluces residenciales",
+          "url": "https://www.energystar.gov/products/res_windows_doors_skylights"
+        },
+        {
+          "name": "ENERGY STAR: qué hace que una ventana, puerta o tragaluz sea ENERGY STAR",
+          "url": "https://www.energystar.gov/products/residential_windows_doors_and_skylights/key_product_criteria"
+        },
+        {
+          "name": "ENERGY STAR: buscador de zona climática para ventanas, puertas y tragaluces",
+          "url": "https://www.energystar.gov/products/building_products/residential_windows_doors_and_skylights/climate_zone/search"
+        },
+        {
+          "name": "Pella: instrucciones de instalación de ventanas con aleta de clavado (revisadas el 27 de abril de 2026)",
+          "url": "https://media.pella.com/professional/installation/Nail-Fin_Booklet.pdf"
+        },
+        {
+          "name": "National Fenestration Rating Council: qué indica la etiqueta NFRC",
+          "url": "https://www.nfrc.org/consumers/"
+        }
+      ]
+    }
   },
   {
     "slug": "door-installation",
@@ -1157,6 +1793,18 @@
       {
         "question": "¿Cómo sé si también tengo que cambiar el marco de la puerta?",
         "answer": "Señales de que el marco necesita reemplazo: pudrición visible en las esquinas inferiores (común con la humedad de Virginia), una puerta visiblemente fuera de escuadra o que no cierra bien, luz que se ve alrededor de la puerta cerrada o demasiadas corrientes de aire por los burletes. Revisamos el marco en cada presupuesto: si solo está gastada la hoja, se puede cambiar solo la puerta; si el marco está dañado, cambiarlo completo asegura que la puerta nueva funcione bien por años."
+      },
+      {
+        "question": "¿Quién instala la puerta afecta la garantía?",
+        "answer": "Puede afectarla. La guía de instalación de Pella dice que no seguir sus instrucciones de instalación y mantenimiento puede anular la garantía del producto, y que no proteger la base del hueco bajo un umbral de madera la anula. ENERGY STAR señala que las puertas certificadas deben traer instrucciones de instalación, que algunos fabricantes anulan la garantía si no se siguen y que algunas garantías exigen un instalador certificado por el fabricante. Pida por escrito la marca y la línea de producto, y lea esa garantía antes de hacer el pedido."
+      },
+      {
+        "question": "¿Todavía hay un crédito fiscal federal por una puerta exterior nueva?",
+        "answer": "No para una puerta que se instale ahora. El IRS indica que el crédito por mejoras de eficiencia energética en el hogar (sección 25C), que incluía las puertas exteriores que cumplían los requisitos de ENERGY STAR, se puede reclamar por mejoras hechas hasta el 31 de diciembre de 2025, y que la mano de obra de instalación nunca calificó. Una puerta instalada en 2026 no recibe ese crédito. ENERGY STAR señala que muchas compañías de servicios ofrecen sus propios incentivos por productos certificados, así que consulte con su compañía de luz o de gas antes de hacer el pedido."
+      },
+      {
+        "question": "¿Cómo cuido una puerta exterior nueva?",
+        "answer": "Siga la sección de cuidado de las instrucciones de su puerta. Como ejemplo, la guía de Pella para sus puertas de patio de vinilo con bisagras pide mantener los rieles sin suciedad y los orificios de drenaje (weep holes) abiertos y despejados; limpiar el marco con un limpiador no abrasivo; no usar solventes como el aguarrás mineral, abrasivos ni herramientas para raspar, y no aplicar ninguna película al vidrio, porque podría anular la garantía. Otros materiales y marcas tienen sus propias reglas, así que guarde las instrucciones que vinieron con su puerta."
       }
     ],
     "keywords": [
@@ -1197,7 +1845,128 @@
       "Botas con punta de acero (hojas de puerta pesadas)",
       "Rodilleras",
       "Protección auditiva (taladro)"
-    ]
+    ],
+    "guide": {
+      "title": "Instalación de puertas en Chesterfield y Richmond: lo que debe saber antes de empezar",
+      "intro": "Una puerta exterior tiene que mantenerse a escuadra, abrir sin rozar y no dejar entrar agua por el umbral, la parte más baja y expuesta del hueco. Esto es lo que dicen el código de construcción de Virginia, el condado de Chesterfield, ENERGY STAR, la EPA y la guía de instalación de un fabricante de puertas, para que sepa qué preguntar antes de firmar.",
+      "chapters": [
+        {
+          "title": "Permisos y reglas",
+          "items": [
+            {
+              "title": "¿Necesita permiso?",
+              "text": "El código de construcción estatal de Virginia (13VAC5-63-80, Sección 108) exime de permiso el reemplazo de puertas por otras de funcionamiento y medidas de abertura similares que no obliguen a modificar el hueco enmarcado existente, en viviendas de una o dos familias. Esa exención no cubre las puertas que deben ser resistentes al fuego. El condado de Chesterfield incluye la instalación o el reemplazo de puertas sin cambios estructurales entre los trabajos que no necesitan permiso, y recuerda que el trabajo exento igual tiene que cumplir el código. En una zona especial de riesgo de inundación, el funcionario de construcción puede exigir permiso de todos modos. Henrico y la ciudad de Richmond pueden manejarlo distinto, así que confírmelo con ellos."
+            },
+            {
+              "title": "Huecos más anchos y puertas nuevas",
+              "text": "El condado de Chesterfield exige permiso de construcción para agrandar o abrir el hueco de una puerta, para mover, agregar o quitar una pared y para modificar cualquier elemento estructural, como una pared de carga o una viga. Convertir una ventana en una puerta de patio, o una puerta sencilla en una doble, entra en ese grupo. La ley de Virginia (§ 54.1-402) no exige un arquitecto ni un ingeniero con licencia para preparar los planos de una vivienda de una o dos familias de hasta tres pisos, siempre que los planos lleven el nombre, la dirección y la ocupación de quien los hizo. Con el permiso, el condado igual revisa el proyecto y lo inspecciona."
+            }
+          ]
+        },
+        {
+          "title": "Cómo se instala una puerta",
+          "items": [
+            {
+              "title": "Un hueco a nivel y a escuadra",
+              "text": "La guía de instalación de Pella para sus puertas de patio con bisagras empieza por el hueco: confirmar que esté a plomo y a nivel, y que la parte de abajo esté nivelada, sin pendiente hacia dentro ni hacia fuera. Para esa puerta, el hueco debe ser de 1/2 a 3/4 de pulgada más ancho que el marco y 1/2 pulgada más alto, medido en varios puntos para detectar un dintel o un montante combado, con al menos 1-1/2 pulgadas de bloqueo de madera maciza alrededor. Pella pide corregir cualquier problema del hueco antes de colocar la puerta."
+            },
+            {
+              "title": "Por el umbral entra el agua",
+              "text": "En la secuencia de Pella, primero van sobre la base del hueco dos piezas de cinta de tapajuntas, cada una 12 pulgadas más larga que el ancho del hueco: la primera sale 1 pulgada hacia el exterior y sube 6 pulgadas por cada lado, y la segunda la cubre al menos 1 pulgada. Luego se aplican cordones de sellador a lo largo de la base antes de colocar la puerta. La misma guía da pasos aparte para una bandeja de umbral preformada, con su borde exterior al ras de la cara exterior del hueco, y para puertas sobre losa de concreto. Pregunte qué método usará su instalador."
+            },
+            {
+              "title": "Calzas, tornillos y espuma",
+              "text": "Pella pide una calza detrás de cada bisagra y en cada punto de cierre, para que los herrajes no se flexionen, y tornillos y calzas a no más de 16 pulgadas entre sí, con los últimos a 3 a 6 pulgadas de cada esquina. Luego el espacio entre el marco y la estructura se rellena con espuma para ventanas y puertas de baja expansión y baja presión, nunca de alta presión ni de látex, colocada entre el marco y el hueco y no entre la jamba y la hoja de la puerta."
+            }
+          ]
+        },
+        {
+          "title": "Antes de hacer el pedido",
+          "img": "/gallery/FrontDoorInstall.jpeg",
+          "imgAlt": "Puerta de entrada de fibra de vidrio con vidrio decorativo instalada en Richmond, VA, por MAS Contractors",
+          "items": [
+            {
+              "title": "Lo que hay frente a la puerta importa",
+              "text": "Pella advierte que no todas las puertas ni todos los tipos de umbral están clasificados para resistir el agua, y pide comprobar el producto según el lugar donde irá antes de comprarlo. Cuando la exposición supera lo que la puerta resiste, su guía indica instalarla bajo un alero lo bastante profundo para alcanzar una línea de 45 grados desde el umbral y dar al piso exterior una pendiente de 2 grados hacia fuera, o dejar un escalón hacia abajo. Una puerta sin techo encima que da a un patio plano es el caso más difícil."
+            },
+            {
+              "title": "Cómo califica ENERGY STAR las puertas",
+              "text": "ENERGY STAR trata las puertas distinto que las ventanas. La mayoría de las puertas tienen menos vidrio que una ventana, así que pueden aislar mejor, y sus criterios dependen de cuánto vidrio tienen (el nivel de acristalamiento) y de mediciones certificadas por el National Fenestration Rating Council (NFRC). ENERGY STAR ubica al condado de Chesterfield, al condado de Henrico y a la ciudad de Richmond en su zona climática North-Central (centro-norte), así que pida una puerta certificada para esa zona y revise la etiqueta del modelo exacto que va a comprar."
+            },
+            {
+              "title": "Puertas viejas y pintura con plomo",
+              "text": "La EPA indica que la pintura con plomo gastada en superficies que rozan, como puertas y alféizares de ventanas, puede soltar escamas y polvo peligrosos, y que cerca de tres cuartas partes de las casas de EE. UU. construidas antes de 1978 todavía tienen algo de esa pintura. En general, quien cobre por alterar superficies pintadas en una casa anterior a 1978 debe ser una empresa certificada por la EPA y usar prácticas seguras frente al plomo, y ENERGY STAR indica que el contratista debe entregarle un folleto sobre los riesgos del plomo antes de empezar a cambiar una puerta. La guía de Pella repite la advertencia al retirar puertas viejas."
+            }
+          ]
+        }
+      ],
+      "layers": [
+        {
+          "name": "Puerta y umbral",
+          "note": "Hoja y marco, a nivel y calzados en cada bisagra.",
+          "kind": "door"
+        },
+        {
+          "name": "Cinta de tapajuntas del umbral",
+          "note": "Dos piezas superpuestas que suben por cada lado del hueco.",
+          "kind": "membrane"
+        },
+        {
+          "name": "Envoltura de la casa",
+          "note": "Cortada y doblada hacia el hueco, luego solapada por arriba.",
+          "kind": "wrap"
+        },
+        {
+          "name": "Subpiso",
+          "note": "El panel de piso donde apoya el umbral. Debe estar nivelado.",
+          "kind": "osb"
+        },
+        {
+          "name": "Hueco de la puerta",
+          "note": "Estructura con bloqueo macizo, revisada a plomo y a nivel.",
+          "kind": "studs"
+        }
+      ],
+      "reviewed": "2026-11-28",
+      "references": [
+        {
+          "name": "Código Administrativo de Virginia 13VAC5-63-80: Código Uniforme de Construcción del Estado, Sección 108 (permisos y exenciones)",
+          "url": "https://law.lis.virginia.gov/admincode/title13/agency5/chapter63/section80/"
+        },
+        {
+          "name": "Condado de Chesterfield: proceso de permisos e inspecciones residenciales",
+          "url": "https://www.chesterfield.gov/4030/Residential-Permits-and-Inspections-Proc"
+        },
+        {
+          "name": "Código de Virginia § 54.1-402: exenciones de la licencia de arquitecto e ingeniero",
+          "url": "https://law.lis.virginia.gov/vacode/title54.1/chapter4/section54.1-402/"
+        },
+        {
+          "name": "Pella: instrucciones de instalación de la puerta de patio con bisagras 250 Series (2024)",
+          "url": "https://media.pella.com/professional/installation/GIF-000002948-_V989418.pdf"
+        },
+        {
+          "name": "ENERGY STAR: ventanas, puertas y tragaluces residenciales",
+          "url": "https://www.energystar.gov/products/res_windows_doors_skylights"
+        },
+        {
+          "name": "ENERGY STAR: qué hace que una ventana, puerta o tragaluz sea ENERGY STAR",
+          "url": "https://www.energystar.gov/products/residential_windows_doors_and_skylights/key_product_criteria"
+        },
+        {
+          "name": "ENERGY STAR: buscador de zona climática para ventanas, puertas y tragaluces",
+          "url": "https://www.energystar.gov/products/building_products/residential_windows_doors_and_skylights/climate_zone/search"
+        },
+        {
+          "name": "EPA de EE. UU.: Programa de Renovación, Reparación y Pintura con plomo",
+          "url": "https://www.epa.gov/lead/renovation-repair-and-painting-program"
+        },
+        {
+          "name": "IRS: crédito por mejoras de eficiencia energética en el hogar",
+          "url": "https://www.irs.gov/credits-deductions/energy-efficient-home-improvement-credit"
+        }
+      ]
+    }
   },
   {
     "slug": "trim-carpentry",
@@ -1276,6 +2045,18 @@
       {
         "question": "¿Cuál es la mejor forma de agregar molduras a un cuarto que no tiene?",
         "answer": "Empiece por los rodapiés y los marcos de puerta: es lo que más cambia la vista por cada dólar. Agregue molduras de corona si el techo mide 9 pies o más, y considere tablas y listones o zócalos de madera en comedores, pasillos y entradas. Diseñamos paquetes completos de molduras para un cuarto o toda la casa, con un estilo coherente y a la escala de la altura de sus techos y del carácter de su casa."
+      },
+      {
+        "question": "¿Puedo quitar yo mismo las molduras viejas antes de que empiecen?",
+        "answer": "Puede, pero si su casa es anterior a 1978, lea primero la guía de la EPA. La EPA dice que la regla RRP en general no se aplica a los dueños que trabajan en su propia casa (sí se aplica si alquila parte de ella, tiene allí una guardería o compra casas para renovarlas y venderlas), pero recomienda contratar a un contratista certificado en trabajo seguro con plomo y, si lo hace usted mismo, usar prácticas seguras: plástico en el piso, puertas selladas, la calefacción y el aire de aire forzado apagados y un respirador desechable N-100. Cuéntenos qué quitó, para planear la limpieza y las molduras nuevas."
+      },
+      {
+        "question": "¿Qué diferencia hay entre carpintería de obra gruesa y carpintería de acabado?",
+        "answer": "La carpintería de obra gruesa es el armazón: montantes, vigas y cabios que sostienen la casa y quedan ocultos detrás del drywall. Cuando forma parte de un proyecto con permiso, es lo que revisa la inspección de armazón del condado. La carpintería de acabado es todo lo que se ve y se toca después: rodapiés, marcos de puertas y ventanas, molduras de corona, zócalos de madera, piezas de escalera y muebles empotrados. Se juzga por juntas cerradas, líneas rectas y una superficie lista para pintar. Muchos proyectos necesitan las dos, y hacemos las dos, para que el armazón quede preparado para las molduras que lleva encima."
+      },
+      {
+        "question": "¿Mis molduras exteriores deben ser de madera, fibrocemento o PVC?",
+        "answer": "Cada una trae sus propias reglas del fabricante. Las molduras de fibrocemento de James Hardie deben pintarse con pintura 100 % acrílica en 180 días si tienen imprimante, y no se pueden teñir ni pintar con pintura de aceite. Las molduras de PVC de AZEK resisten la pudrición y la humedad y vienen en blanco; si quiere un color oscuro, AZEK exige una pintura de su lista aprobada para evitar que se deformen. La madera también se puede teñir, algo que James Hardie no permite en sus productos, pero depende de la pintura y del tapajuntas para mantenerse seca. Elija la que elija, pida el documento de instalación del fabricante y guárdelo con su garantía."
       }
     ],
     "keywords": [
@@ -1316,7 +2097,124 @@
       "Mascarilla N95 (polvo de MDF)",
       "Guantes de trabajo",
       "Rodilleras (instalación de rodapiés)"
-    ]
+    ],
+    "guide": {
+      "title": "Carpintería de molduras en Chesterfield y Richmond: lo que debe saber antes de empezar",
+      "intro": "Las molduras son la última capa de un cuarto y lo primero que se nota. Por dentro, las reglas son pocas; por fuera, las molduras son parte de cómo la pared desvía el agua, y en una casa antigua su pintura puede tener plomo. Esto es lo que dicen el código, la EPA y los fabricantes.",
+      "chapters": [
+        {
+          "title": "Permisos y reglas",
+          "items": [
+            {
+              "title": "¿Necesita permiso?",
+              "text": "Por lo general, no. El código de construcción estatal de Virginia (13VAC5-63-80, Sección 108) incluye la instalación o el reemplazo de gabinetes o molduras, y la aplicación de pintura o papel tapiz, entre las reparaciones ordinarias que no necesitan permiso. El condado de Chesterfield también incluye instalar o renovar gabinetes y pintar entre los trabajos sin permiso. La cosa cambia cuando un mueble empotrado obliga a mover, agregar o quitar una pared, o a agrandar el hueco de una puerta o ventana: para eso Chesterfield exige permiso de construcción. Henrico y la ciudad de Richmond pueden manejarlo distinto, así que confírmelo con sus departamentos de construcción."
+            },
+            {
+              "title": "Casas construidas antes de 1978: reglas contra el plomo",
+              "text": "La regla de Renovación, Reparación y Pintura (RRP) de la EPA de EE. UU. dice que quien cobre por un trabajo que altere la pintura en una casa construida antes de 1978 debe estar certificado en prácticas de trabajo seguras con plomo, y la EPA incluye la carpintería entre los oficios cubiertos. Virginia no está en la lista de estados de la EPA que manejan su propio programa, así que aquí se aplica la regla federal. Los trabajos pequeños que alteran 6 pies cuadrados de pintura o menos por cuarto por dentro, o 20 pies cuadrados o menos por fuera, están exentos. Pídale a cualquier contratista la certificación de su empresa antes de quitar molduras viejas."
+            },
+            {
+              "title": "Muebles empotrados dentro de un proyecto con permiso",
+              "text": "Cuando las molduras y los muebles empotrados son parte de una obra que sí necesita permiso, como una ampliación o un sótano terminado, la página de solicitudes de Chesterfield indica no enviar detalles de gabinetes, escaleras ni otros elementos no estructurales, porque los revisores de planos no los revisan. Eso significa que los dibujos que usted aprueba con su contratista son el único plano de esas piezas. Pida por escrito la distribución, las medidas y el acabado de cada mueble empotrado antes de que empiece el trabajo de taller."
+            }
+          ]
+        },
+        {
+          "title": "Molduras exteriores: parte de la barrera contra el agua",
+          "items": [
+            {
+              "title": "Molduras de fibrocemento",
+              "text": "Las instrucciones de HardieTrim de James Hardie describen sus tablas como decorativas y no estructurales, y exigen un respaldo de madera o acero detrás y una barrera contra el agua detrás de la pared. Piden tapajuntas sobre cada moldura horizontal que sobresalga, una separación de 1/8 de pulgada entre el revestimiento y la moldura que luego se sella con masilla, y una separación de 1/4 de pulgada sobre el tapajuntas horizontal que no se sella. Las tablas con imprimante deben pintarse en 180 días con pintura 100 % acrílica, los cortes deben sellarse y la moldura nunca debe quedar en agua estancada."
+            },
+            {
+              "title": "Molduras de PVC",
+              "text": "La ficha técnica de AZEK describe sus molduras como PVC celular hecho para resistir la pudrición y la humedad. Recomienda tornillería de acero inoxidable o galvanizada en caliente, una fijación a menos de 2 pulgadas de cada extremo y cada 16 pulgadas o menos, dos a lo ancho en tablas de hasta 8 pulgadas y tres en las más anchas, pegamento en cada unión de PVC con PVC, y empalmes en bisel pegados en tramos largos como fascias y bandas. Si la pinta de un color oscuro, AZEK indica usar su lista de pinturas aprobadas: la pintura equivocada puede recalentar la tabla y hacer que se deforme o se abombe."
+            },
+            {
+              "title": "Donde la moldura se encuentra con el techo y el suelo",
+              "text": "Las instrucciones de HardieTrim piden de 1 a 2 pulgadas de separación entre el techo y el borde inferior de la moldura, con tapajuntas en la unión del techo con la pared instalado según el fabricante del techo, al menos 1 pulgada entre las tapas de las canaletas y la moldura, y de 1 a 2 pulgadas sobre decks, caminos, escalones y entradas de auto. También indican que el terreno junto a la casa debe tener pendiente hacia afuera, normalmente al menos 6 pulgadas en los primeros 10 pies. La moldura que recibe las salpicaduras es la que falla primero."
+            }
+          ]
+        },
+        {
+          "title": "Dentro de una casa antigua",
+          "img": "/gallery/FinishCarpentryGalery5.png",
+          "imgAlt": "Marcos de puerta y molduras de corona instalados en North Chesterfield, VA, por MAS Contractors",
+          "items": [
+            {
+              "title": "Analizar la pintura vieja",
+              "text": "La EPA dice que la regla RRP no obliga a analizar la pintura, pero que, a menos que haya documentación de que la pintura no tiene plomo, se aplican los requisitos de la regla. El análisis debe hacerlo una persona calificada en cada superficie que se vaya a tocar: un renovador certificado con un kit de prueba reconocido por la EPA, un inspector o evaluador de riesgos de plomo certificado con un instrumento de fluorescencia de rayos X, o muestras de pintura enviadas a un laboratorio reconocido. Si su casa es anterior a 1978 y nadie la ha analizado, planee la obra como si las molduras tuvieran pintura con plomo."
+            },
+            {
+              "title": "Preparar el cuarto",
+              "text": "Los pasos de la EPA para trabajar de forma segura con plomo empiezan antes de arrancar el primer clavo: sacar del cuarto muebles, alfombras, cortinas y objetos de la casa, envolver en plástico lo que no se pueda mover, cubrir el piso con plástico, cerrar y sellar las puertas, apagar la calefacción y el aire acondicionado de aire forzado, tapar las rejillas y cerrar las ventanas. Toma un poco más de tiempo, y es lo que mantiene el polvo de los marcos y rodapiés viejos en un solo cuarto y no en toda la casa."
+            }
+          ]
+        }
+      ],
+      "layers": [
+        {
+          "name": "Moldura",
+          "note": "Fibrocemento, PVC o madera alrededor de huecos y esquinas.",
+          "kind": "board"
+        },
+        {
+          "name": "Tapajuntas",
+          "note": "Metal sobre la moldura horizontal para que el agua escurra y no entre.",
+          "kind": "flash"
+        },
+        {
+          "name": "Envoltura de la casa",
+          "note": "La barrera contra el agua detrás de molduras y revestimiento.",
+          "kind": "wrap"
+        },
+        {
+          "name": "Tablero",
+          "note": "Los paneles de la pared a través de los que se fija la moldura.",
+          "kind": "osb"
+        },
+        {
+          "name": "Montantes",
+          "note": "El respaldo de madera donde debe clavarse la moldura.",
+          "kind": "studs"
+        }
+      ],
+      "reviewed": "2026-11-28",
+      "references": [
+        {
+          "name": "Código Administrativo de Virginia 13VAC5-63-80: Código Uniforme de Construcción del Estado, Sección 108 (permisos y exenciones)",
+          "url": "https://law.lis.virginia.gov/admincode/title13/agency5/chapter63/section80/"
+        },
+        {
+          "name": "Condado de Chesterfield: proceso de permisos e inspecciones residenciales",
+          "url": "https://www.chesterfield.gov/4030/Residential-Permits-and-Inspections-Proc"
+        },
+        {
+          "name": "Condado de Chesterfield: requisitos de proyectos residenciales y presentación de solicitudes",
+          "url": "https://www.chesterfield.gov/4403/Residential-Project-Requirements-and-App"
+        },
+        {
+          "name": "EPA de EE. UU.: programa de Renovación, Reparación y Pintura con plomo",
+          "url": "https://www.epa.gov/lead/lead-renovation-repair-and-painting-program"
+        },
+        {
+          "name": "EPA de EE. UU.: programa de Renovación, Reparación y Pintura, contratistas",
+          "url": "https://www.epa.gov/lead/renovation-repair-and-painting-program-contractors"
+        },
+        {
+          "name": "EPA de EE. UU.: renovaciones seguras con plomo para quienes lo hacen ellos mismos",
+          "url": "https://www.epa.gov/lead/renovation-repair-and-painting-program-do-it-yourselfers"
+        },
+        {
+          "name": "James Hardie: requisitos de instalación de HardieTrim, productos con imprimante y ColorPlus (vigente desde septiembre de 2013)",
+          "url": "https://images.thdstatic.com/catalog/pdfImages/0b/0bce4aa8-3ce7-4b79-81cd-c35984e8441c.pdf"
+        },
+        {
+          "name": "AZEK Exteriors: ficha técnica de AZEK Classic White Trim (08/25)",
+          "url": "https://spec.azek.com/wp-content/uploads/2025/10/AE_TechnicalDataSheet_ClassicTrim_0925.pdf"
+        }
+      ]
+    }
   },
   {
     "slug": "room-additions",
@@ -1395,6 +2293,18 @@
       {
         "question": "¿Una habitación nueva aumenta el valor de mi casa en Richmond?",
         "answer": "Los pies cuadrados terminados generalmente aumentan el valor de tasación en Richmond. Los sunrooms y los cuartos de usos múltiples agregan espacio habitable que los compradores de Richmond buscan activamente, en particular las oficinas en casa desde 2020. El verdadero retorno son años de uso diario a una fracción del costo de mudarse a una casa más grande."
+      },
+      {
+        "question": "¿Puedo convertir mi porche con malla o mi deck en un solarium?",
+        "answer": "Muchas veces sí, pero requiere permiso: la lista de Chesterfield incluye convertir un deck o porche existente en un Florida room (solarium). La tabla de inspecciones del condado incluye una inspección de zapata para los solariums, así que los postes y zapatas que sostenían el porche ahora tienen que cargar muros, ventanas y techo. Primero revisamos la estructura y los apoyos existentes, y si no sirven, planeamos unos nuevos. Si el cuarto tendrá calefacción, cuente también con la inspección de aislamiento."
+      },
+      {
+        "question": "¿Puedo convertir mi ático en dormitorio u oficina?",
+        "answer": "Terminar un ático sin terminar necesita permiso de construcción en Chesterfield. Los planos deben incluir un corte con la estructura nueva y la existente, el aislamiento y la altura de los techos, además del tamaño y la dirección de las viguetas de piso. Ahí es donde muchos áticos se quedan cortos: viguetas pensadas como techo pueden no servir como piso, y la forma del techo limita la altura libre. Revisamos la estructura y dónde iría la escalera antes de que usted se comprometa, y el trabajo se inspecciona en estructura, aislamiento y final."
+      },
+      {
+        "question": "¿Mi sistema actual de calefacción y aire alcanzará para el cuarto nuevo?",
+        "answer": "Depende del sistema, de los ductos y del cuarto, así que hay que revisarlo antes de levantar la estructura. En Chesterfield, agregar tres o más ductos a un sistema de aire forzado o instalar un sistema para una ampliación requiere inspecciones mecánicas de instalación y final, e instalar un equipo nuevo, como una bomba de calor o un aire acondicionado, necesita permiso mecánico. En sótanos y solariums, piense también en la humedad: la EPA de EE. UU. recomienda mantener la humedad interior por debajo del 60 %."
       }
     ],
     "keywords": [
@@ -1437,7 +2347,124 @@
       "Protección contra caídas (trabajo en el ático)",
       "Mascarilla N95 (aislamiento)",
       "Protección auditiva"
-    ]
+    ],
+    "guide": {
+      "title": "Ampliaciones de cuartos en Chesterfield y Richmond: lo que debe saber antes de empezar",
+      "intro": "Ampliar un cuarto casi siempre significa trabajar con lo que la casa ya tiene: un porche convertido en solarium, una pequeña extensión, un ático, un sótano o el espacio sobre el garaje. Cada uno tiene su propio camino de permisos y sus puntos débiles donde el cuarto nuevo se une con la casa, así que esto es lo que dicen el condado de Chesterfield y los documentos del código.",
+      "chapters": [
+        {
+          "title": "Permisos y reglas",
+          "items": [
+            {
+              "title": "Qué proyectos de cuartos necesitan permiso",
+              "text": "La lista del condado de Chesterfield de proyectos que necesitan permiso de construcción incluye convertir un deck o porche existente en un Florida room (solarium), construir una ampliación de la casa, terminar un ático, sótano o cuarto sobre el garaje sin terminar, mover, agregar o quitar una pared, y agrandar o agregar una abertura de puerta o ventana. El código estatal (13VAC5-63-80, Sección 108) también exige permisos para cableado, plomería y trabajos mecánicos nuevos. Henrico y la ciudad de Richmond pueden ser distintos, así que confírmelo con ellos."
+            },
+            {
+              "title": "Tres o cuatro estaciones: se inspeccionan distinto",
+              "text": "La tabla de inspecciones del condado trata de forma distinta los dos tipos de solarium. Uno de tres estaciones (sin calefacción) lleva inspecciones de zapata, proyección, revestimiento exterior, estructura y final de construcción. Uno de cuatro estaciones (con calefacción) suma una inspección de aislamiento, que se hace después de aprobar la estructura y antes de cubrir el aislamiento. Decida pronto si el cuarto tendrá calefacción: cambia los muros, las ventanas, el plan de climatización y las inspecciones."
+            },
+            {
+              "title": "Terminar un ático o sótano: lo que va en los planos",
+              "text": "Para terminar un ático o sótano, Chesterfield pide planos del espacio existente, planos con todas las paredes nuevas, la estructura, los aparatos y el uso de cada cuarto, y un corte que muestre la estructura nueva y la existente, el aislamiento y la altura de los techos. Las plantas deben indicar el tamaño y la dirección de las viguetas de piso y de techo, y cualquier espacio pensado para uso futuro debe quedar marcado. La tabla del condado incluye las inspecciones de estructura, aislamiento y final de construcción para este trabajo, además de las de cada oficio."
+            }
+          ]
+        },
+        {
+          "title": "Donde el cuarto nuevo se une con la casa",
+          "items": [
+            {
+              "title": "La unión con el techo",
+              "text": "Cuando el techo de un solarium o de una extensión llega contra una pared existente, esa junta lleva tapajuntas escalonados, y donde el borde del techo termina contra la pared, un tapajuntas desviador (kickout) aleja el agua del revestimiento. El documento de instalación de James Hardie cita el Código Residencial Internacional, R905.2.8.3, para ese desviador: al menos 4 pulgadas de alto y 4 de ancho. También recomienda poner una membrana autoadhesiva en la pared antes de colocar las molduras."
+            },
+            {
+              "title": "La cimentación bajo una extensión o un porche",
+              "text": "Las reglas de suelo y zapatas de Chesterfield (actualizadas el 1 de julio de 2022) exigen un estudio de suelo para las ampliaciones, con excepciones que incluyen las ampliaciones de deck y de porche con malla, y los lotes en la zona de menor probabilidad del mapa del condado. El condado inspecciona la zapata de una ampliación con la zanja abierta y el acero puesto. Cuando un porche o deck se convierte en solarium, la tabla del condado sigue incluyendo una inspección de zapata, así que los apoyos existentes entran en la revisión; los revisamos antes de planear muros y techo encima."
+            },
+            {
+              "title": "Calefacción, aire y electricidad para el cuarto nuevo",
+              "text": "Chesterfield exige permiso mecánico para instalar equipos mecánicos nuevos, como una bomba de calor o un aire acondicionado, y su tabla pide inspecciones mecánicas de instalación y final cuando se agregan tres o más ductos a un sistema de aire forzado o se instala un sistema para una ampliación. El cableado de una ampliación necesita permiso eléctrico con inspecciones de instalación y final. Esas instalaciones se inspeccionan antes del aislamiento y el drywall, así que el plan de climatización debe estar definido antes de cerrar las paredes."
+            }
+          ]
+        },
+        {
+          "title": "Cuarto por cuarto",
+          "img": "/gallery/CustomRoomAdditions.png",
+          "imgAlt": "Ampliación de un cuarto a medida con exterior igual al de la casa en North Chesterfield, VA, por MAS Contractors",
+          "items": [
+            {
+              "title": "El cuarto sobre el garaje",
+              "text": "Terminar un cuarto sobre el garaje está en la lista de permisos de Chesterfield. Cuando se construye un garaje con espacio habitable, la tabla del condado suma las inspecciones de aislamiento y final de construcción a las inspecciones normales del garaje, y sus requisitos para garajes piden un estudio de suelo para espacios que puedan ser habitables, como un cuarto sobre el garaje, cuando la propiedad está en la cuenca Triásica, la parte del condado con más suelos expansivos. Revíselo antes de diseñar un cuarto extra sobre un garaje nuevo."
+            },
+            {
+              "title": "Sótanos: primero resuelva la humedad",
+              "text": "La guía de la Agencia de Protección Ambiental de EE. UU. (EPA) sobre moho y humedad recomienda mantener la humedad interior por debajo del 60 %, idealmente entre el 30 y el 50 %, asegurarse de que el terreno tenga pendiente hacia afuera de la cimentación y secar los materiales mojados en 24 a 48 horas. Para obra nueva bajo el nivel del suelo, Chesterfield exige una inspección de drenaje e impermeabilización antes de rellenar cuando el piso interior queda más bajo que el terreno exterior. Revisamos la pendiente, las canaletas y las señales de agua antes de planear cualquier acabado."
+            },
+            {
+              "title": "Extensión pequeña o ampliación completa",
+              "text": "Una extensión (bump-out) agranda la huella de un cuarto unos pocos pies, así que en Chesterfield cuenta como construir una ampliación de la casa, con el mismo permiso, planos e inspecciones. Abrir la pared existente hacia el espacio nuevo es trabajo estructural: agrandar una abertura y mover o quitar una pared están en la lista de permisos del condado, y los planos deben identificar los muros de carga y las vigas. Que la huella sea pequeña no quiere decir que el permiso lo sea."
+            }
+          ]
+        }
+      ],
+      "layers": [
+        {
+          "name": "Revestimiento",
+          "note": "Igual al de la casa y separado de la línea del techo.",
+          "kind": "lap"
+        },
+        {
+          "name": "Tapajuntas escalonado y desviador",
+          "note": "Metal que aleja de la pared el agua del techo.",
+          "kind": "flash"
+        },
+        {
+          "name": "Membrana autoadhesiva",
+          "note": "Va en la pared, en la unión con el techo, antes de las molduras.",
+          "kind": "membrane"
+        },
+        {
+          "name": "Barrera de humedad",
+          "note": "La barrera contra el clima detrás del revestimiento.",
+          "kind": "wrap"
+        },
+        {
+          "name": "Tablero del muro",
+          "note": "El muro existente donde se apoya el techo nuevo.",
+          "kind": "osb"
+        }
+      ],
+      "reviewed": "2026-11-28",
+      "references": [
+        {
+          "name": "Condado de Chesterfield: proceso de permisos e inspecciones residenciales",
+          "url": "https://www.chesterfield.gov/4030/Residential-Permits-and-Inspections-Proc"
+        },
+        {
+          "name": "Condado de Chesterfield: requisitos de proyectos residenciales y presentación de solicitudes",
+          "url": "https://www.chesterfield.gov/4403/Residential-Project-Requirements-and-App"
+        },
+        {
+          "name": "Condado de Chesterfield: requisitos de estudio de suelo y diseño de zapatas residenciales (PDF, actualizado el 1 de julio de 2022)",
+          "url": "https://www.chesterfield.gov/DocumentCenter/View/28533"
+        },
+        {
+          "name": "Condado de Chesterfield: requisitos para construir una casa o ampliación, o terminar un espacio (PDF)",
+          "url": "https://www.chesterfield.gov/DocumentCenter/View/1422/Requirements-for-Building-a-House-or-Addition-PDF"
+        },
+        {
+          "name": "Código Administrativo de Virginia 13VAC5-63-80: Código Uniforme de Construcción del Estado, Sección 108 (permisos)",
+          "url": "https://law.lis.virginia.gov/admincode/title13/agency5/chapter63/section80/"
+        },
+        {
+          "name": "James Hardie: requisitos de instalación de HardieTrim (detalle del tapajuntas desviador, vigente desde septiembre de 2013)",
+          "url": "https://images.thdstatic.com/catalog/pdfImages/0b/0bce4aa8-3ce7-4b79-81cd-c35984e8441c.pdf"
+        },
+        {
+          "name": "EPA de EE. UU.: guía breve sobre moho, humedad y su hogar",
+          "url": "https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home"
+        }
+      ]
+    }
   },
   {
     "slug": "tile-work",
@@ -1516,6 +2543,18 @@
       {
         "question": "¿Se puede instalar azulejo sobre azulejo existente?",
         "answer": "En algunos casos sí: si el azulejo existente está bien adherido y nivelado, y la base aguanta el peso y la altura extra. En zonas húmedas como las duchas, normalmente recomendamos demoler todo para revisar y cambiar la impermeabilización: instalar sobre una membrana dañada es la causa más común de fallas en duchas."
+      },
+      {
+        "question": "¿Un instalador de azulejo necesita licencia en Virginia?",
+        "answer": "La ley de Virginia dice que nadie puede realizar ni ofrecer trabajos de contratista sin licencia de contratista (§ 54.1-1103), y la clase depende del valor del trabajo: la Clase C cubre un contrato de más de $1,000 y menos de $30,000, y las Clases B y A van por encima (§ 54.1-1100). Pero la licencia de contratista no mide la habilidad con el azulejo. El Tile Council of North America señala que, en general, a los instaladores de azulejo no se les exigen requisitos mínimos de oficio, y menciona programas como el CTEF Certified Tile Installer y las certificaciones ACT. Pida la licencia, el comprobante de seguro y cualquier certificación del instalador."
+      },
+      {
+        "question": "¿Por qué se agrieta la lechada?",
+        "answer": "El Tile Council of North America enumera las causas más comunes: un piso que flexiona demasiado, lechada mal compactada en la junta (frecuente en paredes y con lechada con arena en juntas de menos de 1/8 de pulgada), lechada mezclada con demasiada agua o aditivo, y lechada que se vuelve a mezclar cuando ya empezó a curar. Que la lechada venga defectuosa es lo menos probable. El TCNA también dice que no se puede poner lechada nueva encima de la vieja: hay que sacar al menos dos tercios de su profundidad. Si el piso flexiona, la lechada nueva volverá a agrietarse, así que primero hay que corregirlo."
+      },
+      {
+        "question": "¿Se puede poner azulejo sobre vinilo u otro piso viejo?",
+        "answer": "A veces. El Tile Council of North America explica que importa toda la base bajo el azulejo, no solo la capa a la que se pega, y que los fabricantes de adhesivo tienen productos especiales para adherirse a superficies específicas. Por ejemplo, para el laminado plástico el TCNA pide que la superficie esté limpia, sin cera y bien adherida, y que el piso de abajo cumpla la regla de rigidez L/360. El vinilo viejo plantea otra pregunta: la EPA incluye las losetas de vinilo, el respaldo del vinilo en rollo y los adhesivos entre las posibles fuentes de asbesto, así que identifíquelo antes de lijarlo o levantarlo."
       }
     ],
     "keywords": [
@@ -1557,6 +2596,163 @@
       "Protección auditiva (cortadora de azulejo)",
       "Guantes resistentes a químicos (adhesivo y lechada)",
       "Botas de trabajo antideslizantes"
-    ]
+    ],
+    "guide": {
+      "title": "Instalación de azulejo en Chesterfield y Richmond: lo que debe saber antes de empezar",
+      "intro": "Un piso o una pared de azulejo es tan bueno como la superficie que tiene debajo, y la mayoría de los problemas empiezan bajo el azulejo. Esto es lo que dicen el código de construcción de Virginia, el condado de Chesterfield, el Tile Council of North America y los fabricantes de materiales de colocación, para que sepa qué preguntar antes de que alguien prepare el mortero.",
+      "chapters": [
+        {
+          "title": "Permisos y reglas",
+          "items": [
+            {
+              "title": "El azulejo nuevo es un acabado",
+              "text": "El código de construcción estatal de Virginia (13VAC5-63-80, Sección 108) incluye entre los trabajos sin permiso instalar o reemplazar acabados de piso, y reemplazar acabados de paredes interiores en viviendas. El condado de Chesterfield da como ejemplo de trabajo sin permiso colocar pisos nuevos. Por eso, cambiar el azulejo de un piso, un salpicadero o una pared normalmente no requiere permiso. El trabajo igual tiene que cumplir el código, y aún puede pedirse permiso en una zona especial de riesgo de inundación."
+            },
+            {
+              "title": "Cuando el trabajo de azulejo necesita permiso",
+              "text": "Lo que hay debajo o detrás del azulejo puede cambiar eso. El condado de Chesterfield exige permiso de plomería para instalar tubería o aparatos nuevos y para instalar o reubicar aparatos, así que mover el desagüe de una ducha es trabajo de plomería. Instalar cableado eléctrico requiere permiso eléctrico, algo importante si un sistema de piso radiante necesita cableado nuevo. Mover o quitar una pared, o reparar viguetas dañadas, requiere permiso de construcción. Henrico y la ciudad de Richmond pueden ser distintos, así que confírmelo con ellos."
+            },
+            {
+              "title": "Pisos viejos y asbesto",
+              "text": "La EPA incluye las losetas de vinilo, el respaldo del vinilo en rollo y los adhesivos entre los lugares donde puede haber asbesto, y explica que las personas pueden exponerse cuando ese material se altera durante reparaciones y remodelaciones. El código de construcción de Virginia exige permiso para retirar o alterar material con asbesto durante una obra. Si el azulejo nuevo va donde hoy hay vinilo viejo, pregunte cómo va a identificar la empresa esas capas antes de rasparlas o pulirlas."
+            }
+          ]
+        },
+        {
+          "title": "Qué hay debajo del azulejo",
+          "items": [
+            {
+              "title": "Lo bastante rígido",
+              "text": "El Tile Council of North America (TCNA) señala L/360 como la rigidez mínima tradicional de un piso: no debe flexionar más que su luz dividida entre 360. Sus mínimos habituales para azulejo sobre madera son viguetas cada 16 pulgadas, un subpiso de 3/4 de pulgada y una base de 1/2 pulgada o una placa de respaldo hecha para azulejo, con las láminas colocadas con el lado largo atravesando las viguetas. El TCNA menciona la flexión excesiva como causa común de lechada agrietada y, en casos graves, de azulejo agrietado."
+            },
+            {
+              "title": "Lo bastante plano",
+              "text": "La norma de instalación ANSI A108.02, citada por Laticrete y la Ceramic Tile Education Foundation, permite que la superficie bajo piezas con todos los lados menores de 15 pulgadas varíe hasta 1/4 de pulgada en 10 pies. Para piezas con al menos un lado de 15 pulgadas o más, el límite es 1/8 de pulgada en 10 pies. Los huecos se rellenan con un compuesto de parcheo o autonivelante, no con más adhesivo: la Fundación explica que el adhesivo grueso se encoge al curar y desnivela el azulejo."
+            },
+            {
+              "title": "Los desniveles tienen un límite",
+              "text": "El desnivel entre piezas (lippage) es la diferencia de altura entre los bordes de azulejos vecinos (ANSI A108.02, Sección 4.3.7). La Ceramic Tile Education Foundation indica que, para un porcelanato de 12 x 24 pulgadas con junta de menos de 1/4 de pulgada, el desnivel permitido es de 1/32 de pulgada, más o menos el grosor de una tarjeta de crédito. El TCNA añade que la curvatura de la pieza, el ancho de la junta, la luz rasante y las superficies pulidas hacen más visible el desnivel, y que una base irregular es una causa frecuente."
+            }
+          ]
+        },
+        {
+          "title": "Elegir el azulejo y mantenerlo firme",
+          "img": "/gallery/TileGalery4.png",
+          "imgAlt": "Piso de azulejo de gran formato instalado en Midlothian, VA, por MAS Contractors",
+          "items": [
+            {
+              "title": "¿De verdad es porcelanato?",
+              "text": "Las normas del sector definen el porcelanato como un azulejo impermeable con absorción de agua de 0.5 % o menos, medida con el ensayo ASTM C373. El TCNA advierte que parte del azulejo que se vende como porcelanato no cumple esa norma; el que lleva el sello de la Porcelain Tile Certification Agency (PTCA) está certificado. El TCNA también indica que el porcelanato suele resistir las heladas, aunque no siempre, y que es más difícil de adherir y de cortar que otros azulejos, así que el instalador debe usar materiales adecuados para él."
+            },
+            {
+              "title": "Juntas de movimiento en bordes y esquinas",
+              "text": "El manual del TCNA recomienda dejar espacio para la dilatación y la contracción en toda instalación de azulejo. En un cuarto pequeño basta una separación en el perímetro, que suele quedar oculta bajo el zócalo o la moldura; en áreas más grandes las juntas quedan a la vista y se ponen más seguidas donde hay humedad o sol directo. Laticrete añade que las juntas de movimiento son obligatorias en cada cambio de plano, como esquinas interiores, medias cañas y el encuentro entre huella y contrahuella de una escalera, y que deben ser flexibles, no de lechada rígida."
+            },
+            {
+              "title": "Contacto completo del mortero",
+              "text": "El TCNA incluye la mala cobertura del adhesivo, el adhesivo puesto en pegotes, el mortero usado después de su tiempo de vida útil y el mortero movido mientras cura entre las razones por las que el azulejo se despega, suena hueco o se agrieta. Para pisos en zonas secas, el TCNA indica que el adhesivo debe cubrir al menos el 80 % del área. Pregunte al instalador cómo revisa la cobertura durante el trabajo y qué adhesivo piden los fabricantes del azulejo y de la membrana."
+            }
+          ]
+        }
+      ],
+      "layers": [
+        {
+          "name": "Azulejo y lechada",
+          "note": "La superficie que se pisa y se ve.",
+          "kind": "tile"
+        },
+        {
+          "name": "Adhesivo (thin-set)",
+          "note": "Pega el azulejo. No sirve para aplanar el piso.",
+          "kind": "thinset"
+        },
+        {
+          "name": "Base o placa de respaldo",
+          "note": "Una capa plana y estable hecha para azulejo.",
+          "kind": "board"
+        },
+        {
+          "name": "Subpiso",
+          "note": "Paneles de madera fijados a las viguetas.",
+          "kind": "osb"
+        },
+        {
+          "name": "Viguetas de piso",
+          "note": "Su rigidez decide si la lechada y el azulejo se agrietan.",
+          "kind": "studs"
+        }
+      ],
+      "reviewed": "2026-11-28",
+      "references": [
+        {
+          "name": "Código Administrativo de Virginia 13VAC5-63-80: Código de Construcción Uniforme Estatal, Sección 108 (permisos y exenciones)",
+          "url": "https://law.lis.virginia.gov/admincode/title13/agency5/chapter63/section80/"
+        },
+        {
+          "name": "Condado de Chesterfield: proceso de permisos e inspecciones residenciales",
+          "url": "https://www.chesterfield.gov/4030/Residential-Permits-and-Inspections-Proc"
+        },
+        {
+          "name": "EPA de EE. UU.: Información sobre el asbesto",
+          "url": "https://www.epa.gov/asbestos/learn-about-asbestos"
+        },
+        {
+          "name": "Tile Council of North America: preguntas frecuentes, flexión",
+          "url": "https://tcnatile.com/resource-center/faq/deflection/"
+        },
+        {
+          "name": "Tile Council of North America: preguntas frecuentes, lechada agrietada o suelta",
+          "url": "https://tcnatile.com/resource-center/faq/cracked-loose-grout/"
+        },
+        {
+          "name": "Tile Council of North America: preguntas frecuentes, desniveles (lippage)",
+          "url": "https://tcnatile.com/resource-center/faq/lippage/"
+        },
+        {
+          "name": "Tile Council of North America: preguntas frecuentes, porcelanato y no porcelanato",
+          "url": "https://tcnatile.com/resource-center/faq/porcelain-vs-non-porcelain/"
+        },
+        {
+          "name": "Tile Council of North America: certificación de porcelanato",
+          "url": "https://tcnatile.com/resource-center/porcelain-tile-certification/"
+        },
+        {
+          "name": "Tile Council of North America: preguntas frecuentes, ubicación de juntas de movimiento",
+          "url": "https://tcnatile.com/resource-center/faq/placement/"
+        },
+        {
+          "name": "Tile Council of North America: preguntas frecuentes, azulejo hueco o suelto",
+          "url": "https://tcnatile.com/resource-center/faq/hollow-loose-tile/"
+        },
+        {
+          "name": "Tile Council of North America: preguntas frecuentes, azulejo sobre otros pisos",
+          "url": "https://tcnatile.com/resource-center/faq/tile-over-other-flooring/"
+        },
+        {
+          "name": "Tile Council of North America: cómo encontrar mano de obra calificada",
+          "url": "https://tcnatile.com/resource-center/how-to-find-qualified-labor/"
+        },
+        {
+          "name": "Laticrete TDS 164: desniveles, causas y prevención",
+          "url": "https://cdn-global.laticrete.com/-/media/project/laticrete-international/shared/files/support-and-downloads/technical-datasheets/tds164.ashx?la=en"
+        },
+        {
+          "name": "Laticrete TDS-1252: por qué se necesitan juntas de movimiento en instalaciones de azulejo y piedra",
+          "url": "https://cdn-global.laticrete.com/-/media/project/laticrete-international/australia/product-documents/tds/tds-1252-0623-why-are-movement-joints-needed-in-tile--stone-installations1.pdf"
+        },
+        {
+          "name": "Ceramic Tile Education Foundation: ¿su piso o pared es lo bastante plano para azulejo de gran formato?",
+          "url": "https://www.ceramictilefoundation.org/blog/floor-or-wall-flat-enough-for-large-format-tile"
+        },
+        {
+          "name": "Código de Virginia § 54.1-1100: contratistas, definiciones y clases de licencia",
+          "url": "https://law.lis.virginia.gov/vacode/title54.1/chapter11/section54.1-1100/"
+        },
+        {
+          "name": "Código de Virginia § 54.1-1103: obligación de tener licencia",
+          "url": "https://law.lis.virginia.gov/vacode/title54.1/chapter11/section54.1-1103/"
+        }
+      ]
+    }
   }
 ]

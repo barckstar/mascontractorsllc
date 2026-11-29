@@ -22,6 +22,16 @@ const SURFACE = {
     flash: "linear-gradient(90deg, #8d969e, #e6eaed 45%, #a1aab1 70%, #e6eaed)",
     osb: "repeating-linear-gradient(32deg, rgba(110,70,25,.35) 0 7px, transparent 7px 15px), repeating-linear-gradient(-28deg, rgba(150,105,45,.3) 0 5px, transparent 5px 19px), #c99b5c",
     studs: "repeating-linear-gradient(90deg, #a87a43 0 16px, transparent 16px 62px)",
+    tile: "repeating-linear-gradient(0deg, #8fa3ad 0 3px, transparent 3px 40px), repeating-linear-gradient(90deg, #8fa3ad 0 3px, transparent 3px 40px), linear-gradient(135deg, #e9eef0, #cfd8dc)",
+    thinset: "repeating-linear-gradient(45deg, rgba(0,0,0,.08) 0 2px, transparent 2px 9px), #b9b3a8",
+    board: "repeating-linear-gradient(0deg, rgba(0,0,0,.07) 0 1px, transparent 1px 7px), linear-gradient(135deg, #9aa09a, #7f857f)",
+    stone: "radial-gradient(circle at 30% 40%, rgba(255,255,255,.18) 0 18%, transparent 19%), repeating-radial-gradient(circle at 70% 30%, rgba(60,60,60,.12) 0 2px, transparent 2px 11px), repeating-linear-gradient(120deg, rgba(255,255,255,.07) 0 3px, transparent 3px 23px), linear-gradient(135deg, #e6e2dc, #b8b2a8)",
+    cabinet: "repeating-linear-gradient(90deg, rgba(40,25,10,.45) 0 3px, transparent 3px 70px), repeating-linear-gradient(0deg, rgba(0,0,0,.05) 0 1px, transparent 1px 9px), linear-gradient(135deg, #f1ede6, #d6cfc3)",
+    block: "repeating-linear-gradient(0deg, #8d8a84 0 2px, transparent 2px 22px), repeating-linear-gradient(90deg, #8d8a84 0 2px, transparent 2px 44px), linear-gradient(135deg, #b9b5ad, #a7a299)",
+    decking: "repeating-linear-gradient(90deg, #8a6a4a 0 22px, #5a4330 22px 25px), linear-gradient(180deg, rgba(255,255,255,.06), rgba(0,0,0,.12))",
+    concrete: "radial-gradient(circle at 20% 30%, rgba(0,0,0,.12) 0 2px, transparent 3px), radial-gradient(circle at 70% 60%, rgba(255,255,255,.10) 0 2px, transparent 3px), radial-gradient(circle at 45% 80%, rgba(0,0,0,.10) 0 1.5px, transparent 2.5px), linear-gradient(180deg, #b8b6b0, #9d9b95)",
+    glass: "linear-gradient(135deg, rgba(255,255,255,0.55) 0%, rgba(255,255,255,0) 35%, rgba(255,255,255,0.25) 55%, rgba(255,255,255,0) 70%), linear-gradient(90deg, #f2f2f2 0 6%, transparent 6% 47%, #f2f2f2 47% 53%, transparent 53% 94%, #f2f2f2 94% 100%), linear-gradient(0deg, #f2f2f2 0 6%, transparent 6% 47%, #f2f2f2 47% 53%, transparent 53% 94%, #f2f2f2 94% 100%), linear-gradient(160deg, #9cc7e0 0%, #6fa3c4 60%, #4f86ab 100%)",
+    door: "linear-gradient(90deg, transparent 0 12%, rgba(0,0,0,0.18) 12% 13%, transparent 13% 87%, rgba(0,0,0,0.18) 87% 88%, transparent 88%), linear-gradient(0deg, transparent 0 10%, rgba(0,0,0,0.18) 10% 11%, transparent 11% 48%, rgba(0,0,0,0.18) 48% 49%, transparent 49% 89%, rgba(0,0,0,0.18) 89% 90%, transparent 90%), repeating-linear-gradient(90deg, rgba(255,255,255,0.06) 0 3px, rgba(0,0,0,0.05) 3px 7px), linear-gradient(180deg, #8a5a33 0%, #6e4526 100%)",
 };
 
 function Slab({ layer, index, count, spread, gap }) {
@@ -98,14 +108,12 @@ export function LayerStack({ layers, hint }) {
 function FloatingPhoto({ src, alt }) {
     return (
         <div className="relative mx-auto mt-10 w-full max-w-md [perspective:1200px]">
-            <m.div
-                animate={{ y: [0, -10, 0] }}
-                transition={{ duration: 6, repeat: Infinity, ease: "easeInOut" }}
-                className="relative aspect-[4/3] overflow-hidden rounded-3xl border border-[#9fe300]/25 shadow-[0_40px_80px_-30px_rgba(0,0,0,0.9)] [transform:rotateY(-10deg)_rotateX(5deg)]"
-            >
-                <Image src={src} alt={alt} fill sizes="(max-width: 768px) 90vw, 420px" className="object-cover" />
-                <div className="absolute inset-0 bg-gradient-to-tr from-[#1e1e1e]/40 via-transparent to-[#9fe300]/10" />
-            </m.div>
+            <div className="guide-float [transform-style:preserve-3d]">
+                <div className="relative aspect-[4/3] overflow-hidden rounded-3xl border border-[#9fe300]/25 shadow-[0_40px_80px_-30px_rgba(0,0,0,0.9)] [transform:rotateY(-10deg)_rotateX(5deg)]">
+                    <Image src={src} alt={alt} fill sizes="(max-width: 768px) 90vw, 420px" className="object-cover" />
+                    <div className="absolute inset-0 bg-gradient-to-tr from-[#1e1e1e]/40 via-transparent to-[#9fe300]/10" />
+                </div>
+            </div>
             <div className="mx-auto mt-6 h-4 w-3/4 rounded-full bg-black/60 blur-xl" />
         </div>
     );

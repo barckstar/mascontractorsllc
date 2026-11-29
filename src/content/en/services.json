@@ -76,6 +76,18 @@
       {
         "question": "How do I choose between quartz and granite countertops?",
         "answer": "Quartz is engineered, non-porous, and requires no sealing — the most popular choice in Richmond for busy kitchens. Granite is natural stone with unique veining, requires annual sealing, and handles heat slightly better. Both add strong resale value. Price depends on the slab, edge profile and cutouts, so we bring samples to your home and include the exact material in your free estimate."
+      },
+      {
+        "question": "Does a kitchen remodeling contractor need a license in Virginia?",
+        "answer": "Yes. Virginia law says no person may engage in, or offer to engage in, contracting work in the state without a contractor license (§ 54.1-1103). The class depends on the size of the work: Class C for a single contract over $1,000 and under $30,000, Class B from $30,000 to under $150,000, and Class A at $150,000 or more, with yearly totals also counted (§ 54.1-1100). The same section requires a master tradesman license for electrical, plumbing and HVAC contractors. Ask for the license number and class before you sign."
+      },
+      {
+        "question": "Can we stay in the house during a kitchen remodel?",
+        "answer": "Many families do, but plan for dust and for a stretch without a working kitchen. In a home built before 1978, the EPA's lead-safe practices call for containing the work area: removing or sealing household items, covering floors with plastic, closing and sealing doors, turning off forced-air heating and cooling and covering the vents, and keeping family members out of the work area. Ask the company how it will separate the kitchen from the rest of the house, and set up a temporary spot for a microwave and a coffee maker."
+      },
+      {
+        "question": "Can new backsplash tile go over the old backsplash?",
+        "answer": "Sometimes. The Tile Council of North America says tiling over existing ceramic tile is done regularly where there is no wall thickness limitation and the existing tile is well bonded. Not every thin-set bonds directly to tile, and some old tile must be mechanically abraded first, which a bond test usually settles. TCNA also cautions that abrading tile can release fine particles that are harmful if inhaled. In a kitchen, the added thickness also has to work with outlets, window trim and the countertop edge, so check those before deciding."
       }
     ],
     "keywords": [
@@ -116,7 +128,128 @@
       "Work gloves",
       "Steel-toed boots",
       "Hearing protection (tile saw)"
-    ]
+    ],
+    "guide": {
+      "title": "Kitchen Remodel in Chesterfield & Richmond: What to Know Before You Start",
+      "intro": "A kitchen remodel mixes finish work that needs no permit with plumbing, wiring, gas and wall changes that do. Here is what Virginia's building code, Chesterfield County and the EPA say, so you know which parts of your plan need a permit and what to ask before you sign.",
+      "chapters": [
+        {
+          "title": "Permits and rules",
+          "items": [
+            {
+              "title": "Cabinets, countertops and floors",
+              "text": "Virginia's statewide building code (13VAC5-63-80, Section 108) lists installing or replacing cabinetry or trim, and installing or replacing floor finishes, as work that needs no permit. Chesterfield County gives installing or refurbishing cabinetry and installing new floor coverings, such as vinyl or hardwood, as examples of no-permit work. That covers much of a kitchen refresh. The work still has to meet the code, and a permit can still be required in a special flood hazard area."
+            },
+            {
+              "title": "Moving the sink is a plumbing job",
+              "text": "The same section treats replacing plumbing fixtures as an ordinary repair only when the water supply, drain and vent systems are not altered. Chesterfield County requires a plumbing permit for installing any new piping or fixtures, for replacing water or drain pipe, and for installing or relocating fixtures, with a rough-in inspection when piping will be hidden in walls or ceilings. A new faucet on the same sink is one thing; a sink moved to an island is another."
+            },
+            {
+              "title": "Walls, wiring and gas",
+              "text": "Chesterfield County requires a building permit for moving, adding or removing a wall or partition, and for altering any structural element such as load-bearing stud walls, floor joists or beams. Installing or replacing electrical wiring needs an electrical permit, and adding lights, switches or receptacles is on the county's list of electrical projects with a rough-in and a final inspection. Replacing or altering gas piping needs a gas permit. Henrico and the City of Richmond may differ, so confirm with them."
+            }
+          ]
+        },
+        {
+          "title": "Before the old kitchen comes out",
+          "items": [
+            {
+              "title": "Homes built before 1978: lead paint",
+              "text": "The EPA's Renovation, Repair and Painting Rule requires firms that disturb lead-based paint in homes built before 1978 to be EPA- or state-certified and to use certified renovators who follow lead-safe work practices. The EPA says a home built before 1978 may have lead-based paint, and that the older the home, the more likely it is. If your house is that old, ask each company for its lead-safe certification before demolition starts."
+            },
+            {
+              "title": "Old flooring and asbestos",
+              "text": "The EPA lists vinyl floor tiles, the backing on vinyl sheet flooring, and adhesives among the places asbestos may be found, and says exposure can happen when such material is disturbed during repair and remodeling. Virginia's building code requires a permit for removing or disturbing any asbestos-containing material during construction. If the kitchen floor has old vinyl layers, ask how the company will find out what they are before tearing them up."
+            },
+            {
+              "title": "What the walls will hide",
+              "text": "Chesterfield County schedules the electrical rough-in inspection after the wiring is installed and before insulation and wallboard go in, and the plumbing and gas rough-ins after concealed piping is installed and tested, before the walls are closed. When a wall is moved, the framing inspection comes after those rough-ins are approved. Ask for the order of the work in writing, so no drywall goes up before an inspection."
+            }
+          ]
+        },
+        {
+          "title": "Planning the work",
+          "img": "/gallery/the_haven1.jpg",
+          "imgAlt": "Kitchen and living area renovation in Richmond, VA, by MAS Contractors",
+          "items": [
+            {
+              "title": "Appliances: replacing vs. adding",
+              "text": "Chesterfield County lists replacing electric cooktops, stoves and ranges as no-permit work, and its gas rules say cooktops, stoves and ranges do not need a gas permit for replacement. What changes that is new work behind the appliance: new wiring needs an electrical permit, and replacing or altering gas piping needs a gas permit with a rough-in and a final inspection. Moving the range to a wall with no supply line means running a new one."
+            },
+            {
+              "title": "Whose name is on the permit",
+              "text": "Under Section 108 of the code, the owner or the contractor can apply for the permit, and before it is issued the applicant must show proof of a Virginia contractor license or file a written statement that one is not required. On a one- or two-family home, the permit names a mechanics' lien agent if the applicant asks; otherwise it reads \"None Designated.\" Ask who will apply for the permit before work starts."
+            },
+            {
+              "title": "Changes after the permit",
+              "text": "Chesterfield County notes that if changes occur during construction, an amendment or revision may be required, and the code allows an application to be amended any time before the work is complete. Moving an island or a run of outlets after inspections are scheduled can mean new paperwork and another inspection. Settling the layout, the appliance list and the lighting plan before demolition keeps the permit matching the job."
+            }
+          ]
+        }
+      ],
+      "layers": [
+        {
+          "name": "Countertop",
+          "note": "The work surface. It sits on the cabinets, so they must be set level first.",
+          "kind": "stone"
+        },
+        {
+          "name": "Base cabinets",
+          "note": "Installing or replacing cabinetry needs no permit in Virginia.",
+          "kind": "cabinet"
+        },
+        {
+          "name": "Floor finish",
+          "note": "Needs no permit; old vinyl underneath may contain asbestos.",
+          "kind": "tile"
+        },
+        {
+          "name": "Subfloor",
+          "note": "The wood panels the floor and cabinets rest on.",
+          "kind": "osb"
+        },
+        {
+          "name": "Floor joists",
+          "note": "Structural. Altering them needs a building permit.",
+          "kind": "studs"
+        }
+      ],
+      "reviewed": "2026-11-28",
+      "references": [
+        {
+          "name": "Virginia Administrative Code 13VAC5-63-80: Uniform Statewide Building Code, Section 108 (permits and exemptions)",
+          "url": "https://law.lis.virginia.gov/admincode/title13/agency5/chapter63/section80/"
+        },
+        {
+          "name": "Chesterfield County: Residential Permits and Inspections Process",
+          "url": "https://www.chesterfield.gov/4030/Residential-Permits-and-Inspections-Proc"
+        },
+        {
+          "name": "U.S. EPA: Lead Renovation, Repair and Painting Program Rules",
+          "url": "https://www.epa.gov/lead/lead-renovation-repair-and-painting-program-rules"
+        },
+        {
+          "name": "U.S. EPA: Lead-Safe Renovations for DIYers",
+          "url": "https://www.epa.gov/lead/renovation-repair-and-painting-program-do-it-yourselfers"
+        },
+        {
+          "name": "U.S. EPA: Learn About Asbestos",
+          "url": "https://www.epa.gov/asbestos/learn-about-asbestos"
+        },
+        {
+          "name": "Code of Virginia § 54.1-1100: Contractors, definitions and license classes",
+          "url": "https://law.lis.virginia.gov/vacode/title54.1/chapter11/section54.1-1100/"
+        },
+        {
+          "name": "Code of Virginia § 54.1-1103: Necessity for license",
+          "url": "https://law.lis.virginia.gov/vacode/title54.1/chapter11/section54.1-1103/"
+        },
+        {
+          "name": "Tile Council of North America: FAQ, Existing Ceramic Tile",
+          "url": "https://tcnatile.com/resource-center/faq/existing-ceramic-tile/"
+        }
+      ]
+    }
   },
   {
     "slug": "bathroom-remodeling",
@@ -199,6 +332,18 @@
       {
         "question": "Do you remodel master bathrooms in Chesterfield and Richmond?",
         "answer": "Yes. Master bath overhauls are a core part of our bathroom work: custom tile showers, soaking or freestanding tubs, new vanities, flooring, lighting and waterproofing, all handled by one team. We start with a free estimate at your home and quote the scope you choose."
+      },
+      {
+        "question": "Can you convert my tub into a walk-in shower?",
+        "answer": "Yes. Tub-to-shower conversions are part of our bathroom work. Whether it needs a permit depends on the plumbing: Virginia's building code (13VAC5-63-80) exempts replacing plumbing fixtures when the water supply, drain and vent systems are not altered, while Chesterfield County requires a plumbing permit for new piping and for installing or relocating fixtures. If the drain or the shower valve has to move, plan on a permit and inspections."
+      },
+      {
+        "question": "What if you find mold or water damage behind the old tile?",
+        "answer": "We stop and show you before going further. The EPA's guidance is to fix the water problem first, because mold that is cleaned without fixing the moisture will most likely come back, and to dry water-damaged areas within 24 to 48 hours. The EPA also says that if mold covers more than about 10 square feet, or there has been a lot of water damage, its remediation guidance for larger jobs applies."
+      },
+      {
+        "question": "My house is older. Could the bathroom contain asbestos?",
+        "answer": "It can. The EPA lists vinyl floor tiles, the backing on vinyl sheet flooring, adhesives, and textured paint and patching compounds on walls and ceilings among the places asbestos may be found, and says exposure happens when the material is disturbed, as in remodeling. Virginia's building code requires a permit for removing or disturbing asbestos-containing materials, so in older homes we check before demolition."
       }
     ],
     "keywords": [
@@ -242,7 +387,108 @@
       "Chemical-resistant gloves",
       "Hearing protection (tile saw)",
       "Non-slip work boots"
-    ]
+    ],
+    "guide": {
+      "title": "Bathroom Remodel in Chesterfield & Richmond: What to Know Before You Start",
+      "intro": "A bathroom is the wettest room in the house, so what you cannot see after the tile goes up matters most. Here is what Virginia's building code, Chesterfield County and the EPA say, so you know what needs a permit and what to ask before you sign.",
+      "chapters": [
+        {
+          "title": "Permits and rules",
+          "items": [
+            {
+              "title": "Swapping fixtures vs. moving them",
+              "text": "Virginia's statewide building code (13VAC5-63-80, Section 108) treats replacing plumbing fixtures as an ordinary repair that needs no permit, as long as the water supply, drain and vent systems are not altered. Chesterfield County requires a plumbing permit for installing new piping or fixtures, for replacing any water or drain pipe, and for installing or relocating fixtures. So a new toilet in the same spot is one thing; moving the shower or vanity is another."
+            },
+            {
+              "title": "What needs no permit",
+              "text": "The same section of the code lists installing or replacing floor finishes, cabinetry or trim, and interior wall finishes, as work that needs no permit. Chesterfield County gives new floor coverings and installing or refurbishing cabinetry as examples. The work still has to meet the code, and a permit can still be required in a special flood hazard area."
+            },
+            {
+              "title": "When a bathroom needs more than a plumber",
+              "text": "Chesterfield County requires a building permit for moving, adding or removing a wall, and for altering any structural element of the house. It requires an electrical permit for installing or replacing electrical wiring. A bathroom that grows into the hallway or gets new circuits can need building, plumbing and electrical permits at once. Henrico and the City of Richmond may differ, so confirm with them."
+            }
+          ]
+        },
+        {
+          "title": "What is inside the wall",
+          "items": [
+            {
+              "title": "A shower is a system",
+              "text": "Tile and grout are not what keeps water out of the wall. Under them go the setting layer, a waterproofing layer, the backer board and the framing. Ask each company to name the product used at each layer so two estimates compare the same work."
+            },
+            {
+              "title": "Inspections for concealed work",
+              "text": "Chesterfield County's plumbing inspections include a rough-in inspection, required when piping will be concealed in walls or ceilings, done after the piping is installed and tested and before insulation and wallboard go in, and a final inspection once the fixtures are installed and working. Electrical work follows the same pattern. Those inspections are the only time anyone checks what the wall hides."
+            }
+          ]
+        },
+        {
+          "title": "Moisture, mold and planning",
+          "img": "/gallery/Bathroom.jpeg",
+          "imgAlt": "Tile shower bathroom remodel in Chesterfield County, VA, by MAS Contractors",
+          "items": [
+            {
+              "title": "Moisture control is mold control",
+              "text": "The EPA states that the key to mold control is moisture control, and that water-damaged areas should be dried within 24 to 48 hours to prevent mold growth. If mold is cleaned but the water problem is not fixed, it will most likely come back."
+            },
+            {
+              "title": "Ventilation",
+              "text": "For mold that keeps returning in a shower, the EPA's bathroom tip is to increase ventilation, by running a fan or opening a window, and to clean more often. When you plan a remodel, ask where the exhaust fan vents and whether it is being replaced."
+            },
+            {
+              "title": "Plan the order of the work",
+              "text": "Because plumbing, electrical and wall changes each have their own inspection, the schedule depends on those inspections, not only on the crew. Ask for the sequence in writing: demolition, rough-in work, inspections, wall and waterproofing work, tile, fixtures, final inspection."
+            }
+          ]
+        }
+      ],
+      "layers": [
+        {
+          "name": "Tile & grout",
+          "note": "The finish you see and touch.",
+          "kind": "tile"
+        },
+        {
+          "name": "Setting layer",
+          "note": "Bonds the tile to what is behind it.",
+          "kind": "thinset"
+        },
+        {
+          "name": "Waterproofing",
+          "note": "The layer that keeps water out of the wall.",
+          "kind": "membrane"
+        },
+        {
+          "name": "Backer board",
+          "note": "The flat, water-resistant base for the tile.",
+          "kind": "board"
+        },
+        {
+          "name": "Wall framing",
+          "note": "The studs. Moving them needs a building permit.",
+          "kind": "studs"
+        }
+      ],
+      "reviewed": "2026-11-28",
+      "references": [
+        {
+          "name": "Virginia Administrative Code 13VAC5-63-80: Uniform Statewide Building Code, Section 108 (permits and exemptions)",
+          "url": "https://law.lis.virginia.gov/admincode/title13/agency5/chapter63/section80/"
+        },
+        {
+          "name": "Chesterfield County: Residential Permits and Inspections Process",
+          "url": "https://www.chesterfield.gov/4030/Residential-Permits-and-Inspections-Proc"
+        },
+        {
+          "name": "U.S. EPA: A Brief Guide to Mold, Moisture and Your Home",
+          "url": "https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home"
+        },
+        {
+          "name": "U.S. EPA: Learn About Asbestos",
+          "url": "https://www.epa.gov/asbestos/learn-about-asbestos"
+        }
+      ]
+    }
   },
   {
     "slug": "roofing",
@@ -557,6 +803,18 @@
       {
         "question": "Will a home addition increase my property taxes in Chesterfield?",
         "answer": "Generally yes — adding finished square footage typically increases your home's assessed value, which raises property taxes. The increase is usually modest relative to the added value. We encourage clients to ask the Chesterfield County Real Estate Assessor's Office for a specific estimate before starting."
+      },
+      {
+        "question": "How close to my property line can I build an addition?",
+        "answer": "There is no single number on Chesterfield's permit pages; the setback depends on your lot, and the county's guide tells you to ask the Planning Department for setback and easement requirements before you place the addition. The permit application then needs a plot plan with the measurement from the closest point of the addition to each property line, and the county says no structure may be located in buffers, easements or floodplains. We check the plat and those limits before we draw anything. Henrico and the City of Richmond may differ, so confirm with them."
+      },
+      {
+        "question": "Do I have to bring my whole house up to code if I build an addition?",
+        "answer": "Not in Chesterfield. The county's guide for houses and additions answers this directly: only the portions of the work under the permit must be built to the current code. The county says it is enforcing the 2021 edition of the Virginia building codes, so the addition itself is built and inspected to that edition. Where the addition connects to the house, for example new openings in an existing wall, that work is part of the permit too."
+      },
+      {
+        "question": "When can we start using the new space?",
+        "answer": "According to Chesterfield's guide, for additions and finished space you may move into the new area once all of the final inspections are completed: the electrical, plumbing, mechanical and gas finals, then the final building inspection. A Certificate of Occupancy is issued for new houses; for work on a house that already has one, the county issues a Letter of Completion on request. Ask for that letter at the end; it is a simple record that the addition passed."
       }
     ],
     "keywords": [
@@ -599,7 +857,124 @@
       "Fall protection (second-floor framing)",
       "Hearing protection",
       "High-visibility vest"
-    ]
+    ],
+    "guide": {
+      "title": "Home Additions in Chesterfield & Richmond: What to Know Before You Start",
+      "intro": "An addition is new construction attached to an old house, so it goes through the full county process: plot plan, soil test, plan review and a string of inspections from the footing trench to the final. Here is what Chesterfield County and Virginia law say, so you know what to expect and what to ask before you sign.",
+      "chapters": [
+        {
+          "title": "Permits and rules",
+          "items": [
+            {
+              "title": "Start with the lot, not the floor plan",
+              "text": "Chesterfield County lists building an addition among the projects that need a building permit, and electrical, gas, mechanical or plumbing permits may be needed too. The application includes a plot plan with the distance from the closest point of the addition to each property line, plus any buffers, easements or floodplains on the lot, where the county says no structure may be located. The county's guide tells you to call the Planning Department for setback and easement requirements before you decide where the addition goes. Henrico and the City of Richmond may differ, so confirm with them."
+            },
+            {
+              "title": "Do you need an architect or engineer?",
+              "text": "Under § 54.1-402 of the Code of Virginia, plans for single- and two-family homes of up to three stories do not need a licensed architect or engineer, as long as they show the author's name, address and occupation; electrical and mechanical systems are excluded from that exemption. The same law says any unique design of structural elements for floors, walls, roofs or foundations is not exempt. Chesterfield also asks for full-height two-story walls over 12 feet to be engineered by a registered design professional, and for truss sheets to be sealed by one at inspection."
+            },
+            {
+              "title": "The soil test",
+              "text": "Chesterfield's soil and footing requirements (updated July 1, 2022) call for a soil test by a Virginia registered design professional, submitted with the permit application, for all new dwellings and additions. The exceptions are deck and screen porch additions, additions in the area the county's map marks as lower probability of expansive soils, and projects where the professional designs the footing on site during excavation and documents it. If the soil is expansive, the footing must be designed by that professional. Ask early whether your lot falls on the higher-probability part of the map."
+            }
+          ]
+        },
+        {
+          "title": "Plans, license and paperwork",
+          "items": [
+            {
+              "title": "What the county reviews on the plans",
+              "text": "For an addition, Chesterfield asks for at least two sets of construction plans: footing and foundation plan, floor and framing plans, roof and roof framing plan, structural cross sections, elevations and a plat showing the addition against the property lines. Plan views must identify load-bearing walls, every beam, and the size and direction of floor and ceiling joists, plus braced wall lines with their calculations. The county does not review electrical, plumbing or mechanical drawings for homes; field inspectors check that work instead."
+            },
+            {
+              "title": "Check the license class against the contract",
+              "text": "Virginia sorts contractors by the value of a single contract (§ 54.1-1100): Class C for over $1,000 and under $30,000, Class B for $30,000 up to under $150,000, and Class A for $150,000 or more. Most additions go past the Class C limit, so ask for the license number and class and look it up on the DPOR site. The state building code (13VAC5-63-80, Section 108.4) also requires whoever applies for the permit to prove that license or file a statement that they are not subject to licensing."
+            },
+            {
+              "title": "When the plans change mid-project",
+              "text": "Additions often change once walls open up. Chesterfield's guide separates two cases: an amendment, with a fee, when the change affects other departments, such as changing the size or footprint of the addition; and a structural revision, with no fee, for changes such as different structural materials, a new room layout or an added closet. Either way, the change is approved before it is built, and the approved plans must stay on site for the inspector."
+            }
+          ]
+        },
+        {
+          "title": "Inspections, start to finish",
+          "img": "/gallery/RoomAddition-FootingTrench.jpeg",
+          "imgAlt": "Footing trench and foundation block piers for a home addition in Richmond, VA, by MAS Contractors",
+          "items": [
+            {
+              "title": "The inspection order",
+              "text": "For additional living space, Chesterfield's table lists footing, projection, foundation, veneer, framing, insulation and final building inspections, plus slab inspections when there is a slab. The footing is inspected after the trench is dug and the reinforcement is in, before concrete; for additions the county does it. Framing comes after all trade rough-ins pass, and before insulation or drywall hide the work; insulation is checked before it is covered. The final building inspection comes after the electrical, plumbing, mechanical and gas finals."
+            },
+            {
+              "title": "How inspections run",
+              "text": "The county asks for the permit to be posted where it can be seen and the approved plans to be on site for every building inspection. Inspections can be scheduled up to five business days ahead, by phone or online, with the permit number. If the work is not ready when the inspector arrives, the county may charge a not-ready fee, and a re-inspection fee may apply from the third inspection of the same type. Good scheduling keeps an addition moving."
+            },
+            {
+              "title": "Before anyone digs: call 811",
+              "text": "Chesterfield's addition guide reminds you to call Miss Utility (811) before digging. It is a free service that marks the underground lines of its member utilities in the area you plan to excavate, and the guide says to notify it at least 48 hours before any excavation. On an addition, that comes before the footing trench, so ask your contractor to show you the ticket."
+            }
+          ]
+        }
+      ],
+      "layers": [
+        {
+          "name": "Roof covering",
+          "note": "Ties into the existing roof with flashing at the joint.",
+          "kind": "shingle"
+        },
+        {
+          "name": "Sheathing",
+          "note": "Wall and roof panels. The veneer inspection comes once sheathing, flashing, windows and doors are on.",
+          "kind": "osb"
+        },
+        {
+          "name": "Wall framing",
+          "note": "Inspected after the trade rough-ins pass, before insulation.",
+          "kind": "studs"
+        },
+        {
+          "name": "Floor system",
+          "note": "Joist size and direction have to be on the plans.",
+          "kind": "osb"
+        },
+        {
+          "name": "Footing and foundation",
+          "note": "The first inspection: trench dug and steel in, before concrete.",
+          "kind": "block"
+        }
+      ],
+      "reviewed": "2026-11-28",
+      "references": [
+        {
+          "name": "Chesterfield County: Residential Permits and Inspections Process",
+          "url": "https://www.chesterfield.gov/4030/Residential-Permits-and-Inspections-Proc"
+        },
+        {
+          "name": "Chesterfield County: Residential Project Requirements and Application Submittal",
+          "url": "https://www.chesterfield.gov/4403/Residential-Project-Requirements-and-App"
+        },
+        {
+          "name": "Chesterfield County: Requirements for Building a House or Addition, or for Finishing Off Space (PDF)",
+          "url": "https://www.chesterfield.gov/DocumentCenter/View/1422/Requirements-for-Building-a-House-or-Addition-PDF"
+        },
+        {
+          "name": "Chesterfield County: Residential Soil Testing and Footing Design Requirements (PDF, updated July 1, 2022)",
+          "url": "https://www.chesterfield.gov/DocumentCenter/View/28533"
+        },
+        {
+          "name": "Code of Virginia § 54.1-402: exemptions from architect and engineer licensing",
+          "url": "https://law.lis.virginia.gov/vacode/title54.1/chapter4/section54.1-402/"
+        },
+        {
+          "name": "Code of Virginia § 54.1-1100: contractor license classes",
+          "url": "https://law.lis.virginia.gov/vacode/title54.1/chapter11/section54.1-1100/"
+        },
+        {
+          "name": "Virginia Administrative Code 13VAC5-63-80: Uniform Statewide Building Code, Section 108 (permits)",
+          "url": "https://law.lis.virginia.gov/admincode/title13/agency5/chapter63/section80/"
+        }
+      ]
+    }
   },
   {
     "slug": "decks-porches",
@@ -678,6 +1053,18 @@
       {
         "question": "Does a deck add value to my home in Richmond?",
         "answer": "Resale return varies by design, materials, and neighborhood, so we don't promise a percentage. Composite decks offer longevity and low maintenance, and Richmond-area buyers value functional outdoor space, especially with the area's mild spring and fall climate."
+      },
+      {
+        "question": "What happens if a deck is built without a permit in Chesterfield?",
+        "answer": "Chesterfield's residential fee schedule (7/1/2026–6/30/2027) adds a code investigation fee when work starts without a required permit: the greater of 25% of the permit fee or $57, on top of the permit itself. Under Virginia law (§ 36-106), violating the building code is a misdemeanor punishable by a fine of up to $2,500, and a court can order the violation corrected. Beyond the penalties, nobody checks the footings or the ledger, which are the parts that fail. We pull the permit before work starts."
+      },
+      {
+        "question": "Can my new deck hold a hot tub?",
+        "answer": "Not with a standard deck design. Chesterfield's deck guide is written for basic single-level decks and its framing tables assume 40 pounds per square foot of live load; for a spa or hot tub it tells you to get help from a registered design professional. The county's deck submittal page asks for a deck design sealed by a registered design professional showing the deck can carry the hot tub's loads. The county also notes an electrical permit may be required, depending on the work. Tell us about the hot tub at the first visit, not after the deck is built."
+      },
+      {
+        "question": "Can a deck be attached to a brick or stone house, or to a manufactured home?",
+        "answer": "Chesterfield's deck guide says the ledger cannot be attached to or through stone or brick veneer, and that a deck or porch cannot be attached to a manufactured home: it must be free-standing, which the guide describes as having at least two beams on their own posts. When the ledger does attach, the house needs a treated wood band board along the attachment, and the guide has a separate detail for attaching to a masonry foundation wall. We look at what is behind your siding before choosing between an attached and a free-standing design."
       }
     ],
     "keywords": [
@@ -719,7 +1106,119 @@
       "Fall protection (above 6 feet)",
       "Hearing protection",
       "Dust mask (pressure-treated lumber)"
-    ]
+    ],
+    "guide": {
+      "title": "Decks & Porches in Chesterfield & Richmond: What to Know Before You Start",
+      "intro": "A deck is a small structure that people stand on above the ground, and Chesterfield County treats it that way: plans, a permit and inspections. Here is what the county's own deck guide asks for, so you can compare builders on the details that actually hold a deck up.",
+      "chapters": [
+        {
+          "title": "Permits and rules",
+          "items": [
+            {
+              "title": "Every deck needs a permit in Chesterfield",
+              "text": "Chesterfield County requires a building permit to build, replace, add to or structurally repair a deck, whether or not it is attached to the house, and to build a porch, deck, steps or a ramp. Repairing or replacing deck or porch flooring and handrails does not need one, but replacing structural parts, posts or guard systems does. Turning a deck or porch into a sunroom also needs a permit: the county's guide says a porch enclosed with solid walls to make living space counts as an addition. Henrico and the City of Richmond may differ, so confirm with them."
+            },
+            {
+              "title": "What the county reviews and inspects",
+              "text": "For a deck, Chesterfield asks for a plot plan with the distance from the deck to each property line, and at least two copies of construction plans showing how the deck attaches to the house, the floor framing, the footings, the guard and picket framing, and the size and location of the posts. A deck gets a footing inspection before concrete is placed and a final inspection. The county's guide says both can be done in one visit if the footings are solid concrete blocks left exposed for the inspector. A new porch has more steps, including framing."
+            },
+            {
+              "title": "Where the deck can go on your lot",
+              "text": "Chesterfield's deck guide tells you to check the Planning Department's setback distances before you decide where the deck goes, and to consult the State Health Department if you have a well or a septic system, because they limit how close a structure can be. Footings cannot be built over utility lines or over a septic field, and the guide says to call Miss Utility at 811 before you start. On our projects, the layout is checked against the plat before any hole is dug."
+            }
+          ]
+        },
+        {
+          "title": "How a deck is built to hold",
+          "items": [
+            {
+              "title": "The ledger: where the deck meets the house",
+              "text": "If the deck attaches to the house, Chesterfield's guide asks for a preservative-treated wood band board along the whole attachment (plywood is not acceptable) and a ledger of at least 2x8 treated Southern pine. It is fastened with staggered 1/2-inch hot-dipped galvanized lag screws whose tips go fully past the inside of the band board, or with through bolts, kept at least 2 inches from the ledger edges. Flashing has to keep water off the band board and run at least 6 inches up behind the siding; bright aluminum flashing is not allowed. The ledger cannot go on or through stone or brick veneer."
+            },
+            {
+              "title": "Footings and posts",
+              "text": "The county's guide says every footing must bear on undisturbed soil 18 to 20 inches below finished grade, and a footing within 4 feet of the house must go at least as deep as the house footing. Chesterfield does not allow on-grade deck blocks, the tapered concrete blocks set on top of the soil. Posts need either at least 12 inches of backfill around them or a mechanical fastener to the footing. The guide's framing tables assume 40 pounds per square foot of live load, which is why anything heavier needs its own design."
+            },
+            {
+              "title": "Lumber and hardware that work together",
+              "text": "Chesterfield's guide requires preservative-treated lumber or composite made for exterior decks, and says every cut end of treated wood must get an approved preservative, such as copper naphthenate. Borate-treated lumber cannot touch the ground. Screws, bolts, nails and hangers must be hot-dipped galvanized (ASTM A153 or B695, Class 55), stainless steel, or a coated fastener approved for treated lumber, because treated wood corrodes ordinary steel. Ask your builder which fasteners and hangers are on the plan."
+            }
+          ]
+        },
+        {
+          "title": "Rails, stairs and the finished surface",
+          "img": "/gallery/Deck.jpeg",
+          "imgAlt": "Composite deck with railing built in Chesterfield County, VA, by MAS Contractors",
+          "items": [
+            {
+              "title": "Guards (railings)",
+              "text": "Chesterfield's guide requires a guard where the walking surface is more than 30 inches above the ground, measured 36 inches out from the edge of the deck. Its details show a guard at least 36 inches high, pickets no more than 4 inches apart, and guard posts that are never notched. The guard has to resist a load of 200 pounds in any direction, which is why the guide spends pages on how the posts are bolted and blocked into the framing."
+            },
+            {
+              "title": "Stairs and handrails",
+              "text": "The county's guide sets the stair rules: risers no taller than 8 1/4 inches and treads at least 9 inches deep, with no more than 3/8 inch of difference between the largest and smallest. Open risers cannot leave gaps over 4 inches. Stringers are at least 2x12 treated lumber, three of them for a 36-inch-wide stair. Stairs with more than three risers need a handrail on at least one side, 34 to 38 inches above the tread nosing, and the post at the bottom sits on a concrete footing at least 12 inches deep."
+            },
+            {
+              "title": "Decking boards and their warranty",
+              "text": "Composite boards come with the manufacturer's own installation rules for spacing, fasteners and joist spacing, and the warranty depends on following them. Trex, for example, lists limited residential warranties on its decking and railing that range from 25 to 50 years depending on the product, and offers online warranty registration. Ask for the brand and product line in writing, read that warranty, and keep the receipt and registration together."
+            }
+          ]
+        }
+      ],
+      "layers": [
+        {
+          "name": "Decking",
+          "note": "The boards you walk on, wood or composite.",
+          "kind": "decking"
+        },
+        {
+          "name": "Joists",
+          "note": "The framing under the boards, hung with galvanized hangers.",
+          "kind": "studs"
+        },
+        {
+          "name": "Ledger flashing",
+          "note": "Metal that keeps water off the house where the deck attaches.",
+          "kind": "flash"
+        },
+        {
+          "name": "Footing",
+          "note": "Concrete on undisturbed soil, inspected before it is poured.",
+          "kind": "concrete"
+        }
+      ],
+      "reviewed": "2026-11-28",
+      "references": [
+        {
+          "name": "Chesterfield County: Residential Permits and Inspections Process",
+          "url": "https://www.chesterfield.gov/4030/Residential-Permits-and-Inspections-Proc"
+        },
+        {
+          "name": "Chesterfield County: Residential Project Requirements and Application Submittal (deck projects)",
+          "url": "https://www.chesterfield.gov/4403/Residential-Project-Requirements-and-App"
+        },
+        {
+          "name": "Chesterfield County: Decks, Porches, Stairs and Ramps Guide (Deck, Stair and Ramp Details, PDF, sheets dated 4/4/24)",
+          "url": "https://www.chesterfield.gov/DocumentCenter/View/1501/Deck-Stair-and-Ramp-Details-PDF"
+        },
+        {
+          "name": "Chesterfield County: Building and Structural Projects, Required Inspections (PDF)",
+          "url": "https://www.chesterfield.gov/DocumentCenter/View/1678/Building-and-Structural-Projects---Required-Inspections-PDF"
+        },
+        {
+          "name": "Chesterfield County: Residential Fee Schedule Summary, 7/1/2026–6/30/2027 (PDF)",
+          "url": "https://www.chesterfield.gov/DocumentCenter/View/424/Residential-Fee-Schedule-PDF"
+        },
+        {
+          "name": "Code of Virginia § 36-106: Violation a misdemeanor; civil penalty",
+          "url": "https://law.lis.virginia.gov/vacode/title36/chapter6/section36-106/"
+        },
+        {
+          "name": "Trex: Warranty",
+          "url": "https://www.trex.com/warranty/"
+        }
+      ]
+    }
   },
   {
     "slug": "siding",
@@ -1038,6 +1537,18 @@
       {
         "question": "What are the signs I need new windows?",
         "answer": "Key signs include: cold drafts near closed windows, condensation forming between the panes (failed seal), difficulty opening or locking windows, visible rot or warping in the frame, noticeably higher energy bills, or excessive outside noise entering the home. Single-pane windows and any windows over 20 years old are strong replacement candidates even without visible damage — they can underperform modern efficiency standards."
+      },
+      {
+        "question": "Why is there condensation on my new windows?",
+        "answer": "Water condenses on the inside of the glass when the glass is colder than the dew point of the humid indoor air. ENERGY STAR says certified windows resist condensation better, but even they can get it in cold weather. Its advice: make sure the gap between the frame and the rough opening is insulated during installation, choose window treatments that let air move over the glass, vent the dryer and the kitchen and bath fans outside, and run those fans for 20 minutes after cooking or showering. On hot, humid days, condensation can also form on the outside of the glass, because the air conditioning cools the outer surface below the dew point."
+      },
+      {
+        "question": "What do the numbers on a window's NFRC label mean?",
+        "answer": "The NFRC label lets you compare windows on the same tested ratings. U-factor measures how well the window keeps heat from escaping: the lower the number, the better it holds heat in. Solar heat gain coefficient (SHGC) measures how much of the sun's heat comes through: low numbers block it, high numbers let it in. Visible transmittance shows how much daylight passes, and a higher number means more light. Some labels also show air leakage and condensation resistance. ENERGY STAR sets its U-factor and, where it applies, SHGC limits for each climate zone using these same ratings."
+      },
+      {
+        "question": "Can I stop drafts without replacing my windows?",
+        "answer": "Sometimes. ENERGY STAR says the hidden air leaks around windows, doors, wiring holes, recessed lights, plumbing vents and attic hatches can add up to a hole the size of an open window, and that sealing those gaps makes a home more comfortable. It also notes that even the best window can be drafty if it is poorly installed. If the air comes through gaps around the frame, sealing may be enough. If the sash is warped or rotted, or the glass has fogged between the panes, a new window is usually the better fix. We check which case you have during the free estimate."
       }
     ],
     "keywords": [
@@ -1078,7 +1589,132 @@
       "Dust mask (pre-1978 homes, lead paint risk)",
       "Knee pads (low window installation)",
       "Hearing protection"
-    ]
+    ],
+    "guide": {
+      "title": "Window Replacement in Chesterfield & Richmond: What to Know Before You Start",
+      "intro": "A new window only performs as well as the way it is set into the wall: the opening, the flashing tape and the seal around the frame decide whether it stays dry and draft-free. Here is what Virginia's building code, Chesterfield County, the EPA, ENERGY STAR and a window manufacturer's installation guide say, so you know what to ask before you sign.",
+      "chapters": [
+        {
+          "title": "Permits and rules",
+          "items": [
+            {
+              "title": "Do you need a permit?",
+              "text": "Virginia's statewide building code (13VAC5-63-80, Section 108) exempts from a permit replacing windows with windows of similar operation and opening dimensions that do not require changes to the existing framed opening, in one- and two-family homes. Chesterfield County lists installing or replacing windows, storm windows included, where no structural change is made, among the work that needs no permit. Enlarging a window opening or adding a new one does need a building permit. In a locally designated historic district or a special flood hazard area, the building official may require a permit even for a like-for-like replacement. Henrico and the City of Richmond may differ, so confirm with them."
+            },
+            {
+              "title": "No permit does not mean no rules",
+              "text": "Chesterfield County states that work exempt from a permit must still comply with the code. On a like-for-like window swap, no county inspector checks the flashing or the seal, so the installation steps below, and how closely your contractor follows the manufacturer's instructions, are the only quality control your house gets. Ask for the brand and product line in writing, so you can read that manufacturer's installation guide yourself."
+            },
+            {
+              "title": "Homes built before 1978: lead-safe work",
+              "text": "The EPA says about three-quarters of U.S. homes built before 1978 still contain some lead-based paint, and that worn paint on surfaces that rub, like window sills, can produce hazardous chips and dust. Under the EPA's Renovation, Repair and Painting (RRP) Rule, anyone paid to disturb paint in a pre-1978 home must work through a certified firm using lead-safe practices, and window replacement is always covered, no matter how little paint is involved. ENERGY STAR adds that the contractor must give you a lead-hazard brochure before a window replacement begins. Virginia does not run its own program, so the EPA enforces the rule here."
+            }
+          ]
+        },
+        {
+          "title": "How a window goes into the wall",
+          "items": [
+            {
+              "title": "The opening comes first",
+              "text": "Pella's installation guide for nail-fin windows starts with the rough opening, not the window: confirm it is plumb and level, make sure the bottom does not slope toward the inside of the house, and measure the width and height in several places to catch a bowed header or stud. For that product, the opening should be 3/4 to 1 inch larger than the window both ways. Pella says to fix any problem with the opening before going further, which is why rot found after the old window comes out has to be repaired first."
+            },
+            {
+              "title": "Flashing goes on in order",
+              "text": "Flashing is layered so water always runs over the next piece down, never behind it. In Pella's sequence, two overlapping pieces of flashing tape go across the sill first, turning 6 inches up each side; then the window is set and fastened; then tape goes over the side fins, then across the top, and the house wrap flap is folded down over the head. Pella says not to tape over the bottom nailing fin, so water that gets behind the window can drain out. Head flashing is then tied into the siding and wrap as the code requires."
+            },
+            {
+              "title": "The seal on the inside",
+              "text": "The gap between the window frame and the framing is part of the air seal. Pella calls for a low-expansion, low-pressure polyurethane window and door foam, and says not to use high-pressure or latex foams. ENERGY STAR lists insulating that gap during installation as one of the steps that lower the risk of condensation on the glass. The interior trim covers this seal for good, so ask how it will be made before the casing goes on."
+            }
+          ]
+        },
+        {
+          "title": "Choosing the window",
+          "img": "/gallery/WindowReplacement-Exterior.jpeg",
+          "imgAlt": "Double-hung replacement windows on a brick home in North Chesterfield, VA, by MAS Contractors",
+          "items": [
+            {
+              "title": "What the ENERGY STAR label means",
+              "text": "ENERGY STAR certified windows are made by an ENERGY STAR partner, independently tested and certified through the National Fenestration Rating Council (NFRC), and meet EPA efficiency criteria that change by climate zone. ENERGY STAR's own zone list places Chesterfield County, Henrico County and the City of Richmond in the North-Central zone. A window can be certified for one zone and not another, so look for the ENERGY STAR label for your zone next to the NFRC label on the glass, or ask for it when the order is placed."
+            },
+            {
+              "title": "Which way the window faces",
+              "text": "ENERGY STAR suggests choosing glass by orientation. Windows that face east and west should have a low solar heat gain coefficient (SHGC) or be shaded, west-facing ones above all, because they take the summer sun at the hottest part of the day. North-facing windows get little direct sun, so a low U-factor matters more there than SHGC. You do not have to put the same glass on every side of the house; ask which glass options your chosen product line offers."
+            },
+            {
+              "title": "Instructions and warranty",
+              "text": "ENERGY STAR requires certified windows to come with installation instructions, in the box or online, and notes that some manufacturers void the warranty when those instructions are not followed, and that some warranties require an installer certified by the manufacturer. Before you sign, ask for the brand and product line in writing, read that warranty, and ask whether your installer meets its requirements."
+            }
+          ]
+        }
+      ],
+      "layers": [
+        {
+          "name": "New window",
+          "note": "Sash and frame, set level and square in the opening.",
+          "kind": "glass"
+        },
+        {
+          "name": "Flashing tape",
+          "note": "Self-adhered tape over the fins: sill first, top last.",
+          "kind": "membrane"
+        },
+        {
+          "name": "House wrap",
+          "note": "The water-resistive barrier, folded down over the top fin.",
+          "kind": "wrap"
+        },
+        {
+          "name": "Sheathing",
+          "note": "The wall panel behind the wrap.",
+          "kind": "osb"
+        },
+        {
+          "name": "Rough opening",
+          "note": "The framing around the window, checked for plumb and level.",
+          "kind": "studs"
+        }
+      ],
+      "reviewed": "2026-11-28",
+      "references": [
+        {
+          "name": "Virginia Administrative Code 13VAC5-63-80: Uniform Statewide Building Code, Section 108 (permits and exemptions)",
+          "url": "https://law.lis.virginia.gov/admincode/title13/agency5/chapter63/section80/"
+        },
+        {
+          "name": "Chesterfield County: Residential Permits and Inspections Process",
+          "url": "https://www.chesterfield.gov/4030/Residential-Permits-and-Inspections-Proc"
+        },
+        {
+          "name": "U.S. EPA: Lead Renovation, Repair and Painting Program",
+          "url": "https://www.epa.gov/lead/renovation-repair-and-painting-program"
+        },
+        {
+          "name": "U.S. EPA: Renovation, Repair and Painting Program for contractors",
+          "url": "https://www.epa.gov/lead/renovation-repair-and-painting-program-contractors"
+        },
+        {
+          "name": "ENERGY STAR: Residential Windows, Doors and Skylights",
+          "url": "https://www.energystar.gov/products/res_windows_doors_skylights"
+        },
+        {
+          "name": "ENERGY STAR: What makes windows, doors and skylights ENERGY STAR?",
+          "url": "https://www.energystar.gov/products/residential_windows_doors_and_skylights/key_product_criteria"
+        },
+        {
+          "name": "ENERGY STAR: Windows, Doors and Skylights Climate Zone Finder",
+          "url": "https://www.energystar.gov/products/building_products/residential_windows_doors_and_skylights/climate_zone/search"
+        },
+        {
+          "name": "Pella: Nail-fin window installation instructions (revised April 27, 2026)",
+          "url": "https://media.pella.com/professional/installation/Nail-Fin_Booklet.pdf"
+        },
+        {
+          "name": "National Fenestration Rating Council: What does the NFRC label tell you?",
+          "url": "https://www.nfrc.org/consumers/"
+        }
+      ]
+    }
   },
   {
     "slug": "door-installation",
@@ -1157,6 +1793,18 @@
       {
         "question": "How do I know if my door frame needs replacing along with the door?",
         "answer": "Signs your frame needs replacing include: visible rot at the bottom corners (common in Virginia's humidity), a door that's visibly out of square or won't latch properly, daylight visible around the closed door, or excessive drafts around the weatherstripping. We inspect the frame as part of every estimate — if only the slab is worn, an insert is possible; if the frame is compromised, a full-frame replacement ensures the new door performs correctly for years."
+      },
+      {
+        "question": "Does who installs my door affect the warranty?",
+        "answer": "It can. Pella's installation guide says that not following its installation and maintenance instructions may void the product warranty, and that not protecting the rough opening sill under a wood threshold will void it. ENERGY STAR notes that certified doors must come with installation instructions, that some manufacturers void the warranty when those instructions are not followed, and that some warranties require an installer certified by the manufacturer. Ask for the brand and product line in writing and read that warranty before you order."
+      },
+      {
+        "question": "Is there still a federal tax credit for a new exterior door?",
+        "answer": "Not for a door installed now. The IRS says the Energy Efficient Home Improvement Credit (section 25C), which included exterior doors that met ENERGY STAR requirements, can be claimed for improvements made through December 31, 2025, and that labor to install them never qualified. A door installed in 2026 does not get that credit. ENERGY STAR says many utilities offer their own incentives for certified doors, so check with your electric or gas provider before you order."
+      },
+      {
+        "question": "How do I take care of a new exterior door?",
+        "answer": "Follow the care section of your door's own instructions. As an example, Pella's guide for its vinyl hinged patio doors says to keep the door tracks free of dirt and the weep holes, the small drain openings, open and clear; to clean the frame with a non-abrasive cleaner; not to use solvents such as mineral spirits, abrasives or scraping tools; and not to apply any film to the glass, which could void the warranty. Other materials and brands have their own rules, so keep the instructions that came with your door."
       }
     ],
     "keywords": [
@@ -1197,7 +1845,128 @@
       "Steel-toed boots (heavy door slabs)",
       "Knee pads",
       "Hearing protection (drilling)"
-    ]
+    ],
+    "guide": {
+      "title": "Door Installation in Chesterfield & Richmond: What to Know Before You Start",
+      "intro": "An exterior door has to stay square, swing freely and keep water out at the threshold, the lowest and most exposed part of the opening. Here is what Virginia's building code, Chesterfield County, ENERGY STAR, the EPA and a door manufacturer's installation guide say, so you know what to ask before you sign.",
+      "chapters": [
+        {
+          "title": "Permits and rules",
+          "items": [
+            {
+              "title": "Do you need a permit?",
+              "text": "Virginia's statewide building code (13VAC5-63-80, Section 108) exempts from a permit replacing doors with doors of similar operation and opening dimensions that do not require changes to the existing framed opening, in one- and two-family homes. That exemption does not cover doors that are required to be fire rated. Chesterfield County lists installing or replacing doors where no structural change is made among the work that needs no permit, and reminds homeowners that exempt work must still comply with the code. In a special flood hazard area, the building official may still require a permit. Henrico and the City of Richmond may differ, so confirm with them."
+            },
+            {
+              "title": "Wider openings and new doors",
+              "text": "Chesterfield County requires a building permit for enlarging or adding a door opening, for moving, adding or removing a wall, and for altering any structural element, such as a load-bearing stud wall or a beam. Turning a window into a patio door, or a single door into a double, falls in that group. Virginia law (§ 54.1-402) does not require a licensed architect or engineer to prepare the plans for a one- or two-family home of up to three stories, as long as the plans carry the author's name, address and occupation. The permit still brings the county's review and inspections."
+            }
+          ]
+        },
+        {
+          "title": "How a door goes in",
+          "items": [
+            {
+              "title": "A level, square opening",
+              "text": "Pella's installation guide for its hinged patio doors starts with the opening: confirm it is plumb and level, and make sure the bottom is level and does not slope to the inside or the outside. For that door, the opening should be 1/2 to 3/4 inch wider than the frame and 1/2 inch taller, measured in several places to catch a bowed header or stud, with at least 1-1/2 inches of solid wood blocking around it. Pella says to fix any problem with the opening before the door goes in."
+            },
+            {
+              "title": "The sill is where water gets in",
+              "text": "In Pella's sequence, two pieces of flashing tape, each cut 12 inches longer than the opening is wide, go across the sill first: the first runs 1 inch onto the exterior and 6 inches up each side, and the second overlaps it by at least 1 inch. Beads of sealant then go across the sill before the door is set. The same guide gives separate steps for a formed sill pan, with its outer lip flush against the outside of the opening, and for doors set on a concrete slab. Ask which method your installer will use."
+            },
+            {
+              "title": "Shims, screws and foam",
+              "text": "Pella calls for a shim behind every hinge and at each locking point, so the hardware does not flex, and for screws and shims no more than 16 inches apart, with the last ones 3 to 6 inches from each corner. The gap between the frame and the framing is then filled with low-expansion, low-pressure window and door foam, never high-pressure or latex foam, placed between the frame and the rough opening and not between the jamb and the door panel."
+            }
+          ]
+        },
+        {
+          "title": "Before you order",
+          "img": "/gallery/FrontDoorInstall.jpeg",
+          "imgAlt": "Fiberglass entry door with decorative glass installed in Richmond, VA, by MAS Contractors",
+          "items": [
+            {
+              "title": "What is outside the door matters",
+              "text": "Pella warns that not every door or sill type is rated for water performance, and asks you to check the product against where it will go before you buy. Where the exposure is more than the door is rated for, its guide says to install it under an overhang deep enough to reach a 45-degree line from the sill and to slope the outside surface 2 degrees away from the door, or to use a step-down. A door with no roof over it, opening onto a flat patio, is the hardest case."
+            },
+            {
+              "title": "How ENERGY STAR rates doors",
+              "text": "ENERGY STAR treats doors differently from windows. Most doors have less glass than a window, so they can insulate better, and their criteria depend on how much glass they have (the glazing level) and on ratings certified by the National Fenestration Rating Council (NFRC). ENERGY STAR places Chesterfield County, Henrico County and the City of Richmond in its North-Central climate zone, so ask for a door certified for that zone, and compare the label of the exact style you are buying."
+            },
+            {
+              "title": "Older doors and lead paint",
+              "text": "The EPA says worn lead-based paint on surfaces that rub, such as doors and window sills, can produce hazardous chips and dust, and that about three-quarters of U.S. homes built before 1978 still contain some. In general, anyone paid to disturb painted surfaces in a pre-1978 home must be an EPA-certified firm using lead-safe work practices, and ENERGY STAR says the contractor must give you a lead-hazard brochure before a door replacement begins. Pella's guide repeats the warning for removing old doors."
+            }
+          ]
+        }
+      ],
+      "layers": [
+        {
+          "name": "Door and threshold",
+          "note": "Panel and frame, set level and shimmed at every hinge.",
+          "kind": "door"
+        },
+        {
+          "name": "Sill flashing tape",
+          "note": "Two overlapping pieces, turned up each side of the opening.",
+          "kind": "membrane"
+        },
+        {
+          "name": "House wrap",
+          "note": "Cut and folded into the opening, then lapped over the top.",
+          "kind": "wrap"
+        },
+        {
+          "name": "Subfloor",
+          "note": "The floor panel the threshold sits on. It must be level.",
+          "kind": "osb"
+        },
+        {
+          "name": "Rough opening",
+          "note": "Framing with solid blocking, checked for plumb and level.",
+          "kind": "studs"
+        }
+      ],
+      "reviewed": "2026-11-28",
+      "references": [
+        {
+          "name": "Virginia Administrative Code 13VAC5-63-80: Uniform Statewide Building Code, Section 108 (permits and exemptions)",
+          "url": "https://law.lis.virginia.gov/admincode/title13/agency5/chapter63/section80/"
+        },
+        {
+          "name": "Chesterfield County: Residential Permits and Inspections Process",
+          "url": "https://www.chesterfield.gov/4030/Residential-Permits-and-Inspections-Proc"
+        },
+        {
+          "name": "Code of Virginia § 54.1-402: exemptions from architect and engineer licensing",
+          "url": "https://law.lis.virginia.gov/vacode/title54.1/chapter4/section54.1-402/"
+        },
+        {
+          "name": "Pella: 250 Series hinged patio door installation instructions (2024)",
+          "url": "https://media.pella.com/professional/installation/GIF-000002948-_V989418.pdf"
+        },
+        {
+          "name": "ENERGY STAR: Residential Windows, Doors and Skylights",
+          "url": "https://www.energystar.gov/products/res_windows_doors_skylights"
+        },
+        {
+          "name": "ENERGY STAR: What makes windows, doors and skylights ENERGY STAR?",
+          "url": "https://www.energystar.gov/products/residential_windows_doors_and_skylights/key_product_criteria"
+        },
+        {
+          "name": "ENERGY STAR: Windows, Doors and Skylights Climate Zone Finder",
+          "url": "https://www.energystar.gov/products/building_products/residential_windows_doors_and_skylights/climate_zone/search"
+        },
+        {
+          "name": "U.S. EPA: Lead Renovation, Repair and Painting Program",
+          "url": "https://www.epa.gov/lead/renovation-repair-and-painting-program"
+        },
+        {
+          "name": "IRS: Energy Efficient Home Improvement Credit",
+          "url": "https://www.irs.gov/credits-deductions/energy-efficient-home-improvement-credit"
+        }
+      ]
+    }
   },
   {
     "slug": "trim-carpentry",
@@ -1276,6 +2045,18 @@
       {
         "question": "What's the best way to add trim to a room that currently has none?",
         "answer": "Start with base molding and door casings — highest visual impact per dollar. Add crown molding if ceilings are 9 feet or higher, and consider board and batten or wainscoting for dining rooms, hallways, and entryways. We design complete trim packages for individual rooms or whole homes that are cohesive in style and properly scaled to your ceiling heights and architectural character."
+      },
+      {
+        "question": "Can I remove the old trim myself before you start?",
+        "answer": "You can, but if your home was built before 1978, read EPA's guidance first. EPA says the RRP Rule generally does not apply to homeowners working on their own home (it does if you rent out part of it, run a child care business there or flip houses), but it recommends hiring a lead-safe certified contractor, and if you do it yourself, using lead-safe practices: plastic on the floor, sealed doors, forced-air heating and cooling off, and a disposable N-100 respirator. Tell us what you removed, so we can plan cleanup and the new trim around it."
+      },
+      {
+        "question": "What is the difference between rough carpentry and finish carpentry?",
+        "answer": "Rough carpentry is the framing: studs, joists and rafters that carry the house and end up hidden behind drywall. When it is part of a permitted project, it is the work a county framing inspection looks at. Finish carpentry is everything you see and touch afterward: baseboard, door and window casing, crown molding, wainscoting, stair parts and built-ins. It is judged by tight joints, straight lines and a surface ready for paint. Many projects need both, and we handle both, so the framing is set up for the trim that goes on it."
+      },
+      {
+        "question": "Should my exterior trim be wood, fiber cement or PVC?",
+        "answer": "Each one comes with its own manufacturer rules. James Hardie's fiber cement trim must be painted with 100% acrylic paint within 180 days if primed, and cannot be stained or painted with oil-based paint. AZEK's PVC trim resists rot and moisture and comes in white; if you want a dark color, AZEK requires paint from its approved list to avoid warping. Wood can also be stained, which James Hardie does not allow on its products, but it depends on paint and flashing to stay dry. Whatever you choose, ask for the manufacturer's installation document and keep it with your warranty."
       }
     ],
     "keywords": [
@@ -1316,7 +2097,124 @@
       "N95 dust mask (MDF dust)",
       "Work gloves",
       "Knee pads (base trim installation)"
-    ]
+    ],
+    "guide": {
+      "title": "Trim Carpentry in Chesterfield & Richmond: What to Know Before You Start",
+      "intro": "Trim is the last layer of a room and the first thing people notice. Inside, the rules are light; outside, trim is part of how the wall sheds water, and in an older home the paint on it may contain lead. Here is what the code, the EPA and the manufacturers say.",
+      "chapters": [
+        {
+          "title": "Permits and rules",
+          "items": [
+            {
+              "title": "Do you need a permit?",
+              "text": "Usually not. Virginia's statewide building code (13VAC5-63-80, Section 108) lists installing or replacing cabinetry or trim, and applying paint or wallpaper, among the ordinary repairs that need no permit. Chesterfield County also lists installing or refurbishing cabinetry and painting as no-permit work. The picture changes when a built-in means moving, adding or removing a wall, or enlarging a door or window opening: Chesterfield requires a building permit for those. Henrico and the City of Richmond may handle things differently, so confirm with their building departments."
+            },
+            {
+              "title": "Homes built before 1978: lead-safe rules",
+              "text": "The U.S. EPA's Renovation, Repair and Painting (RRP) Rule says anyone paid to do work that disturbs paint in a home built before 1978 must be certified in lead-safe work practices, and EPA names carpentry among the covered trades. Virginia is not on EPA's list of states that run their own program, so the federal rule applies here. Small jobs that disturb 6 square feet or less of paint per room inside, or 20 square feet or less outside, are exempt. Ask any contractor for their firm's lead-safe certification before old trim comes off."
+            },
+            {
+              "title": "Built-ins inside a bigger permitted project",
+              "text": "When trim and built-ins are part of work that does need a permit, such as an addition or a finished basement, Chesterfield's submittal page tells applicants not to send cabinetry, stair or other non-structural details, because plan reviewers do not review them. That means the drawings you approve with your contractor are the only plan for those pieces. Get the layout, sizes and finish of each built-in in writing before the shop work starts."
+            }
+          ]
+        },
+        {
+          "title": "Exterior trim: part of the weather barrier",
+          "items": [
+            {
+              "title": "Fiber cement trim",
+              "text": "James Hardie's HardieTrim instructions call its boards decorative and non-load-bearing, and require wood or steel backing behind them and a water-resistive barrier behind the wall. They ask for flashing over every horizontal trim piece that sticks out, a 1/8-inch gap between siding and trim that is then caulked, and a 1/4-inch gap above horizontal flashing that is not caulked. Primed boards must be painted within 180 days with 100% acrylic paint, cut edges sealed, and the trim never left sitting in standing water."
+            },
+            {
+              "title": "PVC trim",
+              "text": "AZEK's technical data sheet describes its trim as cellular PVC made to resist rot and moisture. It recommends stainless steel or hot-dipped galvanized fasteners, a fastener within 2 inches of each end and every 16 inches or less, two across on boards up to 8 inches wide and three on wider ones, glue at every PVC-to-PVC joint, and glued scarf joints on long runs like fascia and band boards. If you paint it a dark color, AZEK says to use its approved paint list: the wrong paint can overheat the board and make it warp or buckle."
+            },
+            {
+              "title": "Where trim meets the roof and the ground",
+              "text": "The HardieTrim instructions ask for 1 to 2 inches of clearance between the roofing and the bottom edge of the trim, with flashing at the roof-to-wall joint installed per the roofing manufacturer, at least 1 inch between gutter end caps and the trim, and 1 to 2 inches above decks, paths, steps and driveways. They also note that the ground next to the house should slope away, typically at least 6 inches in the first 10 feet. Trim that sits in splash water is the trim that fails first."
+            }
+          ]
+        },
+        {
+          "title": "Inside an older home",
+          "img": "/gallery/FinishCarpentryGalery5.png",
+          "imgAlt": "Door casing and crown molding installed in North Chesterfield, VA, by MAS Contractors",
+          "items": [
+            {
+              "title": "Testing the old paint",
+              "text": "EPA says paint testing is not required by the RRP Rule, but unless there is documentation that the paint is not lead-based, the rule's requirements apply. Testing must be done by a qualified person on every surface the work will affect: a certified renovator with an EPA-recognized test kit, a certified lead inspector or risk assessor with an X-ray fluorescence instrument, or paint chip samples sent to a recognized lab. If your home was built before 1978 and nobody has tested, plan the job as if the trim has lead paint."
+            },
+            {
+              "title": "Setting up the room",
+              "text": "EPA's lead-safe steps for this kind of work start before the first nail is pulled: move furniture, rugs, curtains and household items out of the room, wrap what cannot be moved in plastic sheeting, cover the floor with plastic, close and seal the doors, turn off forced-air heating and cooling, cover the vents, and close the windows. It takes a little extra time, and it is what keeps dust from old casing and baseboard in one room instead of the whole house."
+            }
+          ]
+        }
+      ],
+      "layers": [
+        {
+          "name": "Trim board",
+          "note": "Fiber cement, PVC or wood around openings and corners.",
+          "kind": "board"
+        },
+        {
+          "name": "Flashing",
+          "note": "Metal over horizontal trim so water runs off, not in.",
+          "kind": "flash"
+        },
+        {
+          "name": "House wrap",
+          "note": "The water-resistive barrier behind trim and siding.",
+          "kind": "wrap"
+        },
+        {
+          "name": "Sheathing",
+          "note": "The wall panels the trim fastens through.",
+          "kind": "osb"
+        },
+        {
+          "name": "Studs",
+          "note": "The wood backing the trim must be nailed into.",
+          "kind": "studs"
+        }
+      ],
+      "reviewed": "2026-11-28",
+      "references": [
+        {
+          "name": "Virginia Administrative Code 13VAC5-63-80: Uniform Statewide Building Code, Section 108 (permits and exemptions)",
+          "url": "https://law.lis.virginia.gov/admincode/title13/agency5/chapter63/section80/"
+        },
+        {
+          "name": "Chesterfield County: Residential Permits and Inspections Process",
+          "url": "https://www.chesterfield.gov/4030/Residential-Permits-and-Inspections-Proc"
+        },
+        {
+          "name": "Chesterfield County: Residential Project Requirements and Application Submittal",
+          "url": "https://www.chesterfield.gov/4403/Residential-Project-Requirements-and-App"
+        },
+        {
+          "name": "U.S. EPA: Lead Renovation, Repair and Painting Program",
+          "url": "https://www.epa.gov/lead/lead-renovation-repair-and-painting-program"
+        },
+        {
+          "name": "U.S. EPA: Renovation, Repair and Painting Program, Contractors",
+          "url": "https://www.epa.gov/lead/renovation-repair-and-painting-program-contractors"
+        },
+        {
+          "name": "U.S. EPA: Lead-Safe Renovations for DIYers",
+          "url": "https://www.epa.gov/lead/renovation-repair-and-painting-program-do-it-yourselfers"
+        },
+        {
+          "name": "James Hardie: HardieTrim installation requirements, primed and ColorPlus products (effective September 2013)",
+          "url": "https://images.thdstatic.com/catalog/pdfImages/0b/0bce4aa8-3ce7-4b79-81cd-c35984e8441c.pdf"
+        },
+        {
+          "name": "AZEK Exteriors: AZEK Classic White Trim technical data sheet (08/25)",
+          "url": "https://spec.azek.com/wp-content/uploads/2025/10/AE_TechnicalDataSheet_ClassicTrim_0925.pdf"
+        }
+      ]
+    }
   },
   {
     "slug": "room-additions",
@@ -1395,6 +2293,18 @@
       {
         "question": "Will a custom room addition increase my home value in Richmond?",
         "answer": "Finished square footage generally increases appraised value in Richmond. Sunrooms and bonus rooms add living space that Richmond buyers actively seek — particularly home offices since 2020. The real return is years of daily use at a fraction of the cost of moving to a larger home."
+      },
+      {
+        "question": "Can I turn my screened porch or deck into a sunroom?",
+        "answer": "Often, yes, but it is permit work: Chesterfield's list includes converting an existing deck or porch to a Florida room (sunroom). The county's inspection table lists a footing inspection for sunrooms, so the posts and footings that held a porch now have to carry walls, windows and a roof. We check the existing framing and supports first, and if they are not suitable we plan new ones. If the room will be heated, plan for the insulation inspection too."
+      },
+      {
+        "question": "Can I turn my attic into a bedroom or office?",
+        "answer": "Finishing off an unfinished attic needs a building permit in Chesterfield. The plans must include a cross-section showing the new and existing framing, the insulation and the ceiling heights, and the size and direction of the floor joists. That is where many attics fall short: joists that were sized as a ceiling may not be a floor, and the roof shape limits headroom. We check the framing and the stair location before you commit, and the work is inspected at framing, insulation and final."
+      },
+      {
+        "question": "Will my current heating and cooling handle the new room?",
+        "answer": "It depends on the system, the ducts and the room, so it should be checked before framing. In Chesterfield, adding three or more ducts to a forced-air system or installing a system for an addition calls for rough-in and final mechanical inspections, and installing new equipment such as a heat pump or air conditioner needs a mechanical permit. In basements and sunrooms, also plan for humidity: the U.S. EPA recommends keeping indoor humidity below 60 percent."
       }
     ],
     "keywords": [
@@ -1437,7 +2347,124 @@
       "Fall protection (attic work)",
       "N95 dust mask (insulation)",
       "Hearing protection"
-    ]
+    ],
+    "guide": {
+      "title": "Room Additions in Chesterfield & Richmond: What to Know Before You Start",
+      "intro": "A room addition usually means working with what the house already has: a porch turned into a sunroom, a small bump-out, an attic, a basement or the space over the garage. Each one has its own permit path and its own weak spots where the new room meets the old house, so here is what Chesterfield County and the code documents say.",
+      "chapters": [
+        {
+          "title": "Permits and rules",
+          "items": [
+            {
+              "title": "Which room projects need a permit",
+              "text": "Chesterfield County's list of projects that need a building permit includes converting an existing deck or porch to a Florida room (sunroom), building an addition onto the house, finishing off an unfinished attic, basement or room over a garage, moving, adding or removing a wall, and enlarging or adding a door or window opening. The state code (13VAC5-63-80, Section 108) also requires permits for new wiring, plumbing and mechanical work. Henrico and the City of Richmond may differ, so confirm with them."
+            },
+            {
+              "title": "Three-season or four-season: inspected differently",
+              "text": "The county's inspection table treats the two kinds of sunroom differently. A 3-season room (not heated) gets footing, projection, veneer, framing and final building inspections. A 4-season room (heated) adds an insulation inspection, which happens after framing is approved and before the insulation is covered. Decide early whether the room will be heated: it changes the walls, the windows, the heating plan and the inspections."
+            },
+            {
+              "title": "Finishing an attic or basement: what goes on paper",
+              "text": "For a finished attic or basement, Chesterfield asks for plans of the existing space, plans showing all new walls, framing, fixtures and room uses, and a cross-section showing new and existing framing, insulation and ceiling heights. Plan views must give the size and direction of floor and ceiling joists, and any space meant for future use has to be marked. The county's table lists framing, insulation and final building inspections for this work, plus the trade inspections."
+            }
+          ]
+        },
+        {
+          "title": "Where the new room meets the house",
+          "items": [
+            {
+              "title": "Roof tie-in",
+              "text": "When the roof of a sunroom or bump-out runs into an existing wall, that joint gets step flashing, and where the roof edge ends against the wall a kickout flashing turns water away from the siding. The James Hardie installation document cites the International Residential Code, R905.2.8.3, for the kickout: at least 4 inches high and 4 inches wide. It also recommends a self-adhering membrane on the wall before the trim goes on."
+            },
+            {
+              "title": "Foundation under a bump-out or porch",
+              "text": "Chesterfield's soil and footing rules (updated July 1, 2022) require a soil test for additions, with exceptions that include deck and screen porch additions and lots in the lower-probability area of the county's map. The county inspects the footing of an addition after the trench is dug and the steel is in. When a porch or deck becomes a sunroom, the county's table still lists a footing inspection, so the existing supports are part of the question; we check them before planning walls and a roof on top."
+            },
+            {
+              "title": "Heating, cooling and power for the new room",
+              "text": "Chesterfield requires a mechanical permit for new mechanical equipment, such as a heat pump or air conditioner, and its table calls for rough-in and final mechanical inspections when you add three or more ducts to a forced-air system or install a system for an addition. Wiring for an addition needs an electrical permit with rough-in and final inspections. The rough-ins are inspected before insulation and drywall, so the heating plan has to be settled before the walls close."
+            }
+          ]
+        },
+        {
+          "title": "Room by room",
+          "img": "/gallery/CustomRoomAdditions.png",
+          "imgAlt": "Custom room addition with matching exterior in North Chesterfield, VA, by MAS Contractors",
+          "items": [
+            {
+              "title": "The room over the garage",
+              "text": "Finishing a room over a garage is on Chesterfield's permit list. When the garage is being built with living space, the county's table adds insulation and final building inspections to the usual garage inspections, and its garage requirements call for a soil report for potentially habitable space, such as living space over a garage, where the property is in the Triassic Basin, the part of the county with more shrink-swell soil. Check this before you design a bonus room over a new garage."
+            },
+            {
+              "title": "Basements: solve the moisture first",
+              "text": "The U.S. EPA's guide to mold and moisture recommends keeping indoor humidity below 60 percent, ideally between 30 and 50 percent, making sure the ground slopes away from the foundation, and drying wet materials within 24 to 48 hours. For new work below grade, Chesterfield requires a drainage and waterproofing inspection before backfilling when the inside floor is lower than the outside grade. We look at grading, gutters and signs of water before planning any finishes."
+            },
+            {
+              "title": "Bump-out or full addition",
+              "text": "A bump-out extends the footprint of a room by a few feet, so in Chesterfield it falls under building an addition onto the house, with the same permit, plans and inspections. Opening the existing wall into the new space is structural work: enlarging an opening and moving or removing a wall are both on the county's permit list, and the plans must identify load-bearing walls and beams. A small footprint does not mean a small permit."
+            }
+          ]
+        }
+      ],
+      "layers": [
+        {
+          "name": "Siding",
+          "note": "Matched to the house and kept clear of the roof line.",
+          "kind": "lap"
+        },
+        {
+          "name": "Step and kickout flashing",
+          "note": "Metal that turns roof water away from the wall.",
+          "kind": "flash"
+        },
+        {
+          "name": "Self-adhering membrane",
+          "note": "Goes on the wall at the roof joint before the trim.",
+          "kind": "membrane"
+        },
+        {
+          "name": "House wrap",
+          "note": "The weather barrier behind the siding.",
+          "kind": "wrap"
+        },
+        {
+          "name": "Wall sheathing",
+          "note": "The existing wall the new roof leans against.",
+          "kind": "osb"
+        }
+      ],
+      "reviewed": "2026-11-28",
+      "references": [
+        {
+          "name": "Chesterfield County: Residential Permits and Inspections Process",
+          "url": "https://www.chesterfield.gov/4030/Residential-Permits-and-Inspections-Proc"
+        },
+        {
+          "name": "Chesterfield County: Residential Project Requirements and Application Submittal",
+          "url": "https://www.chesterfield.gov/4403/Residential-Project-Requirements-and-App"
+        },
+        {
+          "name": "Chesterfield County: Residential Soil Testing and Footing Design Requirements (PDF, updated July 1, 2022)",
+          "url": "https://www.chesterfield.gov/DocumentCenter/View/28533"
+        },
+        {
+          "name": "Chesterfield County: Requirements for Building a House or Addition, or for Finishing Off Space (PDF)",
+          "url": "https://www.chesterfield.gov/DocumentCenter/View/1422/Requirements-for-Building-a-House-or-Addition-PDF"
+        },
+        {
+          "name": "Virginia Administrative Code 13VAC5-63-80: Uniform Statewide Building Code, Section 108 (permits)",
+          "url": "https://law.lis.virginia.gov/admincode/title13/agency5/chapter63/section80/"
+        },
+        {
+          "name": "James Hardie: HardieTrim installation requirements (kickout flashing detail, effective September 2013)",
+          "url": "https://images.thdstatic.com/catalog/pdfImages/0b/0bce4aa8-3ce7-4b79-81cd-c35984e8441c.pdf"
+        },
+        {
+          "name": "U.S. EPA: A Brief Guide to Mold, Moisture and Your Home",
+          "url": "https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home"
+        }
+      ]
+    }
   },
   {
     "slug": "tile-work",
@@ -1516,6 +2543,18 @@
       {
         "question": "Can tile be installed over existing tile?",
         "answer": "In some cases, yes — if the existing tile is firmly bonded, level, and the substrate can handle the added weight and height. In wet areas like showers, we typically recommend full demo to inspect and replace the waterproofing — installing over a compromised membrane is the most common cause of shower failures."
+      },
+      {
+        "question": "Does a tile installer need a license in Virginia?",
+        "answer": "Virginia law says no person may engage in, or offer to engage in, contracting work without a contractor license (§ 54.1-1103), and the class follows the value of the work: Class C covers a single contract over $1,000 and under $30,000, with Classes B and A above that (§ 54.1-1100). A contractor license does not test tile skill, though. The Tile Council of North America notes that tile installers are not generally required to meet minimum trade-craft criteria, and points to programs such as the CTEF Certified Tile Installer and ACT certifications. Ask for the license, proof of insurance and any installer certification."
+      },
+      {
+        "question": "Why is my grout cracking?",
+        "answer": "The Tile Council of North America lists the most common causes: a floor that flexes too much, grout not packed fully into the joint (common on walls, and with sanded grout in joints narrower than 1/8 inch), grout mixed with too much water or additive, and grout re-mixed after it started to cure. Defective grout is the least likely cause. TCNA also says joints cannot be grouted over successfully: at least two-thirds of the old grout's depth must come out before regrouting. If the floor itself flexes, new grout will crack again, so that has to be fixed first."
+      },
+      {
+        "question": "Can tile go over vinyl or another old floor?",
+        "answer": "Sometimes. The Tile Council of North America says the whole build-up under the tile matters, not only the layer it bonds to, and that thin-set makers have specialty products designed to bond to specific surfaces. For plastic laminate, for example, TCNA says the surface must be clean, free of wax and well attached, and the floor below must meet the L/360 stiffness rule. Old vinyl raises another question: the EPA lists vinyl floor tiles, sheet-flooring backing and adhesives as possible sources of asbestos, so identify it before sanding or tearing it up."
       }
     ],
     "keywords": [
@@ -1557,6 +2596,163 @@
       "Hearing protection (tile saw)",
       "Chemical-resistant gloves (thinset & grout)",
       "Non-slip work boots"
-    ]
+    ],
+    "guide": {
+      "title": "Tile Installation in Chesterfield & Richmond: What to Know Before You Start",
+      "intro": "A tile floor or wall is only as good as the surface under it, and most tile problems start below the tile. Here is what Virginia's building code, Chesterfield County, the Tile Council of North America and tile-setting manufacturers say, so you know what to ask before anyone mixes mortar.",
+      "chapters": [
+        {
+          "title": "Permits and rules",
+          "items": [
+            {
+              "title": "New tile is a finish",
+              "text": "Virginia's statewide building code (13VAC5-63-80, Section 108) lists installing or replacing floor finishes, and replacing interior wall finishes in homes, as work that needs no permit. Chesterfield County gives installing new floor coverings as an example of no-permit work. So retiling a floor, a backsplash or a wall usually needs no permit. The work still has to meet the code, and a permit can still be required in a special flood hazard area."
+            },
+            {
+              "title": "When tile work needs a permit",
+              "text": "What sits under or behind the tile can change that. Chesterfield County requires a plumbing permit for installing new piping or fixtures and for installing or relocating fixtures, so moving a shower drain is plumbing work. Installing electrical wiring needs an electrical permit, which matters if a floor-warming system needs new wiring. Moving or removing a wall, or repairing damaged floor joists, needs a building permit. Henrico and the City of Richmond may differ, so confirm with them."
+            },
+            {
+              "title": "Old floors and asbestos",
+              "text": "The EPA lists vinyl floor tiles, the backing on vinyl sheet flooring, and adhesives among the places asbestos may be found, and says people can be exposed when such material is disturbed during repair and remodeling. Virginia's building code requires a permit for removing or disturbing asbestos-containing material during construction. If new tile is going where old vinyl is now, ask how the company will identify the old layers before it scrapes or grinds them."
+            }
+          ]
+        },
+        {
+          "title": "What is under the tile",
+          "items": [
+            {
+              "title": "Stiff enough",
+              "text": "The Tile Council of North America (TCNA) gives L/360 as the traditional minimum floor rigidity: the floor should not deflect more than its span divided by 360. Its usual minimums for tile over wood are joists 16 inches on center, a 3/4-inch subfloor and a 1/2-inch underlayment or a backer board made for tile, with the sheets laid long side across the joists. TCNA names excessive deflection as a common cause of cracked grout and, when severe, cracked tile."
+            },
+            {
+              "title": "Flat enough",
+              "text": "The installation standard ANSI A108.02, as quoted by Laticrete and the Ceramic Tile Education Foundation, allows the surface under tiles with all edges shorter than 15 inches to vary up to 1/4 inch in 10 feet. For tiles with at least one edge 15 inches or longer, the limit is 1/8 inch in 10 feet. Low spots should be filled with a patching or self-leveling compound, not extra thin-set: the Foundation explains that thick thin-set shrinks as it cures and pulls the tile out of line."
+            },
+            {
+              "title": "Uneven edges have a limit",
+              "text": "Lippage is the difference in height between the edges of neighboring tiles (ANSI A108.02, Section 4.3.7). The Ceramic Tile Education Foundation notes that for a 12 x 24-inch porcelain tile with a grout joint narrower than 1/4 inch, the allowable lippage is 1/32 inch, about the thickness of a credit card. TCNA adds that tile warpage, joint spacing, light at a low angle and polished surfaces all make lippage easier to see, and that an uneven substrate is a frequent cause."
+            }
+          ]
+        },
+        {
+          "title": "Choosing tile and keeping it sound",
+          "img": "/gallery/TileGalery4.png",
+          "imgAlt": "Large format tile floor installed in Midlothian, VA, by MAS Contractors",
+          "items": [
+            {
+              "title": "Is it really porcelain?",
+              "text": "Industry standards define porcelain tile as an impervious tile with water absorption of 0.5% or less, measured by the ASTM C373 test. TCNA warns that some tile sold as porcelain does not meet that standard; tile with the Porcelain Tile Certification Agency (PTCA) mark has been certified. TCNA also notes that porcelain is usually, but not always, frost resistant, and that it is harder to bond and cut than other tile, so the installer has to choose materials made for it."
+            },
+            {
+              "title": "Movement joints at edges and corners",
+              "text": "TCNA's Handbook recommends allowing for expansion and contraction in every tile installation. In a small room, a gap at the perimeter, often hidden by baseboard or shoe molding, is enough; larger areas need visible joints, placed more often where there is moisture or direct sun. Laticrete's guidance adds that movement joints are required at every change of plane, such as inside corners, coves and where stair treads meet risers, and that they need a soft joint, not rigid grout."
+            },
+            {
+              "title": "Full mortar contact",
+              "text": "TCNA lists poor thin-set coverage, thin-set applied in dabs, mortar used past its pot life and mortar disturbed while curing among the reasons tile loses its bond, sounds hollow or cracks. For floors in dry areas, TCNA says the adhesive should cover at least 80% of the area. Ask the installer how coverage is checked during the job, and which thin-set the tile and membrane manufacturers call for."
+            }
+          ]
+        }
+      ],
+      "layers": [
+        {
+          "name": "Tile & grout",
+          "note": "The surface you walk on and see.",
+          "kind": "tile"
+        },
+        {
+          "name": "Thin-set mortar",
+          "note": "Bonds the tile. It is not meant to flatten the floor.",
+          "kind": "thinset"
+        },
+        {
+          "name": "Underlayment or backer board",
+          "note": "A flat, stable layer made for tile.",
+          "kind": "board"
+        },
+        {
+          "name": "Subfloor",
+          "note": "Wood panels fastened to the joists.",
+          "kind": "osb"
+        },
+        {
+          "name": "Floor joists",
+          "note": "Their stiffness decides whether grout and tile crack.",
+          "kind": "studs"
+        }
+      ],
+      "reviewed": "2026-11-28",
+      "references": [
+        {
+          "name": "Virginia Administrative Code 13VAC5-63-80: Uniform Statewide Building Code, Section 108 (permits and exemptions)",
+          "url": "https://law.lis.virginia.gov/admincode/title13/agency5/chapter63/section80/"
+        },
+        {
+          "name": "Chesterfield County: Residential Permits and Inspections Process",
+          "url": "https://www.chesterfield.gov/4030/Residential-Permits-and-Inspections-Proc"
+        },
+        {
+          "name": "U.S. EPA: Learn About Asbestos",
+          "url": "https://www.epa.gov/asbestos/learn-about-asbestos"
+        },
+        {
+          "name": "Tile Council of North America: FAQ, Deflection",
+          "url": "https://tcnatile.com/resource-center/faq/deflection/"
+        },
+        {
+          "name": "Tile Council of North America: FAQ, Cracked/Loose Grout",
+          "url": "https://tcnatile.com/resource-center/faq/cracked-loose-grout/"
+        },
+        {
+          "name": "Tile Council of North America: FAQ, Lippage",
+          "url": "https://tcnatile.com/resource-center/faq/lippage/"
+        },
+        {
+          "name": "Tile Council of North America: FAQ, Porcelain vs. Non-Porcelain",
+          "url": "https://tcnatile.com/resource-center/faq/porcelain-vs-non-porcelain/"
+        },
+        {
+          "name": "Tile Council of North America: Porcelain Certification",
+          "url": "https://tcnatile.com/resource-center/porcelain-tile-certification/"
+        },
+        {
+          "name": "Tile Council of North America: FAQ, Movement Joint Placement",
+          "url": "https://tcnatile.com/resource-center/faq/placement/"
+        },
+        {
+          "name": "Tile Council of North America: FAQ, Hollow/Loose Tile",
+          "url": "https://tcnatile.com/resource-center/faq/hollow-loose-tile/"
+        },
+        {
+          "name": "Tile Council of North America: FAQ, Tile Over Other Flooring",
+          "url": "https://tcnatile.com/resource-center/faq/tile-over-other-flooring/"
+        },
+        {
+          "name": "Tile Council of North America: How to Find Qualified Labor",
+          "url": "https://tcnatile.com/resource-center/how-to-find-qualified-labor/"
+        },
+        {
+          "name": "Laticrete TDS 164: Lippage, Causes and Prevention",
+          "url": "https://cdn-global.laticrete.com/-/media/project/laticrete-international/shared/files/support-and-downloads/technical-datasheets/tds164.ashx?la=en"
+        },
+        {
+          "name": "Laticrete TDS-1252: Why Are Movement Joints Needed in Tile and Stone Installations?",
+          "url": "https://cdn-global.laticrete.com/-/media/project/laticrete-international/australia/product-documents/tds/tds-1252-0623-why-are-movement-joints-needed-in-tile--stone-installations1.pdf"
+        },
+        {
+          "name": "Ceramic Tile Education Foundation: Is Your Floor or Wall Flat Enough for Large Format Tile?",
+          "url": "https://www.ceramictilefoundation.org/blog/floor-or-wall-flat-enough-for-large-format-tile"
+        },
+        {
+          "name": "Code of Virginia § 54.1-1100: Contractors, definitions and license classes",
+          "url": "https://law.lis.virginia.gov/vacode/title54.1/chapter11/section54.1-1100/"
+        },
+        {
+          "name": "Code of Virginia § 54.1-1103: Necessity for license",
+          "url": "https://law.lis.virginia.gov/vacode/title54.1/chapter11/section54.1-1103/"
+        }
+      ]
+    }
   }
 ]

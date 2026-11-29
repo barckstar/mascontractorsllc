@@ -9,6 +9,7 @@ import Certifications from "./Certifications";
 import LocalBusiness from "./LocalBusiness";
 import Reviews from "./Reviews";
 import FAQ from "./FAQ";
+import SpecialtiesPrism from "./SpecialtiesPrism";
 import { BUSINESS } from "@/content/business";
 import { EASE, Eyebrow, PrimaryCta, Photo, Tape, reveal } from "./ui";
 import { BiRightArrowAlt } from "react-icons/bi";
@@ -317,12 +318,15 @@ export default function HomeContent({ reviews, posts, photos, services: allServi
                 </div>
             </section>
 
-            {/* 03 Featured projects + moving strip of real work */}
+            {/* 03 Specialties: 3D prism */}
+            <SpecialtiesPrism index="03" />
+
+            {/* 04 Featured projects + moving strip of real work */}
             <section className="py-24 md:py-32">
                 <div className="mx-auto max-w-7xl px-6 md:px-16">
                     <m.div {...reveal} className="mb-14 flex flex-col gap-6 md:flex-row md:items-end md:justify-between">
                         <div>
-                            <Eyebrow index="03" />
+                            <Eyebrow index="04" />
                             <h2 className="font-contrax text-3xl text-white md:text-6xl">
                                 {h.featuredA}<span className="text-[#9fe300]">{h.featuredB}</span>
                             </h2>
@@ -390,7 +394,7 @@ export default function HomeContent({ reviews, posts, photos, services: allServi
                 <div className="relative mx-auto max-w-7xl px-6 md:px-16">
                     <m.div {...reveal} className="mb-16 grid items-end gap-8 lg:grid-cols-2 lg:gap-20">
                         <div>
-                            <Eyebrow index="04">{h.buildEyebrow}</Eyebrow>
+                            <Eyebrow index="05">{h.buildEyebrow}</Eyebrow>
                             <h2 className="font-contrax text-3xl text-white md:text-5xl">
                                 {h.collabA}<span className="text-[#9fe300]">{h.collabB}</span>
                             </h2>
@@ -485,7 +489,7 @@ export default function HomeContent({ reviews, posts, photos, services: allServi
             <section className="mx-auto max-w-7xl px-6 py-20 md:px-16">
                 <m.div {...reveal} className="mb-12 flex items-end justify-between">
                     <div>
-                        <Eyebrow index="05">{h.blogEyebrow}</Eyebrow>
+                        <Eyebrow index="06">{h.blogEyebrow}</Eyebrow>
                         <h2 className="font-contrax text-3xl uppercase leading-tight text-white md:text-5xl">
                             {h.blogA}<span className="text-[#9fe300]">{h.blogB}</span>
                         </h2>

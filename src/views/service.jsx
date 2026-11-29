@@ -5,17 +5,12 @@ import { getServices, getServiceSummaries, getServiceBySlug, getPostSummaries } 
 import { RELATED } from "@/content/related";
 import { getDictionary } from "@/i18n/dictionaries";
 import { OG_LOCALE, SITE_URL, alternatesFor, localePath, siteUrl } from "@/i18n/config";
-import dynamic from "next/dynamic";
 import PageSections from "@/i18n/PageSections";
 import { pageTitle } from "@/i18n/metadata";
-
-const ServicePageContent = dynamic(() => import("@/components/ServicePageContent"), {
-    loading: () => (
-        <div className="bg-[#1e1e1e] min-h-screen flex items-center justify-center pt-32">
-            <div className="w-12 h-12 border-4 border-[#9fe300] border-t-transparent rounded-full animate-spin" />
-        </div>
-    ),
-});
+// Imported directly, not through next/dynamic + spinner: dynamic put the whole page in a
+// hidden Suspense boundary revealed by a script at the end of the HTML, which held the
+// first paint (and the LCP, the H1) back.
+import ServicePageContent from "@/components/ServicePageContent";
 
 // Same slugs in every language (en is the source of truth); scripts/check-i18n.mjs
 // fails the build if a language is missing one.

@@ -1,7 +1,7 @@
 "use client";
 import JsonLd from "@/components/JsonLd";
 import React, { useState } from "react";
-import { m, AnimatePresence } from "framer-motion";
+import { m } from "framer-motion";
 import { FaPlus, FaMinus } from "react-icons/fa";
 import { useI18n } from "@/i18n/I18nProvider";
 
@@ -74,22 +74,22 @@ export default function FAQ() {
                                 </div>
                             </button>
 
-                            <AnimatePresence>
-                                {activeIndex === index && (
-                                    <m.div
-                                        initial={{ height: 0, opacity: 0 }}
-                                        animate={{ height: "auto", opacity: 1 }}
-                                        exit={{ height: 0, opacity: 0 }}
-                                        transition={{ duration: 0.3 }}
-                                    >
-                                        <div className="px-6 md:px-7 pb-7">
-                                            <p className="text-gray-400 font-body text-base leading-relaxed border-t border-white/5 pt-5">
-                                                {faq.answer}
-                                            </p>
-                                        </div>
-                                    </m.div>
-                                )}
-                            </AnimatePresence>
+                            {/* The answer is always in the HTML (Google reads it and it matches
+                                the FAQPage schema); closed, it collapses to 0 height via CSS grid. */}
+                            <div
+                                inert={activeIndex !== index}
+                                className={`grid transition-[grid-template-rows,opacity] duration-300 ${
+                                    activeIndex === index ? "grid-rows-[1fr] opacity-100" : "grid-rows-[0fr] opacity-0"
+                                }`}
+                            >
+                                <div className="overflow-hidden">
+                                    <div className="px-6 md:px-7 pb-7">
+                                        <p className="text-gray-400 font-body text-base leading-relaxed border-t border-white/5 pt-5">
+                                            {faq.answer}
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
                         </m.div>
                     ))}
                 </div>

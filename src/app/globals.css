@@ -613,3 +613,104 @@ html[lang="es"] :is(h1, h2, h3) {
     opacity: 0;
   }
 }
+
+/* Home specialties prism (SpecialtiesPrism.jsx). A triangular prism: each face sits
+   width / (2 * tan 60°) ≈ 0.2887 × width from the axis. Compositor-only animations. */
+.prism-face {
+  --prism-z: 61px;
+}
+@media (min-width: 768px) {
+  .prism-face {
+    --prism-z: 77px;
+  }
+}
+.prism-sway {
+  animation: prism-sway 9s ease-in-out infinite;
+}
+@keyframes prism-sway {
+  0%,
+  100% {
+    transform: rotateX(-8deg) rotateZ(-1deg);
+  }
+  50% {
+    transform: rotateX(4deg) rotateZ(1deg) translateY(-10px);
+  }
+}
+.prism-sheen {
+  background: linear-gradient(105deg, transparent 35%, rgba(255, 255, 255, 0.16) 48%, transparent 60%);
+  transform: translateX(-120%);
+  animation: prism-sheen 5.2s ease-in-out infinite;
+}
+@keyframes prism-sheen {
+  0%,
+  55% {
+    transform: translateX(-120%);
+  }
+  80%,
+  100% {
+    transform: translateX(120%);
+  }
+}
+.prism-progress {
+  width: 100%;
+  transform-origin: left;
+  animation: prism-progress 5.2s linear both;
+}
+@keyframes prism-progress {
+  from {
+    transform: scaleX(0);
+  }
+}
+.specialty-fade {
+  animation: specialty-fade 0.5s ease-out both;
+}
+@keyframes specialty-fade {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .prism-sway,
+  .prism-sheen,
+  .prism-progress,
+  .specialty-fade {
+    animation: none;
+  }
+}
+
+/* Hero copy rise on service pages: transform only, so the text is visible (and counts
+   as LCP) from the first paint, before React loads. */
+.hero-rise {
+  animation: hero-rise 0.7s ease-out both;
+}
+
+@keyframes hero-rise {
+  from {
+    transform: translateY(20px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-rise {
+    animation: none;
+  }
+}
+
+/* Service guide photo bob. CSS instead of Framer Motion so the endless
+   loop runs on the compositor and costs no main-thread time. */
+.guide-float {
+  animation: guide-float 6s ease-in-out infinite;
+}
+
+@keyframes guide-float {
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .guide-float {
+    animation: none;
+  }
+}

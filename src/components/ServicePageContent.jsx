@@ -2,7 +2,7 @@
 import { BUSINESS } from "@/content/business";
 import React, { useState } from "react";
 import CtaGlow from "@/components/CtaGlow";
-import { m, AnimatePresence } from "framer-motion";
+import { m } from "framer-motion";
 import Image from "next/image";
 import Link from "next/link";
 import { FaCheckCircle, FaPlus, FaMinus, FaPhoneAlt, FaClock, FaDollarSign, FaExclamationTriangle, FaLightbulb, FaShieldAlt } from "react-icons/fa";
@@ -24,16 +24,14 @@ export default function ServicePageContent({ service, services: relatedServices,
             {/* ── Hero — the service's own real photo, faint behind the copy ── */}
             <section className="relative pt-44 pb-24 z-10 overflow-hidden">
                 <div className="absolute inset-0 z-0">
-                    <Image src={service.img} alt={service.imgAlt} fill sizes="100vw" quality={50} priority className="object-cover opacity-[0.12]" />
+                    {/* Decorative at 12% opacity: desktop only. On phones it was the LCP element and
+                        Lighthouse tied it to the JS bundle; without it the H1 text (in the HTML) is the LCP. */}
+                    <Image src={service.img} alt={service.imgAlt} fill sizes="100vw" quality={50} priority className="hidden md:block object-cover opacity-[0.12]" />
                     <div className="absolute inset-0 bg-gradient-to-b from-primary via-primary/95 to-primary" />
                 </div>
                 <div className="container relative mx-auto px-6 lg:px-16">
-                    <m.div
-                        initial={{ opacity: 0, y: 20 }}
-                        animate={{ opacity: 1, y: 0 }}
-                        transition={{ duration: 0.7 }}
-                        className="text-center"
-                    >
+                    {/* CSS rise (no opacity:0 waiting for React): the H1 paints with the HTML. */}
+                    <div className="hero-rise text-center">
                         <Link
                             href={href("/services")}
                             className="inline-flex items-center gap-2 text-secondary font-contrax text-xs tracking-widest mb-8 hover:gap-4 transition-all"
@@ -41,7 +39,7 @@ export default function ServicePageContent({ service, services: relatedServices,
                             <span className="rotate-180 inline-block"><BiRightArrowAlt size={16} /></span>
                             {s.allServices}
                         </Link>
-                        <h1 className="text-4xl md:text-6xl lg:text-7xl font-contrax text-white mb-6 uppercase tracking-wider leading-tight">
+                        <h1 className="text-[min(2.25rem,calc((100vw_-_40px)/11.5))] md:text-6xl lg:text-7xl font-contrax text-white mb-6 uppercase tracking-wider leading-tight">
                             {service.title.includes(", VA")
                                 ? <>{service.title.split(", VA")[0]}, <span className="text-secondary">VA</span></>
                                 : service.title
@@ -72,7 +70,7 @@ export default function ServicePageContent({ service, services: relatedServices,
                                 </m.button>
                             </a>
                         </div>
-                    </m.div>
+                    </div>
                 </div>
                 <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-full max-w-4xl h-64 bg-secondary/5 blur-[120px] rounded-full -z-10" />
             </section>
@@ -147,7 +145,7 @@ export default function ServicePageContent({ service, services: relatedServices,
                             <span className="text-secondary font-contrax tracking-[0.3em] uppercase text-xs mb-4 block">
                                 {s.processEyebrow}
                             </span>
-                            <h2 className="text-3xl md:text-5xl font-contrax text-white uppercase tracking-wide">
+                            <h2 className="text-2xl sm:text-3xl md:text-5xl font-contrax text-white uppercase tracking-wide">
                                 {s.processA}<span className="text-secondary">{s.processB}</span>
                             </h2>
                         </m.div>
@@ -197,7 +195,7 @@ export default function ServicePageContent({ service, services: relatedServices,
                                 viewport={{ once: true }}
                                 transition={{ delay: i * 0.08 }}
                             >
-                                <p className="text-4xl md:text-5xl font-contrax text-secondary mb-2 tabular-nums"><CountUp value={stat.value} /></p>
+                                <p className="text-[min(2.25rem,6vw)] sm:text-4xl lg:text-5xl font-contrax text-secondary mb-2 tabular-nums"><CountUp value={stat.value} /></p>
                                 <p className="text-gray-400 font-body text-sm uppercase tracking-wider">{stat.label}</p>
                             </m.div>
                         ))}
@@ -220,7 +218,7 @@ export default function ServicePageContent({ service, services: relatedServices,
                             <span className="text-secondary font-contrax tracking-[0.3em] uppercase text-xs mb-4 block">
                                 {s.costEyebrow}
                             </span>
-                            <h2 className="text-3xl md:text-5xl font-contrax text-white uppercase tracking-wide">
+                            <h2 className="text-2xl sm:text-3xl md:text-5xl font-contrax text-white uppercase tracking-wide">
                                 {s.costA}<span className="text-secondary">{s.costB}</span>{s.costC}
                             </h2>
                         </m.div>
@@ -242,7 +240,7 @@ export default function ServicePageContent({ service, services: relatedServices,
                                             {s.estimateLabel}
                                         </span>
                                     </div>
-                                    <p className="text-3xl md:text-4xl font-contrax text-white mb-2">
+                                    <p className="text-2xl sm:text-3xl md:text-4xl font-contrax text-white mb-2">
                                         {s.estimateValue}
                                     </p>
                                     <p className="text-gray-500 font-body text-sm">
@@ -258,7 +256,7 @@ export default function ServicePageContent({ service, services: relatedServices,
                                             {s.typicalTimeline}
                                         </span>
                                     </div>
-                                    <p className="text-3xl md:text-4xl font-contrax text-white mb-2">
+                                    <p className="text-2xl sm:text-3xl md:text-4xl font-contrax text-white mb-2">
                                         {service.costGuide.timeline}
                                     </p>
                                     <p className="text-gray-500 font-body text-sm">
@@ -322,7 +320,7 @@ export default function ServicePageContent({ service, services: relatedServices,
                             <span className="text-secondary font-contrax tracking-[0.3em] uppercase text-xs mb-4 block">
                                 {s.insightsEyebrow}
                             </span>
-                            <h2 className="text-3xl md:text-5xl font-contrax text-white uppercase tracking-wide">
+                            <h2 className="text-2xl sm:text-3xl md:text-5xl font-contrax text-white uppercase tracking-wide">
                                 {s.insightsA}<span className="text-secondary">{s.insightsB}</span>
                             </h2>
                         </m.div>
@@ -495,22 +493,22 @@ export default function ServicePageContent({ service, services: relatedServices,
                                         {activeIndex === index ? <FaMinus size={11} /> : <FaPlus size={11} />}
                                     </div>
                                 </button>
-                                <AnimatePresence>
-                                    {activeIndex === index && (
-                                        <m.div
-                                            initial={{ height: 0, opacity: 0 }}
-                                            animate={{ height: "auto", opacity: 1 }}
-                                            exit={{ height: 0, opacity: 0 }}
-                                            transition={{ duration: 0.3 }}
-                                        >
-                                            <div className="px-6 md:px-7 pb-7">
-                                                <p className="text-gray-400 font-body text-base leading-relaxed border-t border-white/5 pt-5">
-                                                    {item.answer}
-                                                </p>
-                                            </div>
-                                        </m.div>
-                                    )}
-                                </AnimatePresence>
+                                {/* The answer is always in the HTML (Google reads it and it matches
+                                    the FAQPage schema); closed, it collapses to 0 height via CSS grid. */}
+                                <div
+                                    inert={activeIndex !== index}
+                                    className={`grid transition-[grid-template-rows,opacity] duration-300 ${
+                                        activeIndex === index ? "grid-rows-[1fr] opacity-100" : "grid-rows-[0fr] opacity-0"
+                                    }`}
+                                >
+                                    <div className="overflow-hidden">
+                                        <div className="px-6 md:px-7 pb-7">
+                                            <p className="text-gray-400 font-body text-base leading-relaxed border-t border-white/5 pt-5">
+                                                {item.answer}
+                                            </p>
+                                        </div>
+                                    </div>
+                                </div>
                             </m.div>
                         ))}
                     </div>
@@ -587,7 +585,9 @@ export default function ServicePageContent({ service, services: relatedServices,
                                         href={href(`/services/${rel.slug}`)}
                                         className="inline-flex items-center gap-2 text-secondary font-contrax text-xs tracking-widest hover:gap-4 transition-all"
                                     >
-                                        {s.learnMore} <BiRightArrowAlt size={16} />
+                                        {s.learnMore}
+                                        <span className="sr-only"> {rel.shortTitle}</span>
+                                        <BiRightArrowAlt size={16} aria-hidden="true" />
                                     </Link>
                                 </div>
                             </m.div>
@@ -617,7 +617,7 @@ export default function ServicePageContent({ service, services: relatedServices,
                                     <div className="absolute inset-0 bg-gradient-to-br from-[#252525]/95 to-[#1a1a1a]/95" />
                                 </div>
                                 <div className="relative z-10 mx-auto max-w-3xl px-8 py-16 text-center md:px-16 md:py-20">
-                                    <h2 className="mb-6 font-contrax text-3xl uppercase leading-tight text-white md:text-5xl">
+                                    <h2 className="mb-6 font-contrax text-2xl sm:text-3xl uppercase leading-tight text-white md:text-5xl">
                                         {s.ctaA}<span className="text-secondary">{s.ctaB}</span>{s.ctaC}
                                     </h2>
                                     <p className="mx-auto mb-10 max-w-xl font-body text-lg text-gray-300">

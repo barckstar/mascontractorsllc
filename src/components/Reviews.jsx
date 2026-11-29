@@ -146,7 +146,7 @@ export default function Reviews({ data = REVIEWS_SNAPSHOT }) {
                 ) : (
                     <p className="text-center text-gray-400 font-body max-w-xl mx-auto">
                         {r.emptyText}{" "}
-                        <a href={mapsUrl} target="_blank" rel="noopener noreferrer" className="text-secondary hover:underline">
+                        <a href={mapsUrl} target="_blank" rel="noopener noreferrer" className="text-secondary underline underline-offset-4 hover:text-white">
                             {r.emptyLink}
                         </a>
                         .

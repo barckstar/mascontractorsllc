@@ -136,6 +136,8 @@ al Chromium), con calentamiento y mediana de 3: entre corridas varía ±5–10 p
 No hacer pushes solo para medir: cada push a una rama despliega un preview en Vercel.
 
 - **Medido el 2026-11-18:** quitar `next/dynamic` + spinner de about/contact/gallery/service/services no mejoró Lighthouse móvil de forma medible (misma mediana ±5 puntos, 4 corridas por página); por eso siguen con `dynamic`. La home sale ~86 y esas páginas 77–83.
+- **2026-11-28, página de servicio:** ya **no** usa `dynamic`. Con él, todo el contenido iba dentro de un `<div hidden>` de Suspense que solo se mostraba al correr un script al final del HTML. En móvil el LCP era la foto decorativa del héroe (al 12 %); ahora esa foto es solo de escritorio y el H1 se pinta con el HTML (animación `hero-rise` en CSS, sin `opacity:0`). LCP simulado: de ~4.8 s a ~3.8 s. El resto lo pesa el JS (Framer Motion + React) en la simulación de Lighthouse; la pintura real observada es ~1 s.
+- Animaciones en bucle (foto flotante de la guía, prisma de la home): **CSS**, no Framer Motion, para que no ocupen el hilo principal.
 - No envolver el contenido de una página con `next/dynamic` + spinner: el hero
   llega por streaming y solo se muestra cuando corre el script de React (retrasa FCP y LCP).
 - Las imágenes decorativas del hero que acaban siendo el LCP llevan `priority`.
