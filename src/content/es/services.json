@@ -300,38 +300,82 @@
     "guide": {
             "title": "Cambio de techo en Chesterfield y Richmond: lo que debe saber antes de empezar",
             "intro": "Un techo es un sistema, no solo tejas: la membrana de base, la impermeabilización en aleros y limahoyas, el borde de goteo, la ventilación y los tapajuntas tienen que funcionar juntos. Esto es lo que dicen el código, el condado de Chesterfield y los fabricantes de tejas, para que sepa qué preguntar antes de firmar.",
-            "items": [
+            "chapters": [
                 {
-                    "title": "¿Necesita permiso?",
-                    "text": "El código de construcción estatal de Virginia (13VAC5-63-80, Sección 108) exime de permiso el reemplazo de cualquier cantidad de cubierta de techo en una vivienda de una o dos familias, salvo que la casa esté en una zona con velocidad de viento de diseño mayor de 100 mph, y también el reemplazo de hasta 256 pies cuadrados de tablero (decking). Cambiar 100 pies cuadrados o menos de cubierta está exento en todas las zonas de viento. El condado de Chesterfield incluye el cambio de techo y de tejas entre los trabajos que no necesitan permiso. Aun así puede pedirse permiso en un distrito histórico o en una zona especial de riesgo de inundación, para reparaciones estructurales y para retirar o alterar asbesto. Henrico y la ciudad de Richmond pueden ser distintos, así que confírmelo con ellos."
+                    "title": "Permisos y reglas",
+                    "items": [
+                        {
+                            "title": "¿Necesita permiso?",
+                            "text": "El código de construcción estatal de Virginia (13VAC5-63-80, Sección 108) exime de permiso el reemplazo de cualquier cantidad de cubierta de techo en una vivienda de una o dos familias, salvo que la casa esté en una zona con velocidad de viento de diseño mayor de 100 mph, y también el reemplazo de hasta 256 pies cuadrados de tablero (decking). Cambiar 100 pies cuadrados o menos de cubierta está exento en todas las zonas de viento. El condado de Chesterfield incluye el cambio de techo y de tejas entre los trabajos que no necesitan permiso. Aun así puede pedirse permiso en un distrito histórico o en una zona especial de riesgo de inundación, para reparaciones estructurales y para retirar o alterar asbesto. Henrico y la ciudad de Richmond pueden ser distintos, así que confírmelo con ellos."
+                        },
+                        {
+                            "title": "Sin permiso no quiere decir sin reglas",
+                            "text": "Un cambio de techo sin permiso igual tiene que cumplir el código de construcción, incluidos los tapajuntas, la membrana de base, la fijación y la ventilación. Como ningún inspector del condado lo revisa, pida a su contratista por escrito cómo se hará cada cosa."
+                        }
+                    ]
                 },
                 {
-                    "title": "Sin permiso no quiere decir sin reglas",
-                    "text": "Un cambio de techo sin permiso igual tiene que cumplir el código de construcción, incluidos los tapajuntas, la membrana de base, la fijación y la ventilación. Como ningún inspector del condado lo revisa, pida a su contratista por escrito cómo se hará cada cosa."
+                    "title": "Qué lleva un techo",
+                    "items": [
+                        {
+                            "title": "Qué incluye un cambio de techo",
+                            "text": "Cuente con retirar las capas viejas, revisar el tablero cuando queda al descubierto, membrana de base nueva, una membrana impermeable autoadhesiva en aleros y limahoyas, borde de goteo, tapajuntas nuevos en chimeneas, paredes y tubos, y una ventilación adecuada para el ático. Pida a cada empresa que liste esas partidas con marcas, para que dos presupuestos comparen el mismo trabajo."
+                        },
+                        {
+                            "title": "Los techos se miden en cuadros",
+                            "text": "Un cuadro (square) son 100 pies cuadrados de techo. La página técnica de Owens Corning de sus tejas Duration indica 3 paquetes por cuadro, así que un presupuesto en cuadros habla de superficie, no de cuántos paquetes trae el camión."
+                        },
+                        {
+                            "title": "Donde el techo toca una pared",
+                            "text": "En la unión entre el techo y una pared lateral se ponen tapajuntas escalonados, y donde el borde del techo termina contra la pared un desviador de agua (kickout) aleja el agua del revestimiento. El documento de instalación de James Hardie cita el International Residential Code, R905.2.8.3, para ese desviador: al menos 4 pulgadas de alto y 4 de ancho. La falta de este desviador es una causa común de podredumbre dentro de la pared de abajo."
+                        }
+                    ]
                 },
                 {
-                    "title": "Qué incluye un cambio de techo",
-                    "text": "Cuente con retirar las capas viejas, revisar el tablero cuando queda al descubierto, membrana de base nueva, una membrana impermeable autoadhesiva en aleros y limahoyas, borde de goteo, tapajuntas nuevos en chimeneas, paredes y tubos, y una ventilación adecuada para el ático. Pida a cada empresa que liste esas partidas con marcas, para que dos presupuestos comparen el mismo trabajo."
+                    "title": "Clima, color y seguridad",
+                    "img": "/gallery/Roofing.jpeg",
+                    "imgAlt": "Cambio de techo con tejas arquitectónicas en el condado de Chesterfield, VA, por MAS Contractors",
+                    "items": [
+                        {
+                            "title": "Instalar en invierno",
+                            "text": "El boletín de clima frío de Owens Corning trata las instalaciones a 40 °F o menos: las tiras autoadhesivas pueden no activarse enseguida y puede hacer falta sellar las tejas a mano para que resistan el viento. Se puede techar en invierno, pero siguiendo ese procedimiento."
+                        },
+                        {
+                            "title": "Elija el color con una muestra",
+                            "text": "Owens Corning advierte que las pantallas muestran los colores de forma distinta y recomienda pedir una muestra física. Mírela al aire libre, junto al revestimiento y las molduras, antes de decidir."
+                        },
+                        {
+                            "title": "Techos antiguos: asbesto",
+                            "text": "La EPA de EE. UU. dice que puede haber asbesto en tejas y revestimientos antiguos, y que la exposición puede ocurrir cuando el material se altera. Retirar o alterar asbesto requiere permiso según el código estatal, por eso revisamos los techos antiguos antes de quitarlos."
+                        }
+                    ]
+                }
+            ],
+            "layers": [
+                {
+                    "name": "Tejas",
+                    "note": "Lo que se ve. Desvía la lluvia y recibe el sol.",
+                    "kind": "shingle"
                 },
                 {
-                    "title": "Los techos se miden en cuadros",
-                    "text": "Un cuadro (square) son 100 pies cuadrados de techo. La página técnica de Owens Corning de sus tejas Duration indica 3 paquetes por cuadro, así que un presupuesto en cuadros habla de superficie, no de cuántos paquetes trae el camión."
+                    "name": "Membrana de base",
+                    "note": "Una segunda capa de protección bajo las tejas.",
+                    "kind": "wrap"
                 },
                 {
-                    "title": "Donde el techo toca una pared",
-                    "text": "En la unión entre el techo y una pared lateral se ponen tapajuntas escalonados, y donde el borde del techo termina contra la pared un desviador de agua (kickout) aleja el agua del revestimiento. El documento de instalación de James Hardie cita el International Residential Code, R905.2.8.3, para ese desviador: al menos 4 pulgadas de alto y 4 de ancho. La falta de este desviador es una causa común de podredumbre dentro de la pared de abajo."
+                    "name": "Barrera de hielo y agua",
+                    "note": "Membrana autoadhesiva en aleros y limahoyas.",
+                    "kind": "membrane"
                 },
                 {
-                    "title": "Instalar en invierno",
-                    "text": "El boletín de clima frío de Owens Corning trata las instalaciones a 40 °F o menos: las tiras autoadhesivas pueden no activarse enseguida y puede hacer falta sellar las tejas a mano para que resistan el viento. Se puede techar en invierno, pero siguiendo ese procedimiento."
+                    "name": "Tablero del techo",
+                    "note": "Las tablas donde se clava todo. Lo revisamos al quitar el techo viejo.",
+                    "kind": "osb"
                 },
                 {
-                    "title": "Elija el color con una muestra",
-                    "text": "Owens Corning advierte que las pantallas muestran los colores de forma distinta y recomienda pedir una muestra física. Mírela al aire libre, junto al revestimiento y las molduras, antes de decidir."
-                },
-                {
-                    "title": "Techos antiguos: asbesto",
-                    "text": "La EPA de EE. UU. dice que puede haber asbesto en tejas y revestimientos antiguos, y que la exposición puede ocurrir cuando el material se altera. Retirar o alterar asbesto requiere permiso según el código estatal, por eso revisamos los techos antiguos antes de quitarlos."
+                    "name": "Vigas",
+                    "note": "El armazón que sostiene el techo.",
+                    "kind": "studs"
                 }
             ],
             "reviewed": "2026-11-28",
@@ -733,38 +777,82 @@
     "guide": {
             "title": "Revestimiento en Chesterfield y Richmond: lo que debe saber antes de empezar",
             "intro": "El revestimiento es el impermeable de su casa. Los paneles que se ven son solo una parte: lo que detiene el agua es la barrera que va detrás y los tapajuntas en cada ventana, puerta y unión con el techo. Esto es lo que dicen el código, el condado y los fabricantes, para que pueda comparar ofertas en igualdad de condiciones.",
-            "items": [
+            "chapters": [
                 {
-                    "title": "¿Necesita permiso?",
-                    "text": "El código de construcción estatal de Virginia (13VAC5-63-80, Sección 108) exime de permiso el reemplazo de cualquier cantidad de revestimiento en una vivienda de una o dos familias, salvo que la casa esté en una zona con velocidad de viento de diseño mayor de 100 mph. El funcionario de construcción puede pedir permiso en un distrito histórico designado por la localidad o en una zona especial de riesgo de inundación. El condado de Chesterfield incluye la reparación de revestimiento entre los trabajos que no necesitan permiso. Los trabajos que tocan la estructura, como cambiar el armazón de una pared, o que retiran o alteran asbesto sí necesitan permiso. Henrico y la ciudad de Richmond pueden manejarlo distinto, así que confírmelo con sus departamentos de construcción."
+                    "title": "Permisos y reglas",
+                    "items": [
+                        {
+                            "title": "¿Necesita permiso?",
+                            "text": "El código de construcción estatal de Virginia (13VAC5-63-80, Sección 108) exime de permiso el reemplazo de cualquier cantidad de revestimiento en una vivienda de una o dos familias, salvo que la casa esté en una zona con velocidad de viento de diseño mayor de 100 mph. El funcionario de construcción puede pedir permiso en un distrito histórico designado por la localidad o en una zona especial de riesgo de inundación. El condado de Chesterfield incluye la reparación de revestimiento entre los trabajos que no necesitan permiso. Los trabajos que tocan la estructura, como cambiar el armazón de una pared, o que retiran o alteran asbesto sí necesitan permiso. Henrico y la ciudad de Richmond pueden manejarlo distinto, así que confírmelo con sus departamentos de construcción."
+                        },
+                        {
+                            "title": "Sin permiso no quiere decir sin reglas",
+                            "text": "Un trabajo de revestimiento sin permiso igual tiene que cumplir el código de construcción, pero ningún inspector del condado viene a revisarlo. Por eso los detalles de instalación de abajo, y la forma de trabajar de su contratista, son el único control de calidad que tiene su casa."
+                        }
+                    ]
                 },
                 {
-                    "title": "Sin permiso no quiere decir sin reglas",
-                    "text": "Un trabajo de revestimiento sin permiso igual tiene que cumplir el código de construcción, pero ningún inspector del condado viene a revisarlo. Por eso los detalles de instalación de abajo, y la forma de trabajar de su contratista, son el único control de calidad que tiene su casa."
+                    "title": "Elegir el material",
+                    "items": [
+                        {
+                            "title": "Fibrocemento: plazo de pintura y bordes cortados",
+                            "text": "El documento de instalación de James Hardie dice que sus productos con imprimación deben pintarse dentro de los 180 días, y los que no la tienen dentro de los 90 días, con pintura 100 % acrílica, y que cada borde cortado debe sellarse, pintarse o imprimarse. Pregunte quién se encarga de ese calendario de pintura antes de empezar. Los productos ColorPlus vienen pintados de fábrica y no necesitan ese paso."
+                        },
+                        {
+                            "title": "Vinilo: se mueve",
+                            "text": "El manual de instalación del Vinyl Siding Institute dice que el vinilo puede dilatarse y contraerse 1/2 pulgada o más en un panel de 12 pies 6 pulgadas con los cambios normales de temperatura. Tiene que quedar suelto en sus clavos, con holgura en las aberturas, y no es una barrera contra el agua por sí solo: va encima de una."
+                        },
+                        {
+                            "title": "Garantías",
+                            "text": "James Hardie indica una garantía de 30 años no prorrateada para su revestimiento de fibrocemento y una garantía de 15 años para el acabado de los productos ColorPlus. Las garantías del vinilo y de la madera de ingeniería varían según el fabricante y la línea de producto, así que pida por escrito la marca y el nombre del producto y lea esa garantía."
+                        }
+                    ]
                 },
                 {
-                    "title": "Fibrocemento: plazo de pintura y bordes cortados",
-                    "text": "El documento de instalación de James Hardie dice que sus productos con imprimación deben pintarse dentro de los 180 días, y los que no la tienen dentro de los 90 días, con pintura 100 % acrílica, y que cada borde cortado debe sellarse, pintarse o imprimarse. Pregunte quién se encarga de ese calendario de pintura antes de empezar. Los productos ColorPlus vienen pintados de fábrica y no necesitan ese paso."
+                    "title": "Los detalles que detienen el agua",
+                    "img": "/gallery/Siding.jpeg",
+                    "imgAlt": "Revestimiento de fibrocemento en una casa de Richmond, VA, instalado por MAS Contractors",
+                    "items": [
+                        {
+                            "title": "Donde el techo se une con la pared",
+                            "text": "El documento de instalación de James Hardie dice que la unión entre el techo y la pared es uno de los detalles de tapajuntas más críticos. Pide tapajuntas escalonados a lo largo del techo, un desviador de agua (kickout) donde termina el techo (cita el International Residential Code, R905.2.8.3: al menos 4 pulgadas de alto y 4 de ancho) y una separación de 1 a 2 pulgadas entre el revestimiento y el techo. También pide de 1 a 2 pulgadas de separación sobre decks, caminos, escalones y entradas de auto, y la separación del suelo que exija el código local."
+                        },
+                        {
+                            "title": "Polvo de sílice del fibrocemento",
+                            "text": "James Hardie dice que sus productos contienen sílice cristalina respirable. Sus instrucciones piden cortar al aire libre, con tijeras para fibrocemento o una sierra que reduzca el polvo conectada a una aspiradora HEPA, una mascarilla N-95 o mejor y sin barrer en seco. En nuestras obras el área de corte queda afuera y lejos de las ventanas abiertas."
+                        },
+                        {
+                            "title": "Casas antiguas: asbesto",
+                            "text": "La EPA de EE. UU. dice que puede haber asbesto en revestimientos y tejas antiguas, y que la exposición puede ocurrir cuando el material se altera. Si su casa es antigua y el revestimiento es el original, lo revisamos antes de cortar o retirar nada; retirarlo es un trabajo especializado que requiere permiso."
+                        }
+                    ]
+                }
+            ],
+            "layers": [
+                {
+                    "name": "Revestimiento",
+                    "note": "Lo que se ve. Desvía la mayor parte de la lluvia.",
+                    "kind": "lap"
                 },
                 {
-                    "title": "Vinilo: se mueve",
-                    "text": "El manual de instalación del Vinyl Siding Institute dice que el vinilo puede dilatarse y contraerse 1/2 pulgada o más en un panel de 12 pies 6 pulgadas con los cambios normales de temperatura. Tiene que quedar suelto en sus clavos, con holgura en las aberturas, y no es una barrera contra el agua por sí solo: va encima de una."
+                    "name": "Envoltura de la casa",
+                    "note": "La barrera contra el agua detrás del revestimiento.",
+                    "kind": "wrap"
                 },
                 {
-                    "title": "Donde el techo se une con la pared",
-                    "text": "El documento de instalación de James Hardie dice que la unión entre el techo y la pared es uno de los detalles de tapajuntas más críticos. Pide tapajuntas escalonados a lo largo del techo, un desviador de agua (kickout) donde termina el techo (cita el International Residential Code, R905.2.8.3: al menos 4 pulgadas de alto y 4 de ancho) y una separación de 1 a 2 pulgadas entre el revestimiento y el techo. También pide de 1 a 2 pulgadas de separación sobre decks, caminos, escalones y entradas de auto, y la separación del suelo que exija el código local."
+                    "name": "Tapajuntas",
+                    "note": "Metal y cinta en ventanas, puertas y la unión con el techo.",
+                    "kind": "flash"
                 },
                 {
-                    "title": "Polvo de sílice del fibrocemento",
-                    "text": "James Hardie dice que sus productos contienen sílice cristalina respirable. Sus instrucciones piden cortar al aire libre, con tijeras para fibrocemento o una sierra que reduzca el polvo conectada a una aspiradora HEPA, una mascarilla N-95 o mejor y sin barrer en seco. En nuestras obras el área de corte queda afuera y lejos de las ventanas abiertas."
+                    "name": "Tablero",
+                    "note": "Los paneles clavados al armazón.",
+                    "kind": "osb"
                 },
                 {
-                    "title": "Casas antiguas: asbesto",
-                    "text": "La EPA de EE. UU. dice que puede haber asbesto en revestimientos y tejas antiguas, y que la exposición puede ocurrir cuando el material se altera. Si su casa es antigua y el revestimiento es el original, lo revisamos antes de cortar o retirar nada; retirarlo es un trabajo especializado que requiere permiso."
-                },
-                {
-                    "title": "Garantías",
-                    "text": "James Hardie indica una garantía de 30 años no prorrateada para su revestimiento de fibrocemento y una garantía de 15 años para el acabado de los productos ColorPlus. Las garantías del vinilo y de la madera de ingeniería varían según el fabricante y la línea de producto, así que pida por escrito la marca y el nombre del producto y lea esa garantía."
+                    "name": "Montantes",
+                    "note": "El armazón de la pared que lo sostiene todo.",
+                    "kind": "studs"
                 }
             ],
             "reviewed": "2026-11-28",

@@ -300,38 +300,82 @@
     "guide": {
             "title": "Roof Replacement in Chesterfield & Richmond: What to Know Before You Start",
             "intro": "A roof is a system, not just shingles: underlayment, waterproofing at the edges and valleys, drip edge, ventilation and flashing all have to work together. Here is what the code, Chesterfield County and the shingle manufacturers say, so you know what to ask before you sign.",
-            "items": [
+            "chapters": [
                 {
-                    "title": "Do you need a permit?",
-                    "text": "Virginia's statewide building code (13VAC5-63-80, Section 108) exempts replacing any amount of roof covering on a one- or two-family home from a permit, unless the home is in an area where the design wind speed is greater than 100 mph, and it exempts replacing up to 256 square feet of roof decking. Replacing 100 square feet or less of roof covering is exempt in all wind zones. Chesterfield County lists re-roofing and shingles among the work that does not need a permit. A permit can still be required in a historic district or a special flood hazard area, for structural repairs, and for removing or disturbing asbestos. Henrico and the City of Richmond may differ, so confirm with them."
+                    "title": "Permits and rules",
+                    "items": [
+                        {
+                            "title": "Do you need a permit?",
+                            "text": "Virginia's statewide building code (13VAC5-63-80, Section 108) exempts replacing any amount of roof covering on a one- or two-family home from a permit, unless the home is in an area where the design wind speed is greater than 100 mph, and it exempts replacing up to 256 square feet of roof decking. Replacing 100 square feet or less of roof covering is exempt in all wind zones. Chesterfield County lists re-roofing and shingles among the work that does not need a permit. A permit can still be required in a historic district or a special flood hazard area, for structural repairs, and for removing or disturbing asbestos. Henrico and the City of Richmond may differ, so confirm with them."
+                        },
+                        {
+                            "title": "No permit does not mean no rules",
+                            "text": "A permit-free re-roof still has to meet the building code: flashing, underlayment, fastening and ventilation included. Since no county inspector checks it, ask your contractor how each of those will be done, in writing."
+                        }
+                    ]
                 },
                 {
-                    "title": "No permit does not mean no rules",
-                    "text": "A permit-free re-roof still has to meet the building code: flashing, underlayment, fastening and ventilation included. Since no county inspector checks it, ask your contractor how each of those will be done, in writing."
+                    "title": "What goes into a roof",
+                    "items": [
+                        {
+                            "title": "What goes into a replacement",
+                            "text": "Expect tear-off of the old layers, a check of the decking once it is exposed, new underlayment, a self-adhering waterproof membrane at the eaves and valleys, drip edge, new flashing at chimneys, walls and pipes, and ventilation that matches the attic. Ask each company to list those items with brands, so two estimates compare the same work."
+                        },
+                        {
+                            "title": "Roofers measure in squares",
+                            "text": "A square is 100 square feet of roof. Owens Corning's technical page for its Duration shingles lists 3 bundles per square, so a quote in squares is talking about area, not about the number of bundles on the truck."
+                        },
+                        {
+                            "title": "Where the roof meets a wall",
+                            "text": "At a roof-to-sidewall joint, the roof gets step flashing, and where the roof edge ends against the wall a kickout flashing turns water away from the siding. The James Hardie installation document cites the International Residential Code, R905.2.8.3, for that kickout: at least 4 inches high and 4 inches wide. A missing kickout is a common cause of rot inside the wall below."
+                        }
+                    ]
                 },
                 {
-                    "title": "What goes into a replacement",
-                    "text": "Expect tear-off of the old layers, a check of the decking once it is exposed, new underlayment, a self-adhering waterproof membrane at the eaves and valleys, drip edge, new flashing at chimneys, walls and pipes, and ventilation that matches the attic. Ask each company to list those items with brands, so two estimates compare the same work."
+                    "title": "Timing, color and safety",
+                    "img": "/gallery/Roofing.jpeg",
+                    "imgAlt": "Architectural shingle roof replacement in Chesterfield County, VA, by MAS Contractors",
+                    "items": [
+                        {
+                            "title": "Winter installs",
+                            "text": "Owens Corning's cold-weather bulletin covers installs at or below 40°F: the self-sealing strips may not activate right away, and shingles may need to be hand-sealed to resist wind lift. Winter roofing is possible, but it should follow that procedure."
+                        },
+                        {
+                            "title": "Choose color with a sample",
+                            "text": "Owens Corning notes that screens show colors differently and recommends a physical sample. Look at it outdoors, next to your siding and trim, before you decide."
+                        },
+                        {
+                            "title": "Older roofs: asbestos",
+                            "text": "The U.S. EPA says asbestos may be found in older roofing and siding shingles, and that exposure can happen when the material is disturbed. Removing or disturbing asbestos needs a permit under the state code, so we check older roofs before tear-off."
+                        }
+                    ]
+                }
+            ],
+            "layers": [
+                {
+                    "name": "Shingles",
+                    "note": "The surface you see. It sheds rain and takes the sun.",
+                    "kind": "shingle"
                 },
                 {
-                    "title": "Roofers measure in squares",
-                    "text": "A square is 100 square feet of roof. Owens Corning's technical page for its Duration shingles lists 3 bundles per square, so a quote in squares is talking about area, not about the number of bundles on the truck."
+                    "name": "Underlayment",
+                    "note": "A second sheet of protection under the shingles.",
+                    "kind": "wrap"
                 },
                 {
-                    "title": "Where the roof meets a wall",
-                    "text": "At a roof-to-sidewall joint, the roof gets step flashing, and where the roof edge ends against the wall a kickout flashing turns water away from the siding. The James Hardie installation document cites the International Residential Code, R905.2.8.3, for that kickout: at least 4 inches high and 4 inches wide. A missing kickout is a common cause of rot inside the wall below."
+                    "name": "Ice & water barrier",
+                    "note": "Self-adhering membrane at the eaves and valleys.",
+                    "kind": "membrane"
                 },
                 {
-                    "title": "Winter installs",
-                    "text": "Owens Corning's cold-weather bulletin covers installs at or below 40°F: the self-sealing strips may not activate right away, and shingles may need to be hand-sealed to resist wind lift. Winter roofing is possible, but it should follow that procedure."
+                    "name": "Roof decking",
+                    "note": "The boards everything is nailed to. We check it after tear-off.",
+                    "kind": "osb"
                 },
                 {
-                    "title": "Choose color with a sample",
-                    "text": "Owens Corning notes that screens show colors differently and recommends a physical sample. Look at it outdoors, next to your siding and trim, before you decide."
-                },
-                {
-                    "title": "Older roofs: asbestos",
-                    "text": "The U.S. EPA says asbestos may be found in older roofing and siding shingles, and that exposure can happen when the material is disturbed. Removing or disturbing asbestos needs a permit under the state code, so we check older roofs before tear-off."
+                    "name": "Rafters",
+                    "note": "The framing that carries the roof.",
+                    "kind": "studs"
                 }
             ],
             "reviewed": "2026-11-28",
@@ -733,38 +777,82 @@
     "guide": {
             "title": "Siding in Chesterfield & Richmond: What to Know Before You Start",
             "intro": "Siding is your home's rain jacket. The panels you see are only part of it: what keeps water out is the barrier behind them and the flashing at every window, door and roof line. Here is what the code, the county and the manufacturers say, so you can compare offers on equal terms.",
-            "items": [
+            "chapters": [
                 {
-                    "title": "Do you need a permit?",
-                    "text": "Virginia's statewide building code (13VAC5-63-80, Section 108) exempts replacing any amount of siding on a one- or two-family home from a permit, unless the home is in an area where the design wind speed is greater than 100 mph. The building official may still require a permit in a locally designated historic district or in a special flood hazard area. Chesterfield County lists repairing siding among the work that does not need a permit. Work that touches structure, such as replacing wall framing, or that removes or disturbs asbestos needs a permit. Henrico and the City of Richmond may handle things differently, so confirm with their building departments."
+                    "title": "Permits and rules",
+                    "items": [
+                        {
+                            "title": "Do you need a permit?",
+                            "text": "Virginia's statewide building code (13VAC5-63-80, Section 108) exempts replacing any amount of siding on a one- or two-family home from a permit, unless the home is in an area where the design wind speed is greater than 100 mph. The building official may still require a permit in a locally designated historic district or in a special flood hazard area. Chesterfield County lists repairing siding among the work that does not need a permit. Work that touches structure, such as replacing wall framing, or that removes or disturbs asbestos needs a permit. Henrico and the City of Richmond may handle things differently, so confirm with their building departments."
+                        },
+                        {
+                            "title": "No permit does not mean no rules",
+                            "text": "A permit-free siding job still has to meet the building code, but no county inspector comes to check it. That makes the installation details below, and your contractor's habits, the only quality control your house gets."
+                        }
+                    ]
                 },
                 {
-                    "title": "No permit does not mean no rules",
-                    "text": "A permit-free siding job still has to meet the building code, but no county inspector comes to check it. That makes the installation details below, and your contractor's habits, the only quality control your house gets."
+                    "title": "Choosing the material",
+                    "items": [
+                        {
+                            "title": "Fiber cement: paint deadline and cut edges",
+                            "text": "James Hardie's installation document says its primed products must be painted within 180 days, and unprimed ones within 90 days, with 100% acrylic paint, and that every cut edge must be caulked, painted or primed. Ask who is responsible for that paint schedule before the job starts. Pre-finished ColorPlus products skip the painting step."
+                        },
+                        {
+                            "title": "Vinyl: it moves",
+                            "text": "The Vinyl Siding Institute's installation manual says vinyl can expand and contract 1/2 inch or more over a 12 ft 6 in panel with normal temperature changes. It has to hang loose on its nails, with gaps at openings, and it is not a water barrier on its own: it goes over one."
+                        },
+                        {
+                            "title": "Warranty terms",
+                            "text": "James Hardie lists a 30-year non-prorated warranty on its fiber cement siding and a 15-year finish warranty on ColorPlus products. Vinyl and engineered wood warranties vary by manufacturer and product line, so ask for the brand and product name in writing and read that warranty."
+                        }
+                    ]
                 },
                 {
-                    "title": "Fiber cement: paint deadline and cut edges",
-                    "text": "James Hardie's installation document says its primed products must be painted within 180 days, and unprimed ones within 90 days, with 100% acrylic paint, and that every cut edge must be caulked, painted or primed. Ask who is responsible for that paint schedule before the job starts. Pre-finished ColorPlus products skip the painting step."
+                    "title": "The details that keep water out",
+                    "img": "/gallery/Siding.jpeg",
+                    "imgAlt": "Fiber cement siding on a home in Richmond, VA, installed by MAS Contractors",
+                    "items": [
+                        {
+                            "title": "Where roof meets wall",
+                            "text": "The James Hardie installation document calls the roof-to-sidewall joint one of the most critical flashing details. It asks for step flashing along the roof, a kickout flashing where the roof ends (it cites the International Residential Code, R905.2.8.3: at least 4 inches high and 4 inches wide), and a 1 to 2 inch gap between the siding and the roofing. It also asks for 1 to 2 inches of clearance above decks, paths, steps and driveways, and the clearance to grade that the local code requires."
+                        },
+                        {
+                            "title": "Silica dust from fiber cement",
+                            "text": "James Hardie says its products contain respirable crystalline silica. Its instructions call for cutting outdoors, with fiber cement shears or a dust-reducing saw connected to a HEPA vacuum, an N-95 or better mask, and no dry sweeping. On our jobs the cutting station stays outside and away from open windows."
+                        },
+                        {
+                            "title": "Older homes: asbestos",
+                            "text": "The U.S. EPA says asbestos may be found in older siding and roofing shingles, and that exposure can happen when the material is disturbed. If your siding is original on an older home, we check before any cutting or removal, and removing it is permitted, specialized work."
+                        }
+                    ]
+                }
+            ],
+            "layers": [
+                {
+                    "name": "Siding",
+                    "note": "The cladding you see. It sheds most of the rain.",
+                    "kind": "lap"
                 },
                 {
-                    "title": "Vinyl: it moves",
-                    "text": "The Vinyl Siding Institute's installation manual says vinyl can expand and contract 1/2 inch or more over a 12 ft 6 in panel with normal temperature changes. It has to hang loose on its nails, with gaps at openings, and it is not a water barrier on its own: it goes over one."
+                    "name": "House wrap",
+                    "note": "The water-resistive barrier behind the siding.",
+                    "kind": "wrap"
                 },
                 {
-                    "title": "Where roof meets wall",
-                    "text": "The James Hardie installation document calls the roof-to-sidewall joint one of the most critical flashing details. It asks for step flashing along the roof, a kickout flashing where the roof ends (it cites the International Residential Code, R905.2.8.3: at least 4 inches high and 4 inches wide), and a 1 to 2 inch gap between the siding and the roofing. It also asks for 1 to 2 inches of clearance above decks, paths, steps and driveways, and the clearance to grade that the local code requires."
+                    "name": "Flashing",
+                    "note": "Metal and tape at windows, doors and the roof line.",
+                    "kind": "flash"
                 },
                 {
-                    "title": "Silica dust from fiber cement",
-                    "text": "James Hardie says its products contain respirable crystalline silica. Its instructions call for cutting outdoors, with fiber cement shears or a dust-reducing saw connected to a HEPA vacuum, an N-95 or better mask, and no dry sweeping. On our jobs the cutting station stays outside and away from open windows."
+                    "name": "Sheathing",
+                    "note": "The panels nailed to the framing.",
+                    "kind": "osb"
                 },
                 {
-                    "title": "Older homes: asbestos",
-                    "text": "The U.S. EPA says asbestos may be found in older siding and roofing shingles, and that exposure can happen when the material is disturbed. If your siding is original on an older home, we check before any cutting or removal, and removing it is permitted, specialized work."
-                },
-                {
-                    "title": "Warranty terms",
-                    "text": "James Hardie lists a 30-year non-prorated warranty on its fiber cement siding and a 15-year finish warranty on ColorPlus products. Vinyl and engineered wood warranties vary by manufacturer and product line, so ask for the brand and product name in writing and read that warranty."
+                    "name": "Studs",
+                    "note": "The wall framing that carries it all.",
+                    "kind": "studs"
                 }
             ],
             "reviewed": "2026-11-28",
