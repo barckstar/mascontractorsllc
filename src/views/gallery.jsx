@@ -19,6 +19,6 @@ export async function generateMetadata({ params }) {
 export default async function GalleryPage({ params }) {
   const { lang } = await params;
   return <PageSections lang={lang} names={["galleryPage"]}>
-      <GalleryContent gallery={getGallery(lang)} />
+      <GalleryContent gallery={await getGallery(lang)} />
     </PageSections>;
 }

@@ -101,10 +101,10 @@ export default function GalleryContent({ gallery }) {
                     >
                         {filtered.map((image, index) => (
                             <m.a
-                                key={image.src}
+                                key={image.id ?? image.src}
                                 href={image.src}
                                 data-src={image.src}
-                                data-thumb={`/_next/image?url=${encodeURIComponent(image.src)}&w=256&q=60`}
+                                data-thumb={image.thumb ?? `/_next/image?url=${encodeURIComponent(image.src)}&w=256&q=60`}
                                 data-sub-html={`<p>${image.alt}</p>`}
                                 initial={{ opacity: 0, y: 20 }}
                                 whileInView={{ opacity: 1, y: 0 }}

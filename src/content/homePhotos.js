@@ -1,4 +1,4 @@
-// Real project photos used on the home page, all taken from gallery.json so
+// Real project photos used on the home page, all taken from sitePhotos.json so
 // every one has alt text in every language. The page receives only the alt
 // text of these paths, not the whole gallery.
 export const HOME_PHOTOS = {

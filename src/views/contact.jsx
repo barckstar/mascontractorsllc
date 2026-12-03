@@ -1,6 +1,6 @@
 import dynamic from "next/dynamic";
 import { getGoogleReviews } from "@/lib/googleReviews";
-import { getGallery } from "@/content";
+import { getSitePhotos } from "@/content";
 import { pageMetadata } from "@/i18n/metadata";
 import PageSections from "@/i18n/PageSections";
 
@@ -22,7 +22,7 @@ export async function generateMetadata({ params }) {
 export default async function ContactPage({ params }) {
   const { lang } = await params;
   const reviews = await getGoogleReviews(lang);
-  const heroPhoto = getGallery(lang).images.find((img) => img.src === CONTACT_HERO_PHOTO);
+  const heroPhoto = getSitePhotos(lang).images.find((img) => img.src === CONTACT_HERO_PHOTO);
   return <PageSections lang={lang} names={["contactPage","contactForm"]}>
       <ContactPageContent reviews={reviews} heroPhoto={heroPhoto} />
     </PageSections>;

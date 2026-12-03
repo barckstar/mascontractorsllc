@@ -13,6 +13,8 @@ const nextConfig = {
         qualities: [60, 75],
         remotePatterns: [
             { protocol: 'https', hostname: 'mascontractors.com' },
+            // Galería: fotos de la biblioteca del admin en Supabase Storage (bucket público "media").
+            { protocol: 'https', hostname: '*.supabase.co', pathname: '/storage/v1/object/public/media/**' },
         ],
     },
     async redirects() {

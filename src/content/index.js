@@ -5,8 +5,9 @@ import servicesEn from "./en/services.json";
 import servicesEs from "./es/services.json";
 import blogEn from "./en/blog.json";
 import blogEs from "./es/blog.json";
-import gallery from "./gallery.json";
+import sitePhotos from "./sitePhotos.json";
 import { DEFAULT_LOCALE } from "@/i18n/config";
+import { fetchGallery } from "@/lib/galleryApi";
 
 const SERVICES = { en: servicesEn, es: servicesEs };
 const POSTS = { en: blogEn, es: blogEs };
@@ -38,10 +39,14 @@ export function getPostBySlug(lang, slug) {
     return getPosts(lang).find((p) => p.slug === slug) ?? null;
 }
 
-// Gallery images with `alt` resolved to one language.
-export function getGallery(lang) {
+// Fotos fijas de las páginas (héroes, collage, CTA): archivos locales del repo, rápidas para el LCP.
+export function getSitePhotos(lang) {
     return {
-        categories: gallery.categories,
-        images: gallery.images.map((img) => ({ ...img, alt: img.alt[lang] ?? img.alt[DEFAULT_LOCALE] })),
+        images: sitePhotos.images.map((img) => ({ ...img, alt: img.alt[lang] ?? img.alt[DEFAULT_LOCALE] })),
     };
+}
+
+// Galería pública: la administra el admin (biblioteca de fotos). Ver lib/galleryApi.js.
+export function getGallery(lang) {
+    return fetchGallery(lang, DEFAULT_LOCALE);
 }

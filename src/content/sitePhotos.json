@@ -1,0 +1,345 @@
+{
+  "images": [
+    {
+      "src": "/gallery/Kitchen.jpeg",
+      "width": 1200,
+      "height": 900,
+      "alt": {
+        "en": "Kitchen remodel by MAS Contractors in Richmond, VA — custom cabinets and quartz countertops",
+        "es": "Remodelación de cocina de MAS Contractors en Richmond, VA — gabinetes a medida y encimeras de cuarzo"
+      },
+      "category": "Kitchen",
+      "featured": true
+    },
+    {
+      "src": "/gallery/Bathroom.jpeg",
+      "width": 1200,
+      "height": 1600,
+      "alt": {
+        "en": "Custom bathroom remodel by MAS Contractors in Chesterfield, VA — tile shower and modern vanity",
+        "es": "Remodelación de baño a medida de MAS Contractors en Chesterfield, VA — ducha de azulejo y tocador moderno"
+      },
+      "category": "Bathroom",
+      "featured": true
+    },
+    {
+      "src": "/gallery/multiple_bathrooms.jpg",
+      "width": 1920,
+      "height": 1440,
+      "alt": {
+        "en": "Bathroom remodel in Richmond, VA by MAS Contractors — custom tile and modern fixtures",
+        "es": "Remodelación de baño en Richmond, VA de MAS Contractors — azulejo a medida y grifería moderna"
+      },
+      "category": "Bathroom"
+    },
+    {
+      "src": "/gallery/BathroomRemodel-FreestandingTub.jpeg",
+      "width": 1600,
+      "height": 1200,
+      "alt": {
+        "en": "Bathroom remodel in Richmond, VA by MAS Contractors — freestanding tub with large-format marble-veined tile and basketweave mosaic floor",
+        "es": "Remodelación de baño en Richmond, VA de MAS Contractors — tina independiente con azulejo grande tipo mármol y piso de mosaico tejido"
+      },
+      "category": "Bathroom"
+    },
+    {
+      "src": "/gallery/Additions.jpeg",
+      "width": 1200,
+      "height": 1600,
+      "alt": {
+        "en": "Home addition project completed by MAS Contractors in Richmond, VA — room addition with matching exterior finishes",
+        "es": "Ampliación de casa terminada por MAS Contractors en Richmond, VA — habitación nueva con acabados exteriores iguales a los de la casa"
+      },
+      "category": "Home Addition",
+      "featured": true
+    },
+    {
+      "src": "/gallery/RoomAddition-BlockWall.jpeg",
+      "width": 1600,
+      "height": 1200,
+      "alt": {
+        "en": "Block and brick foundation wall under construction for a home addition in Richmond, VA by MAS Contractors",
+        "es": "Muro de cimentación de bloque y ladrillo en construcción para una ampliación en Richmond, VA de MAS Contractors"
+      },
+      "category": "Home Addition"
+    },
+    {
+      "src": "/gallery/RoomAddition-FootingTrench.jpeg",
+      "width": 1600,
+      "height": 1200,
+      "alt": {
+        "en": "Footing trench and foundation block piers for a home addition in Richmond, VA by MAS Contractors",
+        "es": "Zanja de zapata y pilares de bloque para una ampliación en Richmond, VA de MAS Contractors"
+      },
+      "category": "Home Addition"
+    },
+    {
+      "src": "/gallery/Trim.jpeg",
+      "width": 1600,
+      "height": 1200,
+      "alt": {
+        "en": "Trim carpentry and crown molding installation by MAS Contractors in Richmond, VA",
+        "es": "Instalación de molduras y molduras de corona de MAS Contractors en Richmond, VA"
+      },
+      "category": "Trim & Carpentry",
+      "featured": true
+    },
+    {
+      "src": "/gallery/FinishCarpentryGalery1.png",
+      "width": 401,
+      "height": 543,
+      "alt": {
+        "en": "Crown molding installation in Richmond, VA by MAS Contractors — detail view",
+        "es": "Instalación de moldura de corona en Richmond, VA de MAS Contractors — vista de detalle"
+      },
+      "category": "Trim & Carpentry"
+    },
+    {
+      "src": "/gallery/FinishCarpentryGalery6.png",
+      "width": 460,
+      "height": 613,
+      "alt": {
+        "en": "Custom millwork and trim installation by MAS Contractors in Henrico, VA",
+        "es": "Carpintería y molduras a medida de MAS Contractors en Henrico, VA"
+      },
+      "category": "Trim & Carpentry"
+    },
+    {
+      "src": "/gallery/FinishCarpentryGalery7.png",
+      "width": 454,
+      "height": 557,
+      "alt": {
+        "en": "Finish carpentry detail — wainscoting panel installation by MAS Contractors in Richmond, VA",
+        "es": "Detalle de carpintería de acabados — instalación de paneles de zócalo de MAS Contractors en Richmond, VA"
+      },
+      "category": "Trim & Carpentry"
+    },
+    {
+      "src": "/gallery/FinishCarpentryGalery8.png",
+      "width": 844,
+      "height": 582,
+      "alt": {
+        "en": "Custom built-in bookcase by MAS Contractors in Chesterfield County, VA",
+        "es": "Librero empotrado a medida de MAS Contractors en el condado de Chesterfield, VA"
+      },
+      "category": "Trim & Carpentry"
+    },
+    {
+      "src": "/gallery/TileGalery1.png",
+      "width": 1251,
+      "height": 833,
+      "alt": {
+        "en": "Custom tile work by MAS Contractors in Chesterfield, VA — bathroom floor and wall tile",
+        "es": "Azulejo a medida de MAS Contractors en Chesterfield, VA — piso y paredes del baño"
+      },
+      "category": "Tile Work"
+    },
+    {
+      "src": "/gallery/the_haven.jpg",
+      "width": 1840,
+      "height": 1920,
+      "alt": {
+        "en": "The Haven — full home renovation by MAS Contractors in Richmond, VA",
+        "es": "The Haven — renovación completa de casa de MAS Contractors en Richmond, VA"
+      },
+      "category": "Full Renovation",
+      "project": "The Haven",
+      "featured": true
+    },
+    {
+      "src": "/gallery/the_haven3.jpg",
+      "width": 1440,
+      "height": 1920,
+      "alt": {
+        "en": "The Haven home renovation in Richmond, VA by MAS Contractors — completed interior",
+        "es": "Renovación de la casa The Haven en Richmond, VA de MAS Contractors — interior terminado"
+      },
+      "category": "Full Renovation",
+      "project": "The Haven"
+    },
+    {
+      "src": "/gallery/FR1.jpg",
+      "width": 1332,
+      "height": 1920,
+      "alt": {
+        "en": "Full home renovation project by MAS Contractors in Richmond, VA — before and during construction",
+        "es": "Renovación completa de casa de MAS Contractors en Richmond, VA — antes y durante la obra"
+      },
+      "category": "Full Renovation"
+    },
+    {
+      "src": "/gallery/FR2.jpg",
+      "width": 1920,
+      "height": 1280,
+      "alt": {
+        "en": "Full renovation by MAS Contractors in Richmond, VA — framing and structural work",
+        "es": "Renovación completa de MAS Contractors en Richmond, VA — estructura y trabajo estructural"
+      },
+      "category": "Full Renovation"
+    },
+    {
+      "src": "/gallery/FR3.jpg",
+      "width": 1920,
+      "height": 1280,
+      "alt": {
+        "en": "Home renovation in Chesterfield, VA by MAS Contractors — interior demo and rebuild",
+        "es": "Renovación de casa en Chesterfield, VA de MAS Contractors — demolición interior y reconstrucción"
+      },
+      "category": "Full Renovation"
+    },
+    {
+      "src": "/gallery/FR4.jpg",
+      "width": 1920,
+      "height": 1280,
+      "alt": {
+        "en": "Full gut renovation completed by MAS Contractors in the Richmond, VA area",
+        "es": "Renovación total terminada por MAS Contractors en el área de Richmond, VA"
+      },
+      "category": "Full Renovation"
+    },
+    {
+      "src": "/gallery/FR5.jpg",
+      "width": 1920,
+      "height": 1280,
+      "alt": {
+        "en": "Richmond, VA home renovation by MAS Contractors — drywall and finish phase",
+        "es": "Renovación de casa en Richmond, VA de MAS Contractors — etapa de drywall y acabados"
+      },
+      "category": "Full Renovation"
+    },
+    {
+      "src": "/gallery/FR6.jpg",
+      "width": 1920,
+      "height": 1280,
+      "alt": {
+        "en": "Complete home renovation in Henrico, VA by MAS Contractors LLC",
+        "es": "Renovación completa de casa en Henrico, VA de MAS Contractors LLC"
+      },
+      "category": "Full Renovation"
+    },
+    {
+      "src": "/gallery/FR7.jpg",
+      "width": 1920,
+      "height": 1280,
+      "alt": {
+        "en": "Full interior renovation by MAS Contractors in Chesterfield County, VA",
+        "es": "Renovación interior completa de MAS Contractors en el condado de Chesterfield, VA"
+      },
+      "category": "Full Renovation"
+    },
+    {
+      "src": "/gallery/FR8.jpg",
+      "width": 1920,
+      "height": 1280,
+      "alt": {
+        "en": "Home remodel project by MAS Contractors in Midlothian, VA — finished interior",
+        "es": "Remodelación de casa de MAS Contractors en Midlothian, VA — interior terminado"
+      },
+      "category": "Full Renovation"
+    },
+    {
+      "src": "/gallery/FR9.jpg",
+      "width": 1920,
+      "height": 1280,
+      "alt": {
+        "en": "Full renovation project in North Chesterfield, VA by MAS Contractors — kitchen and living area",
+        "es": "Proyecto de renovación completa en North Chesterfield, VA de MAS Contractors — cocina y sala"
+      },
+      "category": "Full Renovation"
+    },
+    {
+      "src": "/gallery/FR12.jpg",
+      "width": 1920,
+      "height": 1280,
+      "alt": {
+        "en": "Home renovation in Glen Allen, VA completed by MAS Contractors LLC",
+        "es": "Renovación de casa en Glen Allen, VA terminada por MAS Contractors LLC"
+      },
+      "category": "Full Renovation"
+    },
+    {
+      "src": "/gallery/Deck.jpeg",
+      "width": 1146,
+      "height": 1600,
+      "alt": {
+        "en": "Custom composite deck built by MAS Contractors in Chesterfield County, VA — Trex decking with railing",
+        "es": "Deck compuesto a medida construido por MAS Contractors en el condado de Chesterfield, VA — deck Trex con barandal"
+      },
+      "category": "Deck",
+      "featured": true
+    },
+    {
+      "src": "/gallery/Roofing.jpeg",
+      "width": 1516,
+      "height": 852,
+      "alt": {
+        "en": "Roof replacement by MAS Contractors in Chesterfield County, VA — architectural shingle installation",
+        "es": "Reemplazo de techo de MAS Contractors en el condado de Chesterfield, VA — instalación de tejas arquitectónicas"
+      },
+      "category": "Roofing",
+      "featured": true
+    },
+    {
+      "src": "/gallery/Siding.jpeg",
+      "width": 1024,
+      "height": 682,
+      "alt": {
+        "en": "James Hardie fiber cement siding installed by MAS Contractors in Richmond, VA — certified Hardie installer",
+        "es": "Revestimiento de fibrocemento James Hardie instalado por MAS Contractors en Richmond, VA — instalador certificado Hardie"
+      },
+      "category": "Siding",
+      "featured": true
+    },
+    {
+      "src": "/gallery/Windows.jpeg",
+      "width": 1200,
+      "height": 900,
+      "alt": {
+        "en": "Energy-efficient window replacement by MAS Contractors in Chesterfield, VA — double-hung vinyl windows",
+        "es": "Reemplazo de ventanas de eficiencia energética de MAS Contractors en Chesterfield, VA — ventanas de vinilo de guillotina doble"
+      },
+      "category": "Windows & Doors",
+      "featured": true
+    },
+    {
+      "src": "/gallery/RC1.JPG",
+      "width": 1024,
+      "height": 683,
+      "alt": {
+        "en": "Residential construction project by MAS Contractors in Richmond, VA — structural framing phase",
+        "es": "Proyecto de construcción residencial de MAS Contractors en Richmond, VA — etapa de estructura"
+      },
+      "category": "Commercial"
+    },
+    {
+      "src": "/gallery/RC2.JPG",
+      "width": 1024,
+      "height": 683,
+      "alt": {
+        "en": "Residential remodeling by MAS Contractors in Chesterfield, VA — construction in progress",
+        "es": "Remodelación residencial de MAS Contractors en Chesterfield, VA — obra en curso"
+      },
+      "category": "Commercial"
+    },
+    {
+      "src": "/gallery/RC3.JPG",
+      "width": 924,
+      "height": 1385,
+      "alt": {
+        "en": "Home construction project in North Chesterfield, VA by MAS Contractors LLC",
+        "es": "Proyecto de construcción de casa en North Chesterfield, VA de MAS Contractors LLC"
+      },
+      "category": "Commercial"
+    },
+    {
+      "src": "/gallery/RC6.jpg",
+      "width": 958,
+      "height": 683,
+      "alt": {
+        "en": "Residential building project in Richmond, VA by MAS Contractors — exterior construction",
+        "es": "Proyecto de construcción residencial en Richmond, VA de MAS Contractors — obra exterior"
+      },
+      "category": "Commercial"
+    }
+  ]
+}

@@ -1,5 +1,5 @@
 import dynamic from "next/dynamic";
-import { getGallery } from "@/content";
+import { getSitePhotos } from "@/content";
 import { aboutPhotoPaths } from "@/content/aboutPhotos";
 import { pageMetadata } from "@/i18n/metadata";
 import PageSections from "@/i18n/PageSections";
@@ -21,7 +21,7 @@ export default async function AboutPage({ params }) {
   const { lang } = await params;
   const paths = aboutPhotoPaths();
   const photos = Object.fromEntries(
-    getGallery(lang).images
+    getSitePhotos(lang).images
       .filter((img) => paths.has(img.src))
       .map(({ src, width, height, alt }) => [src, { src, width, height, alt }])
   );

@@ -1,4 +1,4 @@
-// Real project photos for the About page, resolved from gallery.json so
+// Real project photos for the About page, resolved from sitePhotos.json so
 // every one keeps its localized alt text.
 export const ABOUT_PHOTOS = {
     hero: "/gallery/FR4.jpg",

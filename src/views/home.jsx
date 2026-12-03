@@ -1,6 +1,6 @@
 import HomeContent from "@/components/HomeContent";
 import { getGoogleReviews } from "@/lib/googleReviews";
-import { getGallery, getPostSummaries, getServiceSummaries } from "@/content";
+import { getSitePhotos, getPostSummaries, getServiceSummaries } from "@/content";
 import { homePhotoPaths } from "@/content/homePhotos";
 import { pageMetadata } from "@/i18n/metadata";
 import PageSections from "@/i18n/PageSections";
@@ -15,7 +15,7 @@ export default async function Home({ params }) {
   const reviews = await getGoogleReviews(lang);
   const paths = homePhotoPaths();
   const photos = Object.fromEntries(
-    getGallery(lang).images
+    getSitePhotos(lang).images
       .filter((img) => paths.has(img.src))
       .map(({ src, width, height, alt }) => [src, { src, width, height, alt }])
   );

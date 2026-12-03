@@ -57,9 +57,9 @@ for (const lang of LOCALES.filter((l) => l !== DEFAULT)) {
     }
 }
 
-read("src/content/gallery.json").images.forEach((img, i) => {
+read("src/content/sitePhotos.json").images.forEach((img, i) => {
     for (const lang of LOCALES) {
-        if (!img.alt?.[lang]?.trim()) errors.push(`content/gallery.json images[${i}] (${img.src}): no alt for "${lang}"`);
+        if (!img.alt?.[lang]?.trim()) errors.push(`content/sitePhotos.json images[${i}] (${img.src}): no alt for "${lang}"`);
         else if (lang !== DEFAULT && img.alt[lang] === img.alt[DEFAULT]) warnings.push(`gallery ${img.src}: alt "${lang}" same as English`);
     }
 });
