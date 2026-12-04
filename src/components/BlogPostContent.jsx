@@ -11,10 +11,12 @@ import { CATEGORY_COLORS, formatDate } from "./BlogContent";
 import { EASE, PrimaryCta, GlowCard } from "./ui";
 
 // Renders "[anchor](/internal/path)" as an internal link; everything else stays plain text.
+// Solo rutas que empiezan con UNA "/" y sin barra invertida: "//otro.com" (o con barra invertida,
+// que el navegador lee igual) llevaría a otro dominio, así que se queda como texto.
 function RichText({ text }) {
     const { href } = useI18n();
-    return text.split(/(\[[^\]]+\]\(\/[^)\s]*\))/g).map((part, i) => {
-        const m = part.match(/^\[([^\]]+)\]\((\/[^)\s]*)\)$/);
+    return text.split(/(\[[^\]]+\]\([/](?![/\\])[^)\s\\]*\))/g).map((part, i) => {
+        const m = part.match(/^\[([^\]]+)\]\(([/](?![/\\])[^)\s\\]*)\)$/);
         return m ? (
             <Link key={i} href={href(m[2])} className="text-secondary underline underline-offset-2 hover:text-white transition-colors">
                 {m[1]}

@@ -267,7 +267,7 @@ export function reviewImage() {
 export async function blogImage(lang) {
     const [latest] = await getPosts(lang);
     const og = getDictionary(lang).meta.og;
-    return card({ lang, eyebrow: og.blogEyebrow, title: og.blog, photo: latest?.image ?? PHOTO.gallery });
+    return card({ lang, eyebrow: og.blogEyebrow, title: og.blog, photo: latest?.image || PHOTO.gallery });
 }
 
 export async function serviceImage(lang, params) {
@@ -288,6 +288,6 @@ export async function postImage(lang, params) {
         lang,
         eyebrow: post?.category ?? "Blog",
         title: post?.title ?? "MAS Contractors",
-        photo: post?.image ?? PHOTO.gallery,
+        photo: post?.image || PHOTO.gallery,
     });
 }

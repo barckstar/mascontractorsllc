@@ -19,8 +19,12 @@ export function getServiceBySlug(lang, slug) {
 }
 
 // Blog: lo administra el admin (ver lib/blogApi.js). Mismas formas que el antiguo blog.json.
+// Un post sin portada (la foto se borró en el admin) usa la foto por defecto del blog, la misma de la imagen OG:
+// así las tarjetas, el héroe y el JSON-LD nunca reciben un src vacío.
+export const DEFAULT_POST_IMAGE = "/gallery/FR1.jpg";
+
 export async function getPosts(lang) {
-    return (await fetchBlog(lang)).posts;
+    return (await fetchBlog(lang)).posts.map((p) => (p.image ? p : { ...p, image: DEFAULT_POST_IMAGE }));
 }
 
 // Client components only need the card fields of the *other* posts, never the full body:
