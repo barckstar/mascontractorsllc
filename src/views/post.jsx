@@ -47,7 +47,7 @@ export default async function BlogPostPage({ params }) {
         "@type": "BlogPosting",
         headline: post.title,
         description: post.metaDescription,
-        image: post.image.startsWith("http") ? post.image : `https://mascontractors.com${post.image}`,
+        image: post.image?.startsWith("http") ? post.image : `https://mascontractors.com${post.image ?? ""}`,
         datePublished: post.publishDate,
         dateModified: post.reviewed || post.publishDate,
         ...(post.references?.length ? { citation: post.references.map((r) => r.url) } : {}),

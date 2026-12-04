@@ -38,7 +38,7 @@ export async function getPostBySlug(lang, slug) {
 }
 
 export async function isRetired(lang, slug) {
-    return (await fetchBlog(lang)).retired.includes(slug);
+    return ((await fetchBlog(lang)).retired ?? []).includes(slug);
 }
 
 // Fotos fijas de las páginas (héroes, collage, CTA): archivos locales del repo, rápidas para el LCP.

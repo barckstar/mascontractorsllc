@@ -7,7 +7,7 @@ export const revalidate = 3600;
 export async function GET() {
     const posts = await getPosts("en");
     const list = posts.map((p) => `- [${p.title}](https://mascontractors.com/blog/${p.slug})`).join("\n");
-    return new Response(LLMS_TEMPLATE.replace("{{BLOG_POSTS}}", list), {
+    return new Response(LLMS_TEMPLATE.replace("{{BLOG_POSTS}}", () => list), {
         headers: { "content-type": "text/plain; charset=utf-8" },
     });
 }

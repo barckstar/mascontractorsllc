@@ -58,17 +58,25 @@ function loadPhoto(publicPath, blur = 11) {
     const key = publicPath + blur;
     if (!photos.has(key)) {
         // Las fotos del blog vienen del admin como URL absoluta; las del sitio son archivos de public/.
-        const bytes = /^https?:\/\//.test(publicPath)
-            ? fetch(publicPath)
+        const remote = /^https?:///.test(publicPath);
+        const bytes = remote
+            ? fetch(publicPath, { signal: AbortSignal.timeout(10_000) })
                   .then((r) => { if (!r.ok) throw new Error(`Foto OG: ${r.status}`); return r.arrayBuffer(); })
                   .then((b) => Buffer.from(b))
             : readFile(join(PUBLIC, publicPath));
-        photos.set(
-            key,
-            bytes
-                .then((buf) => sharp(buf).resize(size.width, size.height, { fit: "cover" }).blur(blur).png().toBuffer())
-                .then((buf) => `data:image/png;base64,${buf.toString("base64")}`),
-        );
+        const p = bytes
+            .then((buf) => sharp(buf).resize(size.width, size.height, { fit: "cover" }).blur(blur).png().toBuffer())
+            .then((buf) => `data:image/png;base64,${buf.toString("base64")}`);
+        photos.set(key, p);
+        // Un fallo no se guarda: se borra y, si era remota, se usa la foto local por defecto
+        // (esa es un archivo local; si falla tambien, el error se propaga sin recursion).
+        if (remote) {
+            return p.catch(() => {
+                photos.delete(key);
+                return loadPhoto(PHOTO.gallery, blur);
+            });
+        }
+        p.catch(() => photos.delete(key));
     }
     return photos.get(key);
 }
