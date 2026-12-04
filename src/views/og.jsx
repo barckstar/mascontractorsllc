@@ -57,9 +57,15 @@ const photos = new Map();
 function loadPhoto(publicPath, blur = 11) {
     const key = publicPath + blur;
     if (!photos.has(key)) {
+        // Las fotos del blog vienen del admin como URL absoluta; las del sitio son archivos de public/.
+        const bytes = /^https?:\/\//.test(publicPath)
+            ? fetch(publicPath)
+                  .then((r) => { if (!r.ok) throw new Error(`Foto OG: ${r.status}`); return r.arrayBuffer(); })
+                  .then((b) => Buffer.from(b))
+            : readFile(join(PUBLIC, publicPath));
         photos.set(
             key,
-            readFile(join(PUBLIC, publicPath))
+            bytes
                 .then((buf) => sharp(buf).resize(size.width, size.height, { fit: "cover" }).blur(blur).png().toBuffer())
                 .then((buf) => `data:image/png;base64,${buf.toString("base64")}`),
         );
@@ -252,8 +258,8 @@ export function reviewImage() {
 
 // Blog index: uses the newest post's own photo and category, so it stays
 // current as the blog grows instead of freezing on whatever shipped first.
-export function blogImage(lang) {
-    const [latest] = getPosts(lang);
+export async function blogImage(lang) {
+    const [latest] = await getPosts(lang);
     const og = getDictionary(lang).meta.og;
     return card({ lang, eyebrow: og.blogEyebrow, title: og.blog, photo: latest?.image ?? PHOTO.gallery });
 }
@@ -271,7 +277,7 @@ export async function serviceImage(lang, params) {
 
 export async function postImage(lang, params) {
     const { slug } = await params;
-    const post = getPostBySlug(lang, slug);
+    const post = await getPostBySlug(lang, slug);
     return card({
         lang,
         eyebrow: post?.category ?? "Blog",

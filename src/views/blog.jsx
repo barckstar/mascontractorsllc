@@ -11,6 +11,6 @@ export async function generateMetadata({ params }) {
 export default async function BlogPage({ params }) {
     const { lang } = await params;
     return <PageSections lang={lang} names={["blogPage"]}>
-      <BlogContent posts={getPostSummaries(lang)} />
+      <BlogContent posts={await getPostSummaries(lang)} />
     </PageSections>;
 }

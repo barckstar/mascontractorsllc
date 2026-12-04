@@ -1,6 +1,6 @@
 import JsonLd from "@/components/JsonLd";
-import { notFound } from "next/navigation";
-import { getPosts, getPostSummaries, getPostBySlug } from "@/content";
+import { notFound, permanentRedirect } from "next/navigation";
+import { getPosts, getPostSummaries, getPostBySlug, isRetired } from "@/content";
 import { getDictionary } from "@/i18n/dictionaries";
 import { OG_LOCALE, SITE_URL, alternatesFor, localePath, siteUrl } from "@/i18n/config";
 import BlogPostContent from "@/components/BlogPostContent";
@@ -8,12 +8,12 @@ import PageSections from "@/i18n/PageSections";
 import { pageTitle } from "@/i18n/metadata";
 
 export async function generateStaticParams() {
-    return getPosts("en").map((post) => ({ slug: post.slug }));
+    return (await getPosts("en")).map((post) => ({ slug: post.slug }));
 }
 
 export async function generateMetadata({ params }) {
     const { lang, slug } = await params;
-    const post = getPostBySlug(lang, slug);
+    const post = await getPostBySlug(lang, slug);
     if (!post) return {};
     const path = `/blog/${post.slug}`;
 
@@ -34,8 +34,11 @@ export async function generateMetadata({ params }) {
 
 export default async function BlogPostPage({ params }) {
     const { lang, slug } = await params;
-    const post = getPostBySlug(lang, slug);
-    if (!post) notFound();
+    const post = await getPostBySlug(lang, slug);
+    if (!post) {
+        if (await isRetired(lang, slug)) permanentRedirect(localePath(lang, "/blog"));
+        notFound();
+    }
     const t = getDictionary(lang);
     const url = SITE_URL + localePath(lang, `/blog/${post.slug}`);
 
@@ -44,7 +47,7 @@ export default async function BlogPostPage({ params }) {
         "@type": "BlogPosting",
         headline: post.title,
         description: post.metaDescription,
-        image: `https://mascontractors.com${post.image}`,
+        image: post.image.startsWith("http") ? post.image : `https://mascontractors.com${post.image}`,
         datePublished: post.publishDate,
         dateModified: post.reviewed || post.publishDate,
         ...(post.references?.length ? { citation: post.references.map((r) => r.url) } : {}),
@@ -85,7 +88,7 @@ export default async function BlogPostPage({ params }) {
             <JsonLd data={jsonLd} />
             <JsonLd data={breadcrumbJsonLd} />
             <PageSections lang={lang} names={["blogPost","blogPage"]}>
-      <BlogPostContent post={post} posts={getPostSummaries(lang)} />
+      <BlogPostContent post={post} posts={await getPostSummaries(lang)} />
     </PageSections>
         </>
     );

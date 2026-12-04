@@ -22,7 +22,7 @@ export default async function Home({ params }) {
   return <PageSections lang={lang} names={["home","localBusiness","certifications","faq","reviews","servicesPage"]}>
       <HomeContent
         reviews={reviews}
-        posts={getPostSummaries(lang).slice(0, 3)}
+        posts={(await getPostSummaries(lang)).slice(0, 3)}
         photos={photos}
         services={getServiceSummaries(lang).map(({ slug, title }) => ({ slug, title: title.replace(/ (in|en) Richmond, VA$/, "") }))}
       />

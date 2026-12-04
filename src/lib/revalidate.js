@@ -1,7 +1,7 @@
 // Lógica de POST /api/revalidate, separada de next/cache para poder probarla con `node --test`
 // (fuera del bundler de Next, "next/cache" no se puede importar).
 // El admin (admin.mascontractors.com) llama al cambiar la galería: Bearer $REVALIDATE_SECRET.
-const ALLOWED = new Set(["gallery"]);
+const ALLOWED = new Set(["gallery", "blog"]);
 
 export function makeRevalidateHandler(revalidateTag) {
     return async function POST(request) {

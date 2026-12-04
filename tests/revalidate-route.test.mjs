@@ -20,6 +20,8 @@ test("sin la clave correcta: 401 y no regenera", async () => {
 test("con la clave: regenera solo etiquetas permitidas", async () => {
   assert.equal((await POST(req("Bearer s3cret"))).status, 200);
   assert.deepEqual(calls.at(-1), ["gallery", "max"]);
+  assert.equal((await POST(req("Bearer s3cret", { tag: "blog" }))).status, 200);
+  assert.deepEqual(calls.at(-1), ["blog", "max"]);
   assert.equal((await POST(req("Bearer s3cret", { tag: "otra" }))).status, 400);
 });
 

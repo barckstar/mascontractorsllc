@@ -50,7 +50,7 @@ export default async function ServicePage({ params }) {
     const related = RELATED[service.slug] ?? { services: [], posts: [] };
     const summaries = getServiceSummaries(lang);
     const relatedServices = related.services.map((s) => summaries.find((x) => x.slug === s)).filter(Boolean);
-    const postsBySlug = new Map(getPostSummaries(lang).map((x) => [x.slug, x]));
+    const postsBySlug = new Map((await getPostSummaries(lang)).map((x) => [x.slug, x]));
     // Only what the cards show: the whole summary would bloat the RSC payload.
     const relatedPosts = related.posts.map((s) => postsBySlug.get(s)).filter(Boolean)
         .map(({ slug, title, excerpt }) => ({ slug, title, excerpt }));

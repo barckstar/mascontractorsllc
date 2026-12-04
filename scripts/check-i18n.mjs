@@ -52,7 +52,7 @@ function compare(en, other, path) {
 
 for (const lang of LOCALES.filter((l) => l !== DEFAULT)) {
     compare(read(`src/i18n/dictionaries/${DEFAULT}.json`), read(`src/i18n/dictionaries/${lang}.json`), `dictionaries/${lang}`);
-    for (const file of ["services", "blog"]) {
+    for (const file of ["services"]) {
         compare(read(`src/content/${DEFAULT}/${file}.json`), read(`src/content/${lang}/${file}.json`), `content/${lang}/${file}`);
     }
 }
