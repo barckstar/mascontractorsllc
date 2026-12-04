@@ -75,7 +75,7 @@ src/
   content/
     en/services.json, en/blog.json   # contenido largo, un archivo por idioma
     es/services.json, es/blog.json
-    gallery.json          # estructura compartida; alt: { en, es } por foto
+    sitePhotos.json       # fotos fijas de portada/about/contact/servicios (locales, public/gallery)
     social.json           # redes (no se traduce)
     index.js              # getServices(lang), getPosts(lang), getGallery(lang)…
 
@@ -148,7 +148,7 @@ No hacer pushes solo para medir: cada push a una rama despliega un preview en Ve
 
 ## Notas importantes / discrepancias conocidas
 
-- **No existe `npm run generate-gallery`** (un README viejo lo mencionaba; ya se reescribió): la galería se mantiene a mano en `src/content/gallery.json` (cada entrada: `src, width, height, alt: { en, es }, category, project?, featured?`). Para agregar una foto: dejarla en `public/gallery/` y añadir la entrada con el `alt` en los dos idiomas. `category` es una clave en inglés; su etiqueta visible sale de `galleryPage.categories` en cada diccionario. 
+- **La página `/gallery` se maneja desde el admin** (admin.mascontractors.com → Fotos de obra; desde el 2026-12-04). `lib/galleryApi.js` lee `ADMIN_API_URL/api/public/gallery` con ISR (1 h, etiqueta `gallery`) y el admin pide regenerar al instante en `POST /api/revalidate` (Bearer `REVALIDATE_SECRET`, ambas variables en Vercel). Las fotos viven en Supabase Storage (bucket `media`), sin EXIF. `src/content/gallery.json` ya no existe: las 68 fotos se importaron con `scripts/import-gallery-to-admin.mjs` (no volver a correrlo). Las fotos fijas de portada/about/contact/servicios siguen locales en `src/content/sitePhotos.json` + `public/gallery/`. `category` es una clave en inglés; su etiqueta visible sale de `galleryPage.categories` en cada diccionario. 
 - `scripts/optimize-images.js` sí existe y es manual (`node scripts/optimize-images.js`), reemplaza las imágenes in-place — no hay backup automático.
 - `next.config.js` tiene varios redirects 301 heredados de URLs viejas (Search Console / Cloudflare email protection / rutas `/specialties/*` y `/projects/*`) — no borrar sin revisar Search Console primero. Que Google reporte esas URLs como "Página con redirección" es el comportamiento **correcto y permanente**, no un bug que haya que arreglar.
 - **Certificaciones:** `components/Certifications.jsx` es el único bloque de badges DPOR / OSHA / BBB; lo usan la home y About. Ya no hay marcado duplicado.
