@@ -146,6 +146,26 @@ No hacer pushes solo para medir: cada push a una rama despliega un preview en Ve
   (variante de 3840px). Por eso cada enlace lleva `data-thumb` a 256px y el
   componente `exThumbImage="data-thumb"`.
 - Las fuentes del hero se precargan en `LangHtml.jsx`.
+- **Medido el 2026-12-05, TBT de la portada (60–90 en Lighthouse móvil, salta entre corridas):**
+  casi todo el TBT es **una sola tarea de ~0.7–1 s en la que el hilo principal no
+  ejecuta JS**: espera a que la GPU termine de dibujar los primeros cuadros
+  (`LayerTreeHost::~LayerTreeHost` → `RasterDecoderImpl::EndRaster`). Lighthouse corre
+  Chrome sin tarjeta gráfica (GPU por software) y multiplica ×4 el tiempo del hilo
+  principal, así que esa espera se convierte en ~2–3 s de TBT. `/privacy` tiene la
+  misma espera, de ~0.2 s, y saca 99–100. En un móvil real la GPU lo hace en una
+  fracción; LCP ~1.1–1.6 s y CLS 0. **Probado sin mejora en Lighthouse** (3–5
+  corridas cada uno): quitar todos los `blur`/`backdrop-blur`, máscaras, sombras,
+  animaciones, texto con contorno, texto con degradado, el prisma, navbar y footer.
+  Lo más pesado de dibujar es el collage de fotos del hero (~350 ms de GPU), pero
+  quitarlo o diferirlo con `content-visibility` tampoco subió la nota. No repetir
+  esa búsqueda; para el rendimiento real ver Vercel Speed Insights.
+  - Avisos "Unscored" que no se pueden arreglar: *Legacy JavaScript* son los
+    polyfills que Next mete siempre (`next/dist/build/polyfills/polyfill-module.js`;
+    el `browserslist` no los quita); *cache lifetimes* son `gtm.js` y el sello BBB
+    (terceros).
+  - Para experimentos: inyectar CSS en el HTML de respuesta (interceptando la
+    petición), **no** con `evaluateOnNewDocument`: React quita la etiqueta `<style>`
+    añadida y la prueba no vale.
 
 ## Notas importantes / discrepancias conocidas
 
