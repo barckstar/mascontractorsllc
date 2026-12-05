@@ -59,6 +59,14 @@ export default async function SiteLayout({ children, params }) {
     "url": BUSINESS.url,
     "telephone": BUSINESS.phoneE164,
     "email": BUSINESS.email,
+    "hasCredential": {
+      "@type": "EducationalOccupationalCredential",
+      "credentialCategory": "license",
+      "name": `Virginia ${BUSINESS.license.rank} Contractor License`,
+      "identifier": BUSINESS.license.number,
+      "url": BUSINESS.license.lookupUrl,
+      "recognizedBy": { "@type": "GovernmentOrganization", "name": BUSINESS.license.board }
+    },
     "foundingYear": "2014",
     "address": {
       "@type": "PostalAddress",

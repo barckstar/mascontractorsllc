@@ -2,13 +2,15 @@
 import React from "react";
 import Image from "next/image";
 import { useI18n } from "@/i18n/I18nProvider";
+import { BUSINESS } from "@/content/business";
 
 const Certifications = () => {
     const c = useI18n().t.certifications;
     return (
         <div className="bg-[#2a2a2a] p-4 sm:p-6 rounded-xl border border-[#9fe300]/30 flex flex-wrap justify-center items-center gap-8 max-w-4xl mx-auto">
             <a
-                href="https://www.dpor.virginia.gov/"
+                href={BUSINESS.license.lookupUrl}
+                title={c.dporVerify}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="text-center group block"
@@ -24,6 +26,9 @@ const Certifications = () => {
                 </div>
                 <p className="text-white text-xs font-body opacity-70 group-hover:text-[#9fe300] transition-colors">
                     {c.dpor}
+                </p>
+                <p className="text-white text-xs font-body opacity-70 group-hover:text-[#9fe300] transition-colors">
+                    {c.dporNumber}{BUSINESS.license.number}
                 </p>
             </a>
 

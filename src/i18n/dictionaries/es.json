@@ -429,11 +429,13 @@
   },
   "certifications": {
     "dporAlt": "Licencia DPOR - Contratista de Virginia",
-    "dpor": "Con licencia y seguro",
+    "dpor": "Contratista Clase A de Virginia",
     "oshaAlt": "Contratista con certificación de seguridad OSHA",
     "osha": "Certificación de seguridad",
     "bbbTitle": "Empresa acreditada por el BBB - MAS Contractors LLC",
-    "bbb": "Acreditados por el BBB"
+    "bbb": "Acreditados por el BBB",
+    "dporNumber": "Licencia n.º ",
+    "dporVerify": "Verifique la licencia 2705159124 en la consulta de DPOR de Virginia"
   },
   "faq": {
     "eyebrow": "¿Tiene preguntas?",
@@ -790,7 +792,8 @@
     "connect": "Síganos",
     "visitUs": "Visítenos",
     "rights": "Todos los derechos reservados",
-    "privacy": "Política de privacidad"
+    "privacy": "Política de privacidad",
+    "licenseLine": "Licencia de contratista Clase A de Virginia n.º "
   },
   "nav": {
     "classA": "Contratista general Clase A",

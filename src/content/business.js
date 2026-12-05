@@ -15,6 +15,14 @@ export const BUSINESS = {
     { display: "(540) 376-4453", href: "tel:+15403764453", kind: "direct" },
     { display: "(804) 593-9468", href: "tel:+18045939468", kind: "direct" },
   ],
+  // Licencia de contratista (verificada en la consulta oficial de DPOR el 2026-12-04).
+  // DPOR no tiene enlace directo a la ficha: se enlaza la búsqueda y se muestra el número.
+  license: {
+    number: "2705159124",
+    rank: "Class A",
+    board: "Virginia Department of Professional and Occupational Regulation (DPOR)",
+    lookupUrl: "https://dporweb.dpor.virginia.gov/LicenseLookup/Search",
+  },
   address: {
     street: "411 Branchway Rd Suite 107",
     city: "North Chesterfield",

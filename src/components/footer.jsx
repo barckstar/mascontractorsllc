@@ -78,6 +78,7 @@ export const Footer = () => {
             <a href={BUSINESS.phoneHref} className="text-white text-base font-body hover:text-[#9fe300] transition footer-text">
               {BUSINESS.phone}
             </a>
+            <p className="text-white/70 text-sm font-body footer-text mt-1">{f.licenseLine}{BUSINESS.license.number}</p>
           </div>
           {/* Copyright */}
           <div className="flex flex-col text-center items-center justify-between py-6 border-t border-[#515151] px-6 md:px-32 lg:flex-row lg:text-left lg:justify-between gap-4">

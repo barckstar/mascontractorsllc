@@ -429,11 +429,13 @@
   },
   "certifications": {
     "dporAlt": "DPOR License - Virginia Contractor",
-    "dpor": "Licensed & Insured",
+    "dpor": "Virginia Class A Contractor",
     "oshaAlt": "OSHA Safety Certified Contractor",
     "osha": "Safety Certified",
     "bbbTitle": "BBB Accredited Business - MAS Contractors LLC",
-    "bbb": "BBB Accredited"
+    "bbb": "BBB Accredited",
+    "dporNumber": "License #",
+    "dporVerify": "Verify license 2705159124 on the Virginia DPOR lookup"
   },
   "faq": {
     "eyebrow": "Got Questions?",
@@ -790,7 +792,8 @@
     "connect": "Connect",
     "visitUs": "Visit Us",
     "rights": "All Rights Reserved",
-    "privacy": "Privacy Policy"
+    "privacy": "Privacy Policy",
+    "licenseLine": "Virginia Class A Contractor License #"
   },
   "nav": {
     "classA": "Class A General Contractor",

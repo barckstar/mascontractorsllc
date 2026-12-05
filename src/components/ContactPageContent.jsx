@@ -225,7 +225,7 @@ export default function ContactPageContent({ reviews = REVIEWS_SNAPSHOT, heroPho
                                 <div>
                                     <p className="text-[10px] text-[#9fe300] font-contrax uppercase tracking-widest mb-1.5">{c.license}</p>
                                     <p className="text-gray-300 font-body text-sm leading-relaxed">
-                                        {c.licenseA}<br />{c.licenseB}
+                                        {c.licenseA} #{BUSINESS.license.number}<br />{c.licenseB}
                                     </p>
                                 </div>
                             </div>
