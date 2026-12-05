@@ -17,6 +17,8 @@ Actualizado: 2026-12-05. Marcar con [x] lo que se resuelva y anotar la respuesta
 - [x] **Suite de la oficina:** 107 (confirmado 2026-11-22; ya corregido en Yelp).
 - [ ] **"EA Builders LLC (formerly Mas Contractors)":** una reseña vieja de Thumbtack lo menciona. ¿Tiene relación con MAS?
 
+- [x] **¿MAS está acreditada en BBB?** Sí (confirmado por Leo el 2026-12-05). El sello y el texto «BBB Accredited» del sitio son correctos; la ficha «no acreditada» es la duplicada automática de Deerwater Ter.
+
 ## 3. Confirmar o quitar del sitio (`public/llms.txt`)
 
 - [ ] "Founded in 2014" (la licencia DPOR es de diciembre de 2015).
