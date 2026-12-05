@@ -22,7 +22,7 @@ node scripts/optimize-images.js   # opcional, re-comprime imágenes en public/ga
 
 `npm run lint` corre `eslint .` con `eslint.config.mjs` (flat config de ESLint 10 + `eslint-config-next/core-web-vitals`; avisa de imports/variables sin usar). Antes era `next lint`, que Next 16 eliminó. Hoy deja 1 aviso: el `<head>` de `LangHtml.jsx`, que es válido en el layout raíz del App Router.
 
-`npm test` corre `tests/*.test.mjs` con el runner nativo de Node (hoy cubren `/api/contact` y `/api/cron/contact-check`). Se corren en local antes de cada push; no hay CI en GitHub. Además `npm run build` (debe generar todas las páginas estáticas sin error —163 hoy, y crece con cada post—; antes corre `scripts/check-i18n.mjs`), `npm run lint` sin errores, más revisión visual en el navegador.
+`npm test` corre `tests/*.test.mjs` con el runner nativo de Node (hoy cubren `/api/contact`, `/api/cron/contact-check` y la lectura del blog desde el admin). Se corren en local antes de cada push; no hay CI en GitHub. Además `npm run build` (debe generar todas las páginas estáticas sin error —166 hoy, y crece con cada post—; antes corre `scripts/check-i18n.mjs`; **necesita que el admin responda**, porque baja los posts de su API), `npm run lint` sin errores, más revisión visual en el navegador.
 
 ## Variables de entorno
 
@@ -73,17 +73,18 @@ src/
     metadata.js           # pageMetadata(): title, description, canonical, hreflang, OG
     bind.js
   content/
-    en/services.json, en/blog.json   # contenido largo, un archivo por idioma
-    es/services.json, es/blog.json
+    en/services.json, es/services.json   # contenido largo de servicios, un archivo por idioma
+                          # (el blog ya no está aquí: vive en el admin, ver "Blog" más abajo)
+    llmsTemplate.js       # texto de /llms.txt; la lista de posts se rellena desde el admin
     sitePhotos.json       # fotos fijas de portada/about/contact/servicios (locales, public/gallery)
     social.json           # redes (no se traduce)
     index.js              # getServices(lang), getPosts(lang), getGallery(lang)…
 
   components/             # *Content.jsx = vista de cada página; leen textos con useI18n()
-  lib/                    # googleReviews.js, reviewsSnapshot.js, contactMail.js
+  lib/                    # googleReviews.js, reviewsSnapshot.js, contactMail.js, galleryApi.js, blogApi.js
+  app/llms.txt/route.js   # /llms.txt generado (antes era public/llms.txt)
 
-scripts/check-i18n.mjs    # corre en prebuild; rompe el build si falta una traducción
-public/llms.txt
+scripts/check-i18n.mjs    # corre en prebuild; rompe el build si falta una traducción (solo servicios y diccionarios)
 ```
 
 ## Idiomas (inglés + español)
@@ -116,12 +117,12 @@ public/llms.txt
 - **No pasar posts/servicios completos a componentes cliente**: usar
   `getPostSummaries()` / `getServiceSummaries()` (sin `content`, `faq`, etc.);
   si no, todo el artículo viaja en el payload RSC de la página.
-- **`scripts/check-i18n.mjs`** exige las mismas claves y longitudes de arrays que
+- **`scripts/check-i18n.mjs`** (diccionarios y `services.json`; el blog lo valida el admin) exige las mismas claves y longitudes de arrays que
   el inglés, y que los campos que son identificadores (`slug`, `url`, `id`, `img`,
   `image`, `link`, `categoryId`, `publishDate`…) sean **idénticos** al inglés.
   `I18N_VERBOSE=1 npm run check-i18n` lista los textos que siguen igual que en inglés.
 - **Enlaces internos**: siempre `href(path)` de `useI18n()`, nunca `"/contact"` a
-  secas. En el contenido JSON (`cta.link` del blog) los enlaces van **sin** prefijo;
+  secas. En los posts (`cta.link` y los enlaces del texto, escritos en el admin) los enlaces van **sin** prefijo;
   el componente les pone el del idioma.
 - El formulario de contacto manda `user_language` oculto y los **valores** de los
   servicios en inglés (`id`), para que la oficina reciba siempre lo mismo. Hay que
@@ -148,11 +149,12 @@ No hacer pushes solo para medir: cada push a una rama despliega un preview en Ve
 
 ## Notas importantes / discrepancias conocidas
 
-- **La página `/gallery` se maneja desde el admin** (admin.mascontractors.com → Fotos de obra; desde el 2026-12-04). `lib/galleryApi.js` lee `ADMIN_API_URL/api/public/gallery` con ISR (1 h, etiqueta `gallery`) y el admin pide regenerar al instante en `POST /api/revalidate` (Bearer `REVALIDATE_SECRET`, ambas variables en Vercel). Las fotos viven en Supabase Storage (bucket `media`), sin EXIF. `src/content/gallery.json` ya no existe: las 68 fotos se importaron con `scripts/import-gallery-to-admin.mjs` (no volver a correrlo). Las fotos fijas de portada/about/contact/servicios siguen locales en `src/content/sitePhotos.json` + `public/gallery/`. `category` es una clave en inglés; su etiqueta visible sale de `galleryPage.categories` en cada diccionario. 
+- **La página `/gallery` se maneja desde el admin** (admin.mascontractors.com → Fotos de obra; desde el 2026-12-04). `lib/galleryApi.js` lee `ADMIN_API_URL/api/public/gallery` con ISR (1 h, etiqueta `gallery`) y el admin pide regenerar al instante en `POST /api/revalidate` (Bearer `REVALIDATE_SECRET`, ambas variables en Vercel). Las fotos viven en Supabase Storage (bucket `media`), sin EXIF. `src/content/gallery.json` ya no existe: las 68 fotos se importaron con `scripts/import-gallery-to-admin.mjs` (no volver a correrlo). Las fotos fijas de portada/about/contact/servicios siguen locales en `src/content/sitePhotos.json` + `public/gallery/`. `category` es una clave en inglés; su etiqueta visible sale de `galleryPage.categories` en cada diccionario.
+- **El blog se maneja desde el admin** (admin.mascontractors.com → Blog; desde el 2026-12-04). Los textos se escriben, revisan y publican allí (permisos "Blog" para redactar y "Publicar blog" para aprobar), en inglés y español, con sus fotos de la biblioteca. `lib/blogApi.js` lee `ADMIN_API_URL/api/public/blog?lang=en|es` con ISR (1 h, etiqueta `blog`); al publicar, programar o retirar, el admin pide regenerar en `POST /api/revalidate` y avisa a IndexNow. `getPosts`/`getPostSummaries`/`getPostBySlug`/`isRetired` de `content/index.js` son **async**. Un post retirado redirige con 301 a `/blog`. Si la API falla, Next conserva la última versión buena (y el build falla, a propósito, en vez de publicar un blog vacío). `src/content/{en,es}/blog.json` ya no existen: los 21 posts se importaron con `scripts/import-blog-to-admin.mjs` (no volver a correrlo). `/llms.txt` es una ruta (`app/llms.txt/route.js` + `content/llmsTemplate.js`) que lista los posts del admin; el resto del texto se cambia en la plantilla. 
 - `scripts/optimize-images.js` sí existe y es manual (`node scripts/optimize-images.js`), reemplaza las imágenes in-place — no hay backup automático.
 - `next.config.js` tiene varios redirects 301 heredados de URLs viejas (Search Console / Cloudflare email protection / rutas `/specialties/*` y `/projects/*`) — no borrar sin revisar Search Console primero. Que Google reporte esas URLs como "Página con redirección" es el comportamiento **correcto y permanente**, no un bug que haya que arreglar.
 - **Certificaciones:** `components/Certifications.jsx` es el único bloque de badges DPOR / OSHA / BBB; lo usan la home y About. Ya no hay marcado duplicado.
-- **Datos del negocio en un solo sitio:** teléfonos, correo y dirección salen de `src/content/business.js` (`BUSINESS`, `ADDRESS_LINE`, `CITY_LINE`). Footer, navbar, páginas, JSON-LD y la imagen OG lo importan: **no volver a escribir el teléfono a mano en un componente**. `public/llms.txt` y los textos de los diccionarios/JSON de contenido son texto plano y se cambian aparte (hacer `grep` del número viejo).
+- **Datos del negocio en un solo sitio:** teléfonos, correo y dirección salen de `src/content/business.js` (`BUSINESS`, `ADDRESS_LINE`, `CITY_LINE`). Footer, navbar, páginas, JSON-LD y la imagen OG lo importan: **no volver a escribir el teléfono a mano en un componente**. `content/llmsTemplate.js`, los textos de los diccionarios/JSON de contenido y los posts del admin son texto plano y se cambian aparte (hacer `grep` del número viejo).
 - **JSON-LD:** siempre con `<JsonLd data={...} />` (`components/JsonLd.jsx`), que escapa `<` para que un texto con `</script>` no pueda cerrar la etiqueta. El layout usa `<Script>` de Next y `safeJson()` del mismo archivo.
 - **Animación de entrada:** `<m.div {...reveal}>` (`components/ui.jsx`) en vez de repetir `initial/whileInView/viewport/variants`. `ContactPageContent` tiene su propio `fadeInUp` (0.6 s, `easeOut`) distinto al de `ui.jsx`; unificarlo cambiaría la animación, así que se dejó.
 - El dominio pasa por un **proxy (Cloudflare) delante de Vercel**, que lo marca con "Proxy Detected". Rompe la mitigación de DDoS/bots de Vercel y degrada rendimiento. La huella está en el redirect de `/cdn-cgi/l/email-protection` del `next.config.js`. Se arregla poniendo los registros DNS de `@` y `www` en "DNS only" (nube gris).
@@ -172,8 +174,8 @@ Aplica a **todo** texto con datos externos: posts, páginas de servicio, FAQ del
 
 1. **Nada de memoria.** Antes de escribir un dato legal, de permisos, de tarifas, de licencias o una estadística, abrir la fuente oficial y leerla. Reglas de Virginia: `law.lis.virginia.gov` (Código de Virginia y Código Administrativo, incl. el USBC en `13VAC5-63-80`). Condado: `chesterfield.gov` (páginas de Inspección de Edificios, tabla de tarifas en PDF, guía de decks). Otras jurisdicciones (Henrico, Richmond City): su sitio oficial; si no se pudo verificar, **no afirmar nada** de ellas.
 2. **Si no se puede validar en la fuente, no se agrega.** Un dato externo (ley, tarifa, estadística, porcentaje de ROI, garantía, norma técnica) solo entra si se abrió y leyó la fuente original; un resumen de buscador, una nota de blog de terceros o la memoria **no cuentan**. Si ya estaba y no se puede validar, se borra. Solo las cifras propias de MAS (costos, plazos, tarifas por hora) se pueden dejar, rotuladas como experiencia de MAS (`usesCompanyData: true`). Nunca inventar rangos, porcentajes, plazos de revisión ni multas.
-3. **Cada post lleva sus referencias.** Campos del post en `content/<lang>/blog.json`: `references` (`[{ name, url }]`, `url` idéntica en los dos idiomas, `name` traducido), `reviewed` (AAAA-MM-DD de la última verificación), `usesCompanyData` (cifras propias de costos/plazos) y `regulatory` (toca códigos, permisos o impuestos). El componente las muestra al final del post y `post.jsx` las publica como `citation` en el JSON-LD. Al revisar un post, actualizar `reviewed`.
-4. **Un cambio de regla se propaga.** Al corregir un dato, buscarlo con `grep` en `blog.json` (en/es), `services.json` (en/es), `dictionaries/*.json` y `public/llms.txt`. Ya hubo contradicciones (p. ej. el FAQ decía que un cambio de techo requería permiso).
+3. **Cada post lleva sus referencias.** Campos del post en el editor del admin: Referencias (URL única y nombre en cada idioma), Revisado (AAAA-MM-DD de la última verificación), Usa datos de MAS (`usesCompanyData`) y Regulatorio (`regulatory`: toca códigos, permisos o impuestos). El componente las muestra al final del post y `post.jsx` las publica como `citation` en el JSON-LD. Al revisar un post, actualizar `reviewed`.
+4. **Un cambio de regla se propaga.** Al corregir un dato, buscarlo en los posts del admin (o en `/api/public/blog?lang=en|es`), y con `grep` en `services.json` (en/es), `dictionaries/*.json` y `content/llmsTemplate.js`. Ya hubo contradicciones (p. ej. el FAQ decía que un cambio de techo requería permiso).
 5. **Citar la fecha y el ámbito de cada cifra.** Tarifas del condado: llevan vigencia (hoy 7/2026–6/2027, se actualizan cada 1 de julio). Cost vs. Value lo publica Zonda Media; `costvsvalue.com`, `jlconline.com` y `remodeling.com` bloquean el acceso automático, así que solo se usan cifras leídas en un documento accesible (hoy la reimpresión del informe 2025 en `dasma.com`: puerta de entrada de acero 216 %, remodelación menor de cocina de gama media 113 %, revestimiento de fibrocemento 114 %, todas **promedio nacional**). Las cifras regionales o por ciudad no se usan hasta poder abrirlas en la fuente.
 6. **Fotos de terceros:** solo dominio público/CC0/CC BY/Unsplash/Pexels, con autor y licencia revisados en la página de origen; usar el bloque `image` del post (`caption`, `credit`, `creditUrl`) para que el crédito se vea bajo la imagen.
 7. **Trampas conocidas** (verificadas el 2026-10-16): las clases de licencia DPOR cambiaron en 2025 (C: >$1,000 y <$30,000; B: $30,000–<$150,000; A: ≥$150,000) según `§ 54.1-1100`; en Chesterfield **todo deck** requiere permiso (esté o no unido a la casa); cambiar techo o revestimiento por uno equivalente no requiere permiso, salvo trabajo estructural, asbesto, distritos históricos y zonas de inundación; Virginia no exige arquitecto/ingeniero para planos de viviendas de 1–2 familias de hasta 3 pisos (`§ 54.1-402`).
@@ -181,7 +183,7 @@ Aplica a **todo** texto con datos externos: posts, páginas de servicio, FAQ del
 
 ## Regla del blog: el dinero de MAS no se publica (obligatoria, del dueño, 2026-11-17; ampliada a todo el sitio el 2026-11-21)
 
-**Desde el 2026-11-21 aplica a todas las páginas**, no solo al blog: servicios (`costGuide` ya no tiene `range`/`average`; la tarjeta dice "Presupuesto gratis"), FAQ del diccionario, metadescripciones y `public/llms.txt`. Sin precios de obra ni de mano de obra ni "desde $X". Se permiten precios de materiales con fuente y las tarifas oficiales del condado (p. ej. el permiso de deck de $114), porque no son dinero de MAS.
+**Desde el 2026-11-21 aplica a todas las páginas**, no solo al blog: servicios (`costGuide` ya no tiene `range`/`average`; la tarjeta dice "Presupuesto gratis"), FAQ del diccionario, metadescripciones y `/llms.txt`. Sin precios de obra ni de mano de obra ni "desde $X". Se permiten precios de materiales con fuente y las tarifas oficiales del condado (p. ej. el permiso de deck de $114), porque no son dinero de MAS.
 
 Los posts **no publican dinero de MAS**: nada de presupuestos, mano de obra, rangos de obra completa ni "desde $X" de un servicio. Lo que **sí** se permite (el dueño lo aclaró el mismo día): **precios estándar de mercado de los materiales**, dónde comprarlos y los inconvenientes que pueden surgir (entregas, color/lote, desperdicio, clima, etc.). Esos precios siguen la regla de verificación de fuentes: salen de una página de producto o documento abierto y leído, con fecha y ámbito, y se rotulan como precio de referencia de venta al público, no como precio de MAS. Cada post termina en: *todo trabajo es diferente y trae distintos retos, por eso ofrecemos presupuestos gratis*, con el bloque `cta` hacia `/contact` ("Schedule Your Free Estimate" / "Programe su presupuesto gratis"). Aplica a posts nuevos, `metaDescription` y títulos (que no lleven precios). El 2026-11-21 se quitaron los últimos costos de obra que quedaban en posts (tablas de azulejo, molduras, ampliaciones y la fila "Cost (installed)" de Hardie vs. vinilo).
 
@@ -189,7 +191,7 @@ Los posts **no publican dinero de MAS**: nada de presupuestos, mano de obra, ran
 
 - Metadata API por página (`export const metadata` en cada `page.jsx`).
 - Jerarquía estricta H1 → H2 → H3.
-- `public/llms.txt` para AI-friendliness/crawlers de LLM.
+- `/llms.txt` (ruta generada, plantilla en `content/llmsTemplate.js`) para AI-friendliness/crawlers de LLM.
 - Alt text de imágenes: patrón **"Qué + Dónde"** (ej. "Kitchen Remodeling in Richmond VA").
 
 ### JSON-LD (está repartido en varios archivos, no solo en layout)

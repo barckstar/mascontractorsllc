@@ -2,6 +2,8 @@
 // enlaza sus fotos a la biblioteca (por sourceKey; sube las que falten) y al final compara lo que
 // devuelve /api/public/blog con el JSON. Idempotente por slug.
 // Uso: node scripts/import-blog-to-admin.mjs   (pide correo y contraseña; ADMIN_URL por defecto: admin.mascontractors.com)
+// Ya se corrió el 2026-12-04 y blog.json se borró del repo: no volver a correrlo. Queda como referencia
+// (para verlo funcionar habría que recuperar los JSON de git, p. ej. `git show 3785325:src/content/en/blog.json`).
 import { readFileSync } from "node:fs";
 import { isDeepStrictEqual } from "node:util";
 import sharp from "sharp";
