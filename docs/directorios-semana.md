@@ -53,7 +53,7 @@ Ojo: hay otras empresas llamadas "MAS" en otros estados (Michigan, Pensilvania, 
 | 4 | **Facebook**: ocultar dirección, poner horario | Perfil social y reseñas | ☐ |
 | 5 | **Bing Webmaster Tools** (importar la propiedad desde Search Console) | Búsqueda de Bing, ChatGPT y respuestas con IA | ☐ |
 | 6 | **Google Business Profile**: fotos de obras, cada servicio con descripción | "near me" y Maps | ☐ |
-| 7 | **Houzz** (perfil de profesional) | Directorio de remodelación; admite fotos de proyectos | ☐ |
+| 7 | **Houzz** (perfil de profesional) | Directorio de remodelación; admite fotos de proyectos | ✅ 2026-12-04 (ya existía; corregido; logo nuevo; 5 proyectos, 28 fotos) |
 | 8 | **Nextdoor** (página de negocio) | Recomendaciones de vecinos | ☐ |
 | 9 | **Alignable** | Red de pequeños negocios locales | ☐ |
 | 10 | **Angi** (y Thumbtack si se reabre) | Leads. **Antes de crear cuenta, leer cómo cobran** | ☐ |

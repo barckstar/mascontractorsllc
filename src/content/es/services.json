@@ -71,11 +71,11 @@
       },
       {
         "question": "¿Qué aumenta más el valor al remodelar una cocina en Richmond?",
-        "answer": "Las mejoras de cocina con mayor retorno en el mercado de Richmond suelen ser el cambio o renovación de gabinetes, nuevas encimeras (el cuarzo aporta el mayor valor percibido), iluminación actualizada (bajo gabinetes y empotrada) y electrodomésticos nuevos. En el informe Cost vs. Value 2025 de Zonda Media, una remodelación menor de cocina de gama media recuperó cerca del 113 % de su costo en la reventa a nivel nacional; los resultados en su mercado variarán. Priorice la función: mejor distribución, más almacenamiento y flujo de trabajo; esas mejoras son las que venden casas."
+        "answer": "En el informe Cost vs. Value 2025 de Zonda Media, una remodelación menor de cocina de gama media recuperó cerca del 113 % de su costo en la reventa en promedio a nivel nacional; los resultados en su mercado variarán. Priorice la función: una mejor distribución, más almacenamiento y un flujo de trabajo más cómodo hacen la cocina más agradable para vivir y más fácil de mostrar."
       },
       {
         "question": "¿Cómo elijo entre encimeras de cuarzo y de granito?",
-        "answer": "El cuarzo es un material fabricado, no poroso y que no necesita sellado: es la opción más popular en Richmond para cocinas de mucho uso. El granito es piedra natural con vetas únicas, necesita sellarse una vez al año y resiste un poco mejor el calor. Los dos aumentan el valor de reventa. El precio depende de la losa, el canto y los cortes, así que le llevamos muestras a su casa e incluimos el material exacto en su presupuesto gratis."
+        "answer": "El cuarzo es una superficie fabricada y el granito es piedra natural con vetas únicas. El cuidado y el sellado cambian según el producto, así que pida las instrucciones de cuidado del fabricante para la losa exacta antes de elegir. El precio depende de la losa, el canto y los cortes, así que le llevamos muestras a su casa e incluimos el material exacto en su presupuesto gratis."
       },
       {
         "question": "¿Un contratista de remodelación de cocinas necesita licencia en Virginia?",
@@ -100,7 +100,7 @@
     "challenges": [
       {
         "title": "Nivelar gabinetes en casas antiguas",
-        "desc": "En las casas de Richmond construidas antes de 1990, las paredes casi nunca están a plomo ni a escuadra. Instalar gabinetes exige calzar y ajustar mucho para lograr líneas niveladas, un detalle que los equipos con menos experiencia se saltan, y así aparecen huecos visibles y puertas que no cierran bien."
+        "desc": "En las casas con años, las paredes suelen no estar a plomo ni a escuadra. Instalar gabinetes exige calzar y ajustar mucho para lograr líneas niveladas, un detalle que los equipos con menos experiencia se saltan, y así aparecen huecos visibles y puertas que no cierran bien."
       },
       {
         "title": "Costo de mover la plomería",
@@ -108,19 +108,19 @@
       },
       {
         "title": "Quitar un muro de carga",
-        "desc": "Abrir la cocina hacia la sala casi siempre implica un muro de carga. Hace falta un ingeniero estructural, una viga LVL y muros de apoyo temporales durante la obra: trabajo con permiso e inspección que suma de 2 a 4 semanas al calendario."
+        "desc": "Abrir la cocina hacia la sala muchas veces implica un muro de carga. Quitarlo requiere una viga dimensionada para la carga (a menudo una LVL de ingeniería), muros de apoyo temporales durante la obra y un permiso de construcción con inspecciones del condado de Chesterfield: tiempo que incluimos en el calendario."
       },
       {
         "title": "Tiempos de entrega de materiales",
-        "desc": "Los gabinetes semi a medida tardan de 6 a 10 semanas en llegar. No pedirlos el primer día del diseño es la razón más común de que una remodelación de cocina se retrase. Nosotros dejamos pedidos los gabinetes antes de empezar la demolición."
+        "desc": "Según nuestra experiencia, los gabinetes semi a medida tardan de 6 a 10 semanas en llegar, y pedirlos tarde es una de las razones principales de que una remodelación de cocina se retrase. Nosotros dejamos pedidos los gabinetes antes de empezar la demolición."
       }
     ],
     "proTips": [
       "Cierre la elección de gabinetes y encimeras antes de la demolición: los tiempos de entrega de los materiales marcan su calendario, no la mano de obra.",
       "Diseñe la iluminación antes de poner el drywall. Agregar luces empotradas después obliga a cortar, resanar y volver a pintar: un error caro que se puede evitar.",
-      "Use la regla del triángulo de trabajo: la suma de las distancias entre fregadero, estufa y refrigerador debe estar entre 12 y 26 pies. Fuera de ese rango, la cocina se vuelve incómoda.",
-      "Pida un 15 % más de azulejo para cortes, roturas y reparaciones futuras: los lotes de color cambian entre producciones y conseguir el mismo azulejo dos años después es casi imposible.",
-      "Con la humedad de Virginia, el cuarzo es la encimera más inteligente: no es poroso, nunca necesita sellado y rinde mejor que el granito en cocinas de mucho uso."
+      "Planifique la distribución según cómo cocina: deje un paso libre entre el fregadero, la estufa y el refrigerador, y un espacio para apoyar cosas junto a cada uno.",
+      "Pida azulejo de más para cortes, roturas y reparaciones futuras: los lotes de color cambian entre producciones, así que conseguir el mismo azulejo años después es difícil.",
+      "Lleve muestras de encimera a su casa y mírelas junto a sus gabinetes y con su propia luz antes de decidir."
     ],
     "safetyGear": [
       "Gafas de seguridad",
@@ -798,11 +798,11 @@
       },
       {
         "question": "¿Una ampliación necesita arquitecto en Virginia?",
-        "answer": "No siempre. La ley de Virginia no exige licencia de arquitecto o ingeniero a quien prepare los planos de viviendas unifamiliares y bifamiliares de hasta tres pisos, y el condado de Chesterfield indica que para la mayoría de las viviendas unifamiliares no se requiere un arquitecto o ingeniero registrado. Aun así, algunas cosas sí requieren profesionales: por ejemplo un estudio de suelo sellado para ampliaciones con espacio habitable en la cuenca Triásica, zapatas diseñadas por ingeniero en suelos expansivos y muros de dos pisos de altura completa de más de 12 pies diseñados por ingeniero. Coordinamos con arquitectos e ingenieros con licencia siempre que su proyecto los necesite."
+        "answer": "No siempre. La ley de Virginia (§ 54.1-402) no exige arquitecto ni ingeniero para los planos de viviendas de una o dos familias de hasta tres pisos, aunque un diseño único de elementos estructurales sí lo necesita. El condado de Chesterfield también pide algunos trabajos a un profesional de diseño registrado en Virginia: sus reglas de estudio de suelo residencial (actualizadas el 1 de julio de 2022) exigen un estudio de suelo para viviendas nuevas y ampliaciones, con excepciones como las ampliaciones de deck o porche con malla, y los muros de dos pisos de altura completa de más de 12 pies deben ser de ingeniería. Coordinamos con arquitectos e ingenieros con licencia siempre que su proyecto los necesite."
       },
       {
         "question": "¿Una ampliación sube los impuestos de mi propiedad en Chesterfield?",
-        "answer": "Por lo general sí: agregar pies cuadrados terminados normalmente aumenta el valor tasado de su casa, lo que sube los impuestos a la propiedad. El aumento suele ser modesto en relación con el valor agregado. Animamos a nuestros clientes a pedir un cálculo específico a la Oficina de Tasación de Bienes Raíces del condado de Chesterfield antes de empezar."
+        "answer": "Por lo general sí: agregar pies cuadrados terminados normalmente aumenta el valor tasado de su casa, lo que sube los impuestos a la propiedad. Animamos a nuestros clientes a pedir un cálculo específico a la Oficina de Tasación de Bienes Raíces del condado de Chesterfield antes de empezar."
       },
       {
         "question": "¿A qué distancia del lindero puedo construir una ampliación?",
@@ -831,22 +831,22 @@
       },
       {
         "title": "Integrar el techo",
-        "desc": "Igualar la pendiente, el sentido del desagüe y los materiales del techo existente, y al mismo tiempo lograr una unión hermética, es de lo más complejo de una ampliación. Una mala integración del techo es la causa más común de goteras a largo plazo en las ampliaciones."
+        "desc": "Igualar la pendiente, el sentido del desagüe y los materiales del techo existente, y al mismo tiempo lograr una unión hermética, es de lo más complejo de una ampliación. Donde el techo nuevo se encuentra con una pared existente, los tapajuntas escalonados y el tapajuntas desviador son los que impiden que el agua entre en la pared de abajo."
       },
       {
         "title": "Plazos de permisos en Virginia",
-        "desc": "La meta del condado de Chesterfield es revisar los planos residenciales en 10 días hábiles, pero las ampliaciones involucran más departamentos y planos más complejos que un deck, y puede requerirse un estudio de suelo. Presentamos todos los documentos en la Semana 1 para evitar retrasos en el cronograma."
+        "desc": "El folleto de viviendas y ampliaciones del condado de Chesterfield (2019) fija la meta de revisar los planos residenciales en 10 días hábiles, pero una ampliación necesita la aprobación de más departamentos que un deck, y las reglas de suelo del condado de 2022 exigen un estudio de suelo para la mayoría de las ampliaciones. Presentamos todos los documentos en la semana 1 para evitar retrasos en el cronograma."
       },
       {
         "title": "Capacidad del panel eléctrico",
-        "desc": "La mayoría de las casas de Richmond construidas antes del 2000 tienen paneles de 150–200 A casi al límite. Una ampliación muchas veces obliga a cambiar el panel: un costo que hay que prever temprano en el presupuesto, no descubrir durante las instalaciones."
+        "desc": "Muchas casas con años tienen paneles eléctricos con poca capacidad libre. Una ampliación puede obligar a cambiar el panel, así que lo revisamos temprano en la planificación, no durante las instalaciones."
       }
     ],
     "proTips": [
       "Pida ventanas, puertas y materiales de techo el mismo día que presenta los permisos: llegarán cuando la estructura esté lista, y los materiales atrasados son una causa común de retrasos en las ampliaciones.",
-      "Reserve un 20 % de imprevistos en el presupuesto: abrir paredes y excavar junto a cimentaciones existentes casi siempre revela sorpresas.",
+      "Reserve un margen para imprevistos en el presupuesto: abrir paredes y excavar junto a cimentaciones existentes puede revelar sorpresas.",
       "Pregunte pronto a la Inspección de Edificios de Chesterfield si su proyecto necesita un estudio de suelo o elementos con diseño de ingeniero; tenerlos listos al solicitar el permiso evita retrasos en la revisión.",
-      "Aísle con especial cuidado la unión entre la construcción vieja y la nueva: es la fuente más común de pérdida de energía y de problemas de humedad en las ampliaciones.",
+      "Aísle y selle con especial cuidado la unión entre la construcción vieja y la nueva: si esa junta no queda sellada, por ahí entran el aire y la humedad.",
       "Si la ampliación incluye un baño, ubíquelo cerca de las bajantes de plomería existentes para acortar los desagües y simplificar la ventilación."
     ],
     "safetyGear": [
@@ -1032,7 +1032,7 @@
     "faq": [
       {
         "question": "¿Cuál es el mejor material de deck para Richmond, VA?",
-        "answer": "El deck compuesto (como Trex o TimberTech) es nuestra primera recomendación para el clima de Richmond: resiste la humedad, la decoloración por el sol y los insectos sin el mantenimiento anual de la madera. La madera tratada a presión es una alternativa más económica. Le ayudamos a comparar el costo inicial con el ahorro en mantenimiento de cada opción."
+        "answer": "El deck compuesto (como Trex o TimberTech) es nuestra recomendación habitual para los decks de Richmond, y la madera tratada a presión es la alternativa más económica. Cada marca de compuesto publica sus propias instrucciones de cuidado y su garantía, así que las revisamos con usted para el producto exacto. Le ayudamos a comparar el costo inicial con el mantenimiento a largo plazo de cada opción."
       },
       {
         "question": "¿Necesito permiso para construir un deck en el condado de Chesterfield?",
@@ -1048,7 +1048,7 @@
       },
       {
         "question": "¿Cuánto dura un deck compuesto en Virginia?",
-        "answer": "El deck de composite de calidad (Trex, TimberTech, Fiberon) tiene garantías de 25 a 30 años y está diseñado para resistir la humedad, los rayos UV y los cambios de temperatura de Virginia. A diferencia de la madera, el composite no se pudre, no astilla y no requiere sellado ni teñido anual. El mayor costo inicial se compensa con el tiempo porque no hay gastos continuos de sellado y teñido."
+        "answer": "Las garantías varían según la marca y la línea de producto: Trex, por ejemplo, indica garantías residenciales limitadas de 25 a 50 años para sus tablas y barandas. Lea la garantía del producto exacto que elija, incluidas las reglas de instalación que exige. Un deck compuesto sigue apoyado sobre una estructura de madera, así que la viga de anclaje, las vigas y las zapatas necesitan el mismo cuidado que en cualquier deck."
       },
       {
         "question": "¿Un deck aumenta el valor de mi casa en Richmond?",
@@ -1088,22 +1088,22 @@
         "desc": "El deck de composite se dilata y se contrae con la temperatura, y las tablas instaladas demasiado juntas pueden levantarse con el calor del verano de Virginia. Respetar la separación que indica el fabricante al instalar evita este problema; es un error común que exige un costoso retrabajo para corregirse."
       },
       {
-        "title": "Pudrición donde el poste toca la zapata",
-        "desc": "Con la humedad de Virginia, los postes de madera tratada enterrados directamente en el concreto se pudren en ese punto en 10 a 15 años. Siempre usamos bases de poste que mantienen la madera elevada y dejan escurrir el agua, lo que alarga la vida de la estructura por décadas."
+        "title": "La unión del poste con la zapata",
+        "desc": "La unión del poste con la zapata tiene que seguir un detalle aprobado. La guía de decks del condado de Chesterfield muestra el poste apoyado sobre la zapata con relleno alrededor, o fijado a la zapata con un conector mecánico. Construimos con el detalle aprobado en su permiso y dejamos la base del poste donde el agua pueda escurrir."
       }
     ],
     "proTips": [
-      "Use tornillería de acero inoxidable o galvanizada en caliente en todo el deck: los tornillos de zinc comunes se oxidan y dejan manchas rojas en las tablas en 2 o 3 inviernos de Virginia.",
+      "Use tornillería apta para madera tratada en todo el deck: la guía de decks del condado de Chesterfield pide galvanizado en caliente (ASTM A153 o B695 Clase 55), acero inoxidable o un conector con recubrimiento aprobado para madera tratada con ACQ.",
       "Instale bases de poste ancladas a zapatas de concreto en lugar de enterrar los postes en el suelo; así los extremos de los postes quedan fuera del contacto con la tierra y la humedad.",
-      "Ponga bloqueos entre las vigas cada 8 pies para evitar que se muevan de lado: la mayoría de los fabricantes lo exigen para la garantía del deck compuesto.",
-      "Decida la dirección de las tablas en el diseño: paralelas a la casa, el deck se ve más ancho; a 45°, el efecto es espectacular pero se desperdicia un 15 % más de material.",
-      "Prevea la tarifa del permiso (actualmente $114 por un deck en el condado de Chesterfield, más un 2 % de recargo estatal) y deje tiempo para la revisión de planos antes de programar la entrega de materiales."
+      "Lea la guía de instalación del fabricante del compuesto antes de armar la estructura: la separación de las vigas y los bloqueos dependen del producto que elija, y su garantía depende de seguir esa guía.",
+      "Decida la dirección de las tablas en el diseño: paralelas a la casa, el deck se ve más ancho; a 45°, el efecto es espectacular pero exige más cortes y más material.",
+      "Prevea la tarifa del permiso (la tabla de tarifas residenciales del condado de Chesterfield para el 1/7/2026–30/6/2027 indica $114 por un deck, más un 2 % de recargo estatal) y deje tiempo para la revisión de planos antes de programar la entrega de materiales."
     ],
     "safetyGear": [
       "Gafas de seguridad",
       "Guantes de trabajo",
       "Casco (etapa de estructura)",
-      "Protección contra caídas (a más de 6 pies)",
+      "Protección contra caídas (trabajo en altura)",
       "Protección auditiva",
       "Mascarilla contra polvo (madera tratada a presión)"
     ],
@@ -1441,7 +1441,7 @@
       },
       {
         "title": "Tapajuntas en cada abertura",
-        "desc": "Cada ventana, puerta, caja eléctrica y llave de manguera debe llevar su tapajuntas antes de instalar el revestimiento nuevo. Saltarse esto es la causa más común de humedad detrás del revestimiento nuevo, y muchas veces no se nota hasta que aparecen daños en el interior años después."
+        "desc": "Cada ventana, puerta, caja eléctrica y llave de manguera debe llevar su tapajuntas antes de instalar el revestimiento nuevo. Saltarse esto deja que el agua llegue detrás del revestimiento nuevo, y muchas veces no se nota hasta que aparecen daños en el interior años después."
       }
     ],
     "proTips": [
@@ -1532,11 +1532,11 @@
       },
       {
         "question": "¿Hay reembolsos o créditos fiscales por cambiar las ventanas en Virginia?",
-        "answer": "El crédito federal por mejoras de eficiencia energética en el hogar (25C), que cubría parte del costo de las ventanas ENERGY STAR, ya no aplica a las ventanas instaladas después del 31 de diciembre de 2025. Algunas compañías eléctricas de Virginia tienen sus propios programas de reembolso por eficiencia energética, que cambian de un año a otro: consulte con su compañía de luz o de gas antes de hacer el pedido. Le damos las certificaciones del producto y las facturas que pida cualquier programa de reembolso."
+        "answer": "El crédito federal por mejoras de eficiencia energética en el hogar (25C), que cubría parte del costo de las ventanas ENERGY STAR Most Efficient, ya no aplica a las ventanas instaladas después del 31 de diciembre de 2025. Algunas compañías eléctricas de Virginia tienen sus propios programas de reembolso por eficiencia energética, que cambian de un año a otro: consulte con su compañía de luz o de gas antes de hacer el pedido. Le damos las certificaciones del producto y las facturas que pida cualquier programa de reembolso."
       },
       {
         "question": "¿Qué señales indican que necesito ventanas nuevas?",
-        "answer": "Las señales principales son: corrientes de aire frío cerca de ventanas cerradas, condensación entre los vidrios (sello fallado), dificultad para abrir o asegurar las ventanas, pudrición o deformación visibles en el marco, facturas de energía notablemente más altas o ruido excesivo del exterior. Las ventanas de un solo vidrio y las de más de 20 años son buenas candidatas para reemplazo aun sin daño visible: pueden rendir menos que los estándares modernos de eficiencia."
+        "answer": "Las señales principales son: corrientes de aire frío cerca de ventanas cerradas, condensación entre los vidrios (sello fallado), dificultad para abrir o asegurar las ventanas, pudrición o deformación visibles en el marco, facturas de energía notablemente más altas o ruido excesivo del exterior. Las ventanas de un solo vidrio son buenas candidatas para reemplazo aun sin daño visible: pueden rendir menos que los estándares modernos de eficiencia."
       },
       {
         "question": "¿Por qué mis ventanas nuevas tienen condensación?",
@@ -1565,7 +1565,7 @@
       },
       {
         "title": "Pintura con plomo en casas anteriores a 1978",
-        "desc": "Las casas construidas antes de 1978 pueden tener pintura con plomo en los marcos y molduras de las ventanas. Removerla sin contención adecuada ni los procedimientos certificados EPA RRP crea riesgos de salud y responsabilidad legal. En todos los proyectos anteriores a 1978 hacemos la prueba y seguimos los protocolos RRP."
+        "desc": "Las casas construidas antes de 1978 pueden tener pintura con plomo en los marcos y molduras de las ventanas. Según la regla de Renovación, Reparación y Pintura (RRP) de la EPA, cambiar ventanas en una casa anterior a 1978 debe hacerlo una empresa certificada con prácticas de trabajo seguras con el plomo. Pida a cualquier contratista su certificación de empresa de la EPA antes de empezar."
       },
       {
         "title": "Ventanas de escape en los dormitorios",
@@ -1573,15 +1573,15 @@
       },
       {
         "title": "Falla del sello térmico entre los vidrios",
-        "desc": "La condensación o el empañado entre los vidrios de una ventana de doble panel significa que el gas argón se escapó y el aislamiento ya no funciona. Es señal de que también hay que revisar el marco y los tapajuntas en busca de humedad antes de instalar las ventanas nuevas."
+        "desc": "La condensación o el empañado entre los vidrios de una ventana de doble panel significa que el sello entre los vidrios falló. También es señal de que hay que revisar el marco y los tapajuntas en busca de daños por humedad antes de instalar las ventanas nuevas."
       }
     ],
     "proTips": [
       "Mida cada abertura por separado: incluso ventanas que parecen idénticas en el mismo cuarto suelen variar 1/4\" o más, y el tamaño a medida es clave para una instalación hermética.",
       "Use espuma en aerosol de baja expansión alrededor de los marcos: la espuma de alta expansión común puede arquear el marco y hacer que la ventana se atasque o no cierre con seguro.",
-      "En ventanas orientadas al sur y al oeste, pregunte por vidrio con un bajo coeficiente de ganancia de calor solar (SHGC): reduce la ganancia de calor en verano y mantiene buena transmisión de luz, lo que puede reducir de forma notable el costo de enfriamiento en Virginia.",
+      "En ventanas orientadas al oeste y al este, pregunte por vidrio con un bajo coeficiente de ganancia de calor solar (SHGC) o planifique sombra. ENERGY STAR ubica la zona de Richmond en su zona climática North-Central, así que confirme que las ventanas estén certificadas para esa zona.",
       "Cambie las ventanas antes de pintar las molduras exteriores: se ahorra raspar y repintar ventanas recién instaladas, y las líneas de sellado quedan más limpias.",
-      "Si su casa se construyó antes de 1978, haga una prueba de pintura con plomo antes de retirar nada: un kit de prueba reconocido por la EPA cuesta poco en comparación con los costos de remediación y la exposición legal."
+      "Si su casa se construyó antes de 1978, pregunte al contratista cómo manejará la pintura con plomo: según la regla RRP de la EPA, la pintura la prueba un renovador certificado, o el trabajo se hace como si hubiera plomo."
     ],
     "safetyGear": [
       "Gafas de seguridad",
@@ -1780,7 +1780,7 @@
       },
       {
         "question": "¿Cuál es el mejor material para una puerta de entrada en Virginia?",
-        "answer": "La fibra de vidrio es nuestra primera recomendación para el clima de Richmond: no se deforma, no se oxida y puede tener textura idéntica a la veta de la madera. Las puertas de acero dan la mejor seguridad a menor precio. Las de madera son preciosas pero necesitan más mantenimiento con la humedad de Virginia."
+        "answer": "La fibra de vidrio es nuestra recomendación habitual: no se oxida y puede tener textura de veta de madera. Las puertas de acero son una opción común y más económica, y las de madera son preciosas pero hay que renovarles el acabado con regularidad. Elija la que elija, siga las instrucciones de acabado y cuidado del fabricante: muchas veces la garantía depende de ellas."
       },
       {
         "question": "¿Pueden instalar una puerta donde no había?",
@@ -1788,7 +1788,7 @@
       },
       {
         "question": "¿Cambiar la puerta de entrada aumenta el valor de mi casa?",
-        "answer": "Sí: el reemplazo de la puerta de entrada se ubica de manera constante entre las mejoras exteriores de mayor retorno. En el informe Cost vs. Value 2025 de Zonda Media, el reemplazo de una puerta de entrada de acero recuperó cerca del 216 % de su costo en la reventa en promedio en todo EE. UU.; los resultados varían según el mercado. Más allá de la reventa, una puerta nueva mejora el aspecto exterior, la seguridad, la eficiencia energética y su experiencia diaria cada vez que llega a casa."
+        "answer": "Puede hacerlo. En el informe Cost vs. Value 2025 de Zonda Media, el reemplazo de una puerta de entrada de acero recuperó cerca del 216 % de su costo en la reventa en promedio en todo EE. UU.; los resultados varían según el mercado. Más allá de la reventa, una puerta nueva mejora el aspecto exterior, la seguridad, la eficiencia energética y su experiencia diaria cada vez que llega a casa."
       },
       {
         "question": "¿Cómo sé si también tengo que cambiar el marco de la puerta?",
@@ -1817,26 +1817,26 @@
     "challenges": [
       {
         "title": "Aberturas fuera de escuadra",
-        "desc": "En casas de más de 15 años, los marcos de puerta casi nunca están perfectamente a plomo y a escuadra. Colocar una puerta sin corregir la estructura hace que roce, no cierre y queden holguras desiguales, problemas que empeoran a medida que la casa se sigue asentando."
+        "desc": "En las casas con años, los marcos de puerta suelen no estar a plomo ni a escuadra. Colocar una puerta sin corregir la estructura hace que roce, no cierre y queden holguras desiguales, problemas que empeoran a medida que la casa se sigue asentando."
       },
       {
         "title": "Dintel para aberturas más anchas",
-        "desc": "Pasar de una puerta de 32\" a una de 36\" o a una doble obliga a agrandar el dintel estructural. En muros de carga hace falta el cálculo de un ingeniero estructural y un muro de apoyo temporal durante la obra: trabajo con permiso."
+        "desc": "Pasar de una puerta de 32\" a una de 36\" o a una doble obliga a agrandar el dintel estructural. En un muro de carga, el dintel tiene que dimensionarse para la carga que soporta, a veces como dintel de ingeniería, y el muro se sostiene con un apoyo temporal durante la obra. El condado de Chesterfield exige permiso de construcción para agrandar o agregar una abertura de puerta."
       },
       {
         "title": "Impermeabilizar el umbral",
-        "desc": "El agua siempre busca el punto más bajo, y los umbrales de las puertas exteriores son una entrada ideal durante las lluvias fuertes de Virginia. Toda puerta exterior necesita una bandeja de umbral con la pendiente correcta y topes en los extremos para desviar el agua lejos del subpiso."
+        "desc": "El agua siempre busca el punto más bajo, y los umbrales de las puertas exteriores son una entrada ideal durante las lluvias fuertes de Virginia. Toda puerta exterior necesita el umbral protegido y sellado como indica su fabricante, muchas veces con una bandeja de umbral o capas de cinta tapajuntas, para que el agua salga hacia afuera y no llegue al subpiso."
       },
       {
         "title": "Burletes que duren",
-        "desc": "Una puerta que sella perfecto el primer día puede empezar a dejar pasar aire en 1 o 2 años al comprimirse los burletes. Los sellos de compresión y los barredores de calidad duran de 3 a 5 veces más que los baratos con las temperaturas de Virginia, que van de 15 °F a 100 °F."
+        "desc": "Una puerta que sella perfecto el primer día puede empezar a dejar pasar aire a medida que los burletes se comprimen y se gastan. Buenos sellos de compresión y barredores, ajustados al instalar y revisados con los años, mantienen el sellado."
       }
     ],
     "proTips": [
-      "Use tornillos estructurales de 3 pulgadas en las bisagras que lleguen a la estructura, no solo a la jamba. Es la mejora de seguridad más eficaz en cualquier puerta residencial.",
+      "Use tornillos estructurales de 3 pulgadas en las bisagras que lleguen a la estructura, no solo a la jamba, para que el lado de las bisagras quede unido a la estructura y no solo a la jamba delgada.",
       "Compruebe que el piso esté nivelado donde va el umbral antes de colocar la puerta: un piso desnivelado requiere un umbral biselado a medida, mucho más fácil de resolver antes de colgar la puerta.",
-      "Las puertas de fibra de vidrio deben pintarse antes de instalarlas si les dará el sol directo: sin recubrimiento, el sol las decolora y las vuelve quebradizas en 2 años.",
-      "En toda instalación exterior, ponga siempre un gotero sobre el marco de la puerta: es un seguro barato contra la causa más común de filtración de agua en la parte superior de las puertas.",
+      "Dé a las puertas de fibra de vidrio el acabado exacto que indica el fabricante (imprimación, pintura o tinte, y qué cantos sellar); no hacerlo puede anular la garantía.",
+      "En toda instalación exterior, ponga un gotero o tapajuntas superior sobre el marco de la puerta, integrado con la barrera de la casa y el revestimiento, para que el agua de arriba salga hacia afuera.",
       "Mida el radio de apertura de la puerta frente a muebles y paredes antes de pedirla: una puerta que choca con un gabinete es un error caro y vergonzoso de arreglar después."
     ],
     "safetyGear": [
@@ -2040,11 +2040,11 @@
       },
       {
         "question": "¿Las molduras de corona aumentan el valor de una casa en Richmond?",
-        "answer": "Las molduras de corona y un buen trabajo de molduras aportan un valor percibido mayor que su costo de instalación, sobre todo en el mercado de Richmond, donde los compradores comparan las casas con cuidado. Aunque las molduras no aparecen como partida aparte en una tasación, los agentes inmobiliarios coinciden en que las casas bien terminadas se venden más rápido y reciben mejores ofertas. Los techos artesonados y los muebles empotrados se ven muy bien en fotos y dejan una gran primera impresión en las visitas."
+        "answer": "Las molduras no aparecen como partida aparte en una tasación, y no prometemos un retorno en la reventa. Lo que sí hacen es cambiar cómo se ve y se siente un cuarto todos los días, y las molduras de corona, los techos artesonados y los muebles empotrados se ven muy bien en las fotos cuando llega el momento de vender."
       },
       {
         "question": "¿Cuál es la mejor forma de agregar molduras a un cuarto que no tiene?",
-        "answer": "Empiece por los rodapiés y los marcos de puerta: es lo que más cambia la vista por cada dólar. Agregue molduras de corona si el techo mide 9 pies o más, y considere tablas y listones o zócalos de madera en comedores, pasillos y entradas. Diseñamos paquetes completos de molduras para un cuarto o toda la casa, con un estilo coherente y a la escala de la altura de sus techos y del carácter de su casa."
+        "answer": "Empiece por los rodapiés y los marcos de puerta: son lo que más cambia la vista. Agregue molduras de corona, sobre todo si el techo es alto, y considere tablas y listones o zócalos de madera en comedores, pasillos y entradas. Diseñamos paquetes completos de molduras para un cuarto o toda la casa, con un estilo coherente y a la escala de la altura de sus techos y del carácter de su casa."
       },
       {
         "question": "¿Puedo quitar yo mismo las molduras viejas antes de que empiecen?",
@@ -2073,11 +2073,11 @@
       },
       {
         "title": "Igualar perfiles históricos",
-        "desc": "Richmond tiene muchas casas anteriores a 1960 con perfiles de moldura fabricados en la zona que ya no existen en catálogo. Igualarlos requiere conseguir una cuchilla a medida y fabricar el perfil en pocas cantidades, una especialidad que la mayoría de los contratistas no ofrece."
+        "desc": "Las casas antiguas de Richmond suelen tener perfiles de moldura fabricados en la zona que ya no se venden en catálogo. Igualarlos requiere conseguir una cuchilla a medida y fabricar el perfil en pocas cantidades."
       },
       {
         "title": "El movimiento de la madera con la humedad de Virginia",
-        "desc": "Las molduras de madera maciza se mueven de 1/8\" a 3/16\" según la temporada, con una humedad que pasa del 30 % en invierno a más del 80 % en verano. El patrón de clavado, las holguras de las juntas y la técnica de sellado deben tener en cuenta ese movimiento para evitar clavos que saltan y juntas que se abren en el primer año."
+        "desc": "Las molduras de madera maciza se mueven con las estaciones a medida que cambia la humedad interior. El patrón de clavado, las holguras de las juntas y la técnica de sellado deben tener en cuenta ese movimiento para evitar clavos que saltan y juntas que se abren."
       },
       {
         "title": "Cortes compuestos en techos de catedral",
@@ -2085,7 +2085,7 @@
       }
     ],
     "proTips": [
-      "Deje aclimatar las molduras de madera en el espacio de 48 a 72 horas antes de instalarlas: la madera que llega directo de un almacén seco a una casa húmeda de Virginia se dilata y abre las juntas en pocas semanas.",
+      "Deje aclimatar las molduras de madera en el cuarto antes de instalarlas: la madera que llega directo de un almacén seco a una casa húmeda de Virginia se mueve y abre las juntas.",
       "Selle con imprimante los extremos cortados del MDF justo después de cortarlos: los bordes de MDF sin pintar absorben humedad y se hinchan mucho, sobre todo en rodapiés junto a paredes exteriores.",
       "Use masilla flexible pintable en cada esquina interior y unión con la pared: sin masilla, la pintura se agrieta en esas juntas a medida que la casa se mueve con las estaciones.",
       "Arme los marcos del techo artesonado en el piso cuando sea posible, pruébelos en seco y luego suba la cuadrícula armada a su lugar: es mucho más rápido y preciso que armarla en el techo desde una escalera.",
@@ -2094,7 +2094,7 @@
     "safetyGear": [
       "Gafas de seguridad",
       "Protección auditiva (sierra ingletadora)",
-      "Mascarilla N95 (polvo de MDF)",
+      "Mascarilla (polvo de MDF); respirador N-100 si la pintura vieja puede tener plomo (EPA)",
       "Guantes de trabajo",
       "Rodilleras (instalación de rodapiés)"
     ],
@@ -2272,11 +2272,11 @@
     "faq": [
       {
         "question": "¿Puedo convertir mi garaje en espacio habitable en el condado de Chesterfield?",
-        "answer": "Sí, pero requiere permiso de construcción y debe cumplir los códigos de construcción residencial, incluidos los niveles de aislamiento, la climatización, la parte eléctrica y los requisitos de salida de emergencia. La lista de trabajos con permiso del condado de Chesterfield incluye convertir un garaje en espacio habitable. MAS Contractors gestiona toda la coordinación de permisos y el cumplimiento del código como parte del proyecto."
+        "answer": "Sí, con permiso de construcción: la lista de trabajos con permiso del condado de Chesterfield incluye convertir un garaje en espacio habitable, y el cuarto terminado tiene que cumplir el código de construcción residencial como cualquier otro espacio habitable. MAS Contractors gestiona la coordinación de permisos y el cumplimiento del código como parte del proyecto."
       },
       {
         "question": "¿Qué diferencia hay entre un solarium de tres estaciones y uno de cuatro?",
-        "answer": "Un solarium de tres estaciones está aislado y tiene malla, pero no lo climatiza su sistema de aire acondicionado: en Richmond se usa de primavera a otoño. Uno de cuatro estaciones está totalmente aislado y tiene su propia calefacción y aire acondicionado, así que se usa todo el año. Cuesta entre un 30 y un 50 % más, pero suma bastante más superficie habitable al valor tasado de su casa."
+        "answer": "Un solarium de tres estaciones está aislado y tiene malla, pero no lo climatiza su sistema de aire acondicionado: en Richmond se usa de primavera a otoño. Uno de cuatro estaciones está totalmente aislado y tiene su propia calefacción y aire acondicionado, así que se usa todo el año. Como se calienta y se enfría, en el condado de Chesterfield también lleva una inspección de aislamiento."
       },
       {
         "question": "¿Puedo terminar mi sótano como dormitorio en Richmond, VA?",
@@ -2292,7 +2292,7 @@
       },
       {
         "question": "¿Una habitación nueva aumenta el valor de mi casa en Richmond?",
-        "answer": "Los pies cuadrados terminados generalmente aumentan el valor de tasación en Richmond. Los sunrooms y los cuartos de usos múltiples agregan espacio habitable que los compradores de Richmond buscan activamente, en particular las oficinas en casa desde 2020. El verdadero retorno son años de uso diario a una fracción del costo de mudarse a una casa más grande."
+        "answer": "Los pies cuadrados terminados generalmente aumentan el valor de tasación, pero no prometemos un retorno en la reventa. El retorno seguro es un solarium o un cuarto de usos múltiples que usa todos los días sin tener que mudarse."
       },
       {
         "question": "¿Puedo convertir mi porche con malla o mi deck en un solarium?",
@@ -2321,11 +2321,11 @@
       },
       {
         "title": "Ventanas de escape en dormitorios de sótano",
-        "desc": "Convertir parte del sótano en dormitorio exige ventanas de escape con medidas estrictas según el código. Abrir huecos nuevos en muros de cimentación requiere dinteles estructurales encima e impermeabilización correcta en cada abertura para evitar filtraciones: trabajo con permiso e inspección."
+        "desc": "Convertir parte del sótano en dormitorio exige ventanas de escape que cumplan el código residencial. Abrir huecos nuevos en muros de cimentación requiere soporte sobre la abertura e impermeabilización correcta en cada perforación para evitar filtraciones: trabajo con permiso e inspección."
       },
       {
         "title": "Humedad a través de la losa del garaje",
-        "desc": "Las losas de garaje no tienen barrera de vapor y suelen tener grietas de dilatación. Antes de poner cualquier piso en una conversión de garaje, hay que medir la humedad que pasa por la losa y tratarla como corresponde. Saltarse este paso hace que el piso falle en 1 o 2 años."
+        "desc": "Antes de poner cualquier piso en una conversión de garaje, hay que revisar la humedad de la losa y elegir o preparar el piso para ella, siguiendo los límites de humedad de la losa que indica el fabricante del piso."
       },
       {
         "title": "Continuidad del aislamiento",
@@ -2333,7 +2333,7 @@
       }
     ],
     "proTips": [
-      "Mida la humedad de la losa del garaje antes de elegir el piso: pegue un plástico al suelo durante 24 horas. Si aparece condensación por debajo, necesita barrera de vapor o un piso que tolere la humedad.",
+      "Pida una prueba de humedad de la losa del garaje antes de elegir el piso y compare el resultado con los límites del fabricante del piso.",
       "Calcule bien el vidrio del solarium para el clima de Virginia: demasiado vidrio al sur sin sombra crea un horno inservible en julio. Los aleros correctos o el vidrio Low-E controlan el calor solar sin perder la luz del invierno.",
       "Defina la solución de aire acondicionado antes de empezar la estructura: poner un minisplit en un cuarto nuevo suele ser más inteligente y eficiente que extender un sistema de ductos ya cargado.",
       "Aísle entre el garaje convertido y el resto de la casa aunque ya esté climatizado: la pared de separación existente es su segunda línea de defensa si el aire acondicionado falla.",
@@ -2522,7 +2522,7 @@
     "faq": [
       {
         "question": "¿Cuál es el mejor azulejo para una ducha en Richmond, VA?",
-        "answer": "El porcelanato es la opción más durable para las duchas de Richmond. Una pieza con absorción de agua de 0.5 % o menos (ASTM C373) puede certificarse como porcelanato; por lo general no requiere sellado y soporta la humedad de Virginia sin problemas. Revise las clasificaciones de desgaste y antideslizamiento del fabricante para pisos mojados. La piedra natural y el mármol son hermosos, pero requieren sellado periódico y una instalación más precisa para evitar manchas y la penetración de humedad."
+        "answer": "El porcelanato es nuestra opción habitual para las duchas de Richmond. Una pieza con absorción de agua de 0.5 % o menos (ASTM C373) puede certificarse como porcelanato. Revise las clasificaciones de desgaste y antideslizamiento del fabricante para pisos mojados. La piedra natural y el mármol son hermosos, pero necesitan el sellado y el cuidado que indica su proveedor, y una instalación más precisa."
       },
       {
         "question": "¿Cuánto tarda la instalación de azulejo?",
@@ -2530,7 +2530,7 @@
       },
       {
         "question": "¿Usan membrana impermeable en todas las duchas?",
-        "answer": "Siempre, sin excepciones. Usamos Schluter Kerdi o RedGard en cada ducha que hacemos. La placa de cemento sola no es impermeable y deja pasar humedad a la estructura de las paredes en 3 a 5 años. Una buena impermeabilización es el factor más importante para que una ducha dure."
+        "answer": "Siempre, sin excepciones. Usamos Schluter Kerdi o RedGard en cada ducha que hacemos. El azulejo y la placa de cemento no son impermeables por sí solos: la placa resiste el agua pero deja pasar la humedad si no se recubre con impermeabilizante o no tiene una barrera con drenaje detrás. Una capa impermeable continua es la que protege la estructura de las paredes."
       },
       {
         "question": "¿Qué diferencia hay entre azulejo de cerámica y de porcelana?",
@@ -2538,11 +2538,11 @@
       },
       {
         "question": "¿Pueden instalar azulejo de gran formato (24×24\" o más)?",
-        "answer": "Sí, y es una de nuestras especialidades. Las piezas con un lado de más de 15\" requieren un sustrato más plano (ANSI A108.02 permite una variación máxima de 1/8\" en 10 pies), la técnica de untar mortero también en el reverso, mortero para gran formato y un sistema de control de desniveles durante la instalación. Cuidar estos detalles es lo que distingue al azulejo de gran formato que se ve espectacular del que se descascara, se desnivela o se agrieta en un año."
+        "answer": "Sí, y es una de nuestras especialidades. Las piezas con al menos un lado de 15\" o más requieren un sustrato más plano (ANSI A108.02 permite como máximo 1/8\" de variación en 10 pies y 1/16\" en 24 pulgadas), la técnica de untar mortero también en el reverso, mortero para gran formato y un sistema de control de desniveles durante la instalación. Cuidar estos detalles es lo que distingue al azulejo de gran formato que se ve espectacular del que se mueve, se desnivela o se agrieta."
       },
       {
         "question": "¿Se puede instalar azulejo sobre azulejo existente?",
-        "answer": "En algunos casos sí: si el azulejo existente está bien adherido y nivelado, y la base aguanta el peso y la altura extra. En zonas húmedas como las duchas, normalmente recomendamos demoler todo para revisar y cambiar la impermeabilización: instalar sobre una membrana dañada es la causa más común de fallas en duchas."
+        "answer": "En algunos casos sí: si el azulejo existente está bien adherido y nivelado, y la base aguanta el peso y la altura extra. En zonas húmedas como las duchas, normalmente recomendamos demoler todo para revisar y cambiar la impermeabilización, porque poner azulejo sobre una membrana dañada deja el problema escondido detrás del azulejo nuevo."
       },
       {
         "question": "¿Un instalador de azulejo necesita licencia en Virginia?",
@@ -2567,11 +2567,11 @@
     "challenges": [
       {
         "title": "Base plana para el gran formato",
-        "desc": "Los azulejos de gran formato (más de 15\" en un lado) requieren sustratos planos a 1/8\" en 10 pies, mucho más estricto que el trabajo con azulejo estándar. Los subpisos viejos casi nunca lo cumplen sin una capa autonivelante. Omitir esta preparación hace que las piezas se muevan, se agrieten y muestren desniveles visibles desde lejos."
+        "desc": "Los azulejos de gran formato (al menos un lado de 15\" o más) requieren un sustrato plano a 1/8\" en 10 pies, mucho más estricto que el trabajo con azulejo estándar. Los subpisos viejos pueden necesitar una capa autonivelante para lograrlo. Omitir esta preparación hace que las piezas se muevan, se agrieten y muestren desniveles visibles desde lejos."
       },
       {
         "title": "Compatibilidad del sistema de impermeabilización",
-        "desc": "Los distintos tipos de azulejo, adhesivos y membranas impermeables deben ser químicamente compatibles. Usar el adhesivo equivocado sobre una membrana, o productos incompatibles, provoca que el azulejo se despegue en 2 o 3 años, y arreglarlo exige levantarlo todo."
+        "desc": "Los distintos tipos de azulejo, adhesivos y membranas impermeables deben ser químicamente compatibles. Usar el adhesivo equivocado sobre una membrana, o productos incompatibles, puede hacer que el azulejo se despegue, y arreglarlo exige levantarlo todo."
       },
       {
         "title": "Variación y sellado previo de la piedra natural",
@@ -2579,20 +2579,20 @@
       },
       {
         "title": "Juntas de movimiento en cada cambio de plano",
-        "desc": "La lechada es rígida y se agrieta en los puntos de tensión donde el azulejo se encuentra con paredes, bordillos y cambios de plano. Esos lugares deben llenarse con silicón del mismo color, no con lechada. Es el detalle que más se salta en el trabajo de azulejo y la causa principal de lechada agrietada en los primeros 12 meses."
+        "desc": "La lechada es rígida y se agrieta en los puntos de tensión donde el azulejo se encuentra con paredes, bordillos y cambios de plano. Las guías de instalación del sector piden juntas de movimiento en cada cambio de plano, llenas con silicón del mismo color, no con lechada."
       }
     ],
     "proTips": [
       "Presente siempre en seco todo el patrón en el piso o la ducha antes de mezclar el adhesivo: se ve dónde caen los cortes, se confirma que la distribución se ve bien y se puede ajustar el punto de partida para evitar tiras incómodas en los bordes visibles.",
-      "Selle la piedra natural y la porcelana sin esmaltar antes de la lechada: la lechada mancha para siempre la piedra sin sellar en 30 minutos de contacto. Aplique el sellador, deje que cure por completo y después aplique la lechada.",
+      "Selle la piedra natural y la porcelana sin esmaltar antes de la lechada: la lechada puede manchar la piedra sin sellar. Aplique el sellador, deje que cure por completo y después aplique la lechada.",
       "Use juntas de movimiento (silicón, no lechada) en cada cambio de plano: donde el piso se encuentra con la pared, donde el azulejo toca el bordillo de la tina y en las esquinas interiores de las duchas. Las estructuras se mueven; la lechada no.",
       "Unte mortero también en el reverso de los azulejos de gran formato además de extenderlo en el sustrato: importa una buena cobertura bajo la pieza. Los vacíos crean zonas huecas que se agrietan con el tránsito.",
-      "En el piso de la ducha, deje una pendiente de 1/4\" por pie hacia el desagüe en la cama de mortero antes de colocar el azulejo: un piso de ducha que no drena por completo se queda mojado y le sale moho con la humedad de Virginia."
+      "En el piso de la ducha, haga la pendiente hacia el desagüe como indican las instrucciones del sistema de ducha antes de colocar el azulejo: un piso de ducha que no drena por completo se queda mojado y le sale moho con la humedad de Virginia."
     ],
     "safetyGear": [
       "Gafas de seguridad",
       "Rodilleras",
-      "Mascarilla N95 (cortar azulejo produce polvo de sílice)",
+      "Mascarilla o respirador (corte de azulejo)",
       "Protección auditiva (cortadora de azulejo)",
       "Guantes resistentes a químicos (adhesivo y lechada)",
       "Botas de trabajo antideslizantes"

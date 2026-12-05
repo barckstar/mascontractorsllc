@@ -90,3 +90,21 @@ Los posts de permisos de Chesterfield salen en posición 5–8 y traen clics. Ce
 10. Houzz y Nextdoor, corregir BBB y Apple Maps, y una cámara de comercio (Chesterfield o Hispana) para enlaces de calidad.
 
 **Medir**: repetir este análisis a mediados de diciembre comparando 28 días contra 28 días.
+
+## Seguimiento 2026-12-03 (posición 21.3 → 22.3)
+
+Datos de Search Console (sesión del dueño), por semana:
+
+| Semana | Clics | Impresiones | Posición |
+|---|---|---|---|
+| 21–27 oct | 17 | 947 | 20.6 |
+| 4–10 nov | 10 | 965 | 20.6 |
+| 11–17 nov | 11 | 841 | 24.7 |
+| 18–24 nov | 6 | 893 | 20.9 |
+| 25 nov–1 dic | 3 | 888 | 29.9 |
+
+- **La home (`/`) es la que bajó**: ~22 hasta el 12 nov y ~30–47 desde el 13 nov ("contractors richmond va" 17.6 → 28.7, "general contractors richmond va" 29.6 → 39.5). Empezó **antes** de los cambios del 21 y 28 nov; lo único que se subió el 12 nov fue la metadescripción (sin efecto en ranking). Causa no identificada; no tocar títulos otra vez por ahora.
+- **Menos clics = menos búsquedas de marca y del perfil de Google**: "mas contractors" 45 → 21 impresiones, enlace del perfil 155/semana → 62. Semana de Thanksgiving (26 nov).
+- **Búsquedas nuevas en posiciones bajas** suben el promedio: chesterfield roofer (60), top commercial construction (57), permit friendly home addition (55).
+- **Mejoras**: how long does a roof last in virginia (nueva, 11), class a general contractor richmond va (nueva, 13), kitchen remodel timeline (43 → 16.5), bathroom remodel cost (77 → 34.5), /services/bathroom-remodeling (62 → 42). /services/roofing sin cambio aún (47 → 46).
+- Volver a medir el 15–17 dic, 28 días contra 28 días.

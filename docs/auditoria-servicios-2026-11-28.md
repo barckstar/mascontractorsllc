@@ -2,7 +2,12 @@
 
 Al escribir las guías "antes de contratar", cada agente revisó lo que **ya estaba** publicado en su servicio (EN/ES). Esto es lo que no se pudo verificar en una fuente oficial o que la contradice. Según la regla de contenido de `CLAUDE.md` (punto 2), lo que no se puede validar se borra; las cifras propias de MAS (plazos, rendimiento) pueden quedarse si el dueño las confirma.
 
-Nada de esto se ha cambiado todavía.
+**Aplicada el 2026-11-29** (61 campos EN + 61 ES):
+
+- **Borrado o corregido:** cifras sin fuente (años de duración, plazos de falla, porcentajes de desperdicio, 48–72 h, 1/4" por pie, 30 minutos…), superlativos sin fuente ("la causa más común", "la mejor seguridad", "la más popular en Richmond"), porcentajes de dinero (20 % de imprevistos, 30–50 % más), afirmaciones de valor de reventa sin fuente, y lo que contradecía la fuente (garantía composite 25–30 → Trex 25–50; bandeja de umbral "siempre" → según el fabricante; "requiere ingeniero" → viga dimensionada, a veces de ingeniería; 25C → ENERGY STAR *Most Efficient*; regla de suelo 2022 en ampliaciones; ANSI A108.02 "15 in o más").
+- **RRP (plomo):** se quitó "hacemos la prueba y seguimos el protocolo" (servicio de ventanas y post de ventanas) hasta que Raúl confirme que MAS tiene la certificación de empresa de la EPA. Ahora el texto explica la regla y pide la certificación al contratista.
+- **Se dejó a propósito:** lo verificado (Cost vs. Value 216 % y 113 % nacional, tarifa de deck $114 con su vigencia, 0.5 % ASTM C373, 13 % ENERGY STAR, permisos de Chesterfield) y las cifras propias de MAS (plazos de obra, ventanas por día, tiempos de entrega, rotuladas como experiencia). Las menciones a ventanas de escape quedaron sin medidas: no se pudo abrir el texto del código (ICC bloquea la lectura automática).
+- **Propagado** (regla 4): post de ventanas (RRP y "antes de 1990"), post de molduras (48–72 h) y el reto de tapajuntas de siding ("la causa más común"). Fecha `reviewed` de esos dos posts: 2026-11-29.
 
 ## decks-porches
 

@@ -663,13 +663,13 @@
     "publishDate": "2026-05-20",
     "image": "/gallery/Roofing.jpeg",
     "imgAlt": "Reemplazo de techo terminado por MAS Contractors en Richmond, Virginia",
-    "excerpt": "La combinación de humedad, calor de verano y congelación y deshielo en invierno de Virginia es dura para los techos. Aquí le contamos cuánto dura de verdad cada material en nuestro clima y las señales de alerta que deben vigilar los propietarios de Richmond.",
+    "excerpt": "La mayoría de los techos de tejas asfálticas duran unos 20 a 30 años. Esto dicen las estimaciones publicadas para cada material, qué desgasta antes un techo en la zona de Richmond y las señales de que hay que cambiarlo.",
     "relatedService": "roofing",
     "relatedServiceLabel": "Techos",
     "content": [
       {
         "type": "lead",
-        "text": "En Richmond y los condados vecinos enfrentamos una combinación de clima exigente para los techos: alta humedad en verano, exposición a los rayos UV, algún que otro dique de hielo en invierno y temporadas de tormentas activas. Esto es lo que cada material de techo suele rendir en este entorno, según nuestra experiencia; los términos de garantía varían según el fabricante, así que lea siempre la garantía del producto que elija."
+        "text": "Respuesta corta: la mayoría de los techos de tejas asfálticas duran unos 20 a 30 años. Owens Corning dice que unas tejas asfálticas de buena calidad y bien instaladas pueden proteger de dos a tres décadas, y la tabla de InterNACHI que cita indica 30 años para las tejas arquitectónicas y 20 para las de tres lengüetas. La pizarra, el cobre y la teja de barro o concreto duran mucho más. Cuánto dura su techo depende del clima que recibe, de cómo se construyó e instaló, de la calidad del material y del mantenimiento."
       },
       {
         "type": "p",
@@ -677,122 +677,147 @@
       },
       {
         "type": "h2",
-        "text": "Vida útil promedio de un techo en Virginia según el material"
+        "text": "¿Cuánto dura un techo de tejas en Virginia?"
+      },
+      {
+        "type": "p",
+        "text": "No hay un estudio propio de Virginia, así que las cifras de abajo son estimaciones nacionales. El estudio de la NAHB sobre componentes de la vivienda calcula unos 20 años para los techos de tejas asfálticas; la tabla de InterNACHI, citada por Owens Corning, da 30 años a las tejas arquitectónicas (dimensionales) y 20 a las de tres lengüetas. El estudio de la NAHB añade que la vida de un techo depende del clima local, de una buena construcción y diseño, de la calidad del material y del mantenimiento; por eso dos techos de la misma edad pueden estar en condiciones muy distintas."
+      },
+      {
+        "type": "h2",
+        "text": "Vida útil del techo según el material"
       },
       {
         "type": "table",
         "headers": [
-          "Material",
-          "Vida útil esperada en VA",
-          "Notas"
+          "Material del techo",
+          "Estimación publicada",
+          "Fuente"
         ],
         "rows": [
           [
-            "Tejas asfálticas de 3 lengüetas",
-            "15 – 20 años",
-            "Las más comunes en casas antiguas del área de Richmond. No recomendadas para instalaciones nuevas."
+            "Tejas asfálticas de tres lengüetas",
+            "Unos 20 años",
+            "Tabla de InterNACHI, citada por Owens Corning"
           ],
           [
-            "Tejas arquitectónicas (dimensionales)",
-            "22 – 30 años",
-            "El estándar para la mayoría de los techos nuevos o de reemplazo en Chesterfield y Henrico."
+            "Tejas asfálticas arquitectónicas (dimensionales)",
+            "Unos 30 años",
+            "Tabla de InterNACHI, citada por Owens Corning"
           ],
           [
-            "Tejas resistentes al impacto (Clase 4)",
-            "25 – 35 años",
-            "Valen lo que cuestan en zonas con tormentas; pueden bajar la prima del seguro."
+            "Tejas asfálticas (todos los tipos)",
+            "Unos 20 años",
+            "Estudio de la NAHB (2007)"
           ],
           [
-            "Techo metálico (junta alzada)",
-            "40 – 70 años",
-            "Excelente para el clima de Virginia. Mayor costo inicial, menor costo a lo largo de su vida."
+            "Tejas de fibrocemento",
+            "Unos 25 años",
+            "Estudio de la NAHB (2007)"
           ],
           [
-            "Tejas metálicas / tipo shake",
-            "30 – 50 años",
-            "Más estéticas que la junta alzada; rendimiento similar."
+            "Tejas de madera (como el cedro)",
+            "Unos 30 años",
+            "Estudio de la NAHB (2007)"
           ],
           [
-            "Tejas de cedro (shake)",
-            "20 – 25 años",
-            "Necesitan mucho mantenimiento en climas húmedos. Propensas al moho y la pudrición."
-          ],
-          [
-            "Teja de barro / concreto",
-            "40 – 60 años",
-            "Excelente duración pero pesada: requiere refuerzo estructural. Poco común en Richmond."
-          ],
-          [
-            "Membrana plana / TPO / EPDM",
-            "15 – 25 años",
-            "Común en ampliaciones, locales comerciales y casas con techos de poca pendiente."
+            "Pizarra, cobre, teja de barro o concreto",
+            "Más de 50 años",
+            "Estudio de la NAHB (2007)"
           ]
         ]
       },
       {
+        "type": "p",
+        "text": "El metal y las membranas de techo plano (TPO, EPDM) varían mucho según el producto, el metal, el recubrimiento y la instalación, así que pida la ficha y la garantía del fabricante del producto exacto que le ofrecen. Una garantía no es lo mismo que la vida útil: lea qué cubre y por cuánto tiempo antes de comparar dos presupuestos."
+      },
+      {
         "type": "h2",
-        "text": "¿Qué acorta la vida de un techo con el clima de Virginia?"
+        "text": "Qué desgasta un techo más rápido"
       },
       {
         "type": "ul",
         "items": [
-          "Alta humedad: el clima húmedo de Richmond favorece el crecimiento de algas, musgo y líquenes, sobre todo en las caras norte. Estos organismos no solo manchan; sus raíces desgastan los gránulos de las tejas con el tiempo.",
-          "Ciclos de calor: en verano, el ático alcanza temperaturas muy superiores a las de afuera. Esto hace que las tejas asfálticas se dilaten, se contraigan y envejezcan más rápido, sobre todo si la ventilación del ático es insuficiente.",
-          "Diques de hielo: aunque los inviernos de Richmond son más suaves que más al norte, pueden formarse diques de hielo durante las olas de frío. La causa de fondo es el mal aislamiento y la mala ventilación del ático.",
-          "Daños por tormentas: los veranos del área de Richmond traen tormentas eléctricas frecuentes, y el viento y el granizo ocasional que las acompañan desgastan las tejas con el tiempo.",
-          "Mala instalación: los clavos mal colocados, la barrera inferior insuficiente y la falta de gotero son comunes en trabajos baratos y pueden anular las garantías del fabricante."
+          "El sol: Owens Corning explica que la radiación ultravioleta puede resecar las tejas hasta que se agrietan y desteñir su color con los años.",
+          "Pérdida de gránulos: los gránulos protegen las tejas asfálticas del sol. Las tejas que los pierden envejecen más rápido y se vuelven quebradizas; ver gránulos acumulados en las canaletas es una señal.",
+          "Algas, líquenes y musgo: las manchas oscuras son algas. Los líquenes pueden dañar las tejas y sus gránulos, y el musgo retiene agua sobre el techo y acelera la pérdida de gránulos.",
+          "Tormentas: el granizo puede arrancar gránulos y agrietar o partir tejas, y el viento fuerte puede volarlas o doblarlas hasta que pierden el sello. El National Severe Storms Laboratory considera dañinos los vientos de más de 50 a 60 mph.",
+          "Diques de hielo: cuando la nieve se derrite y se vuelve a congelar en los aleros, el agua puede meterse bajo las tejas y entrar a la casa."
         ]
       },
       {
         "type": "h2",
-        "text": "8 señales de que su techo necesita reemplazo"
+        "text": "Señales de que hay que cambiar el techo"
       },
       {
         "type": "ol",
         "items": [
-          "Su techo tiene más de 20 años y es de tejas de 3 lengüetas",
-          "Las tejas se enroscan en los bordes o se abomban en el centro",
-          "Pérdida importante de gránulos: revise las canaletas después de llover en busca de algo parecido a arena",
-          "Manchas oscuras o rayas (algas) cubriendo grandes partes del techo",
-          "Se ve la luz del día desde el ático: por donde entra luz, pueden entrar aire y agua",
-          "Zonas hundidas o blandas en la cubierta, visibles desde el ático o desde afuera",
-          "Varias zonas reparadas en los últimos 2 o 3 años: los parches acaban saliendo más caros que el reemplazo",
-          "Manchas de agua en los techos interiores, sobre todo después del primer ciclo de congelación y deshielo del invierno"
+          "Tejas abombadas, enroscadas u onduladas que ya no quedan planas.",
+          "Zonas \"calvas\" donde las tejas perdieron los gránulos, o gránulos acumulados en las canaletas.",
+          "Tejas agrietadas.",
+          "Tejas descoloridas o grandes manchas oscuras.",
+          "Musgo creciendo en el techo.",
+          "Daños después de granizo o vientos fuertes: tejas que faltan, dobladas o marcadas.",
+          "Manchas de agua en los techos interiores, o manchas oscuras, moho o aislamiento húmedo en el ático, sobre todo alrededor de ventilas, chimeneas y tragaluces.",
+          "La edad: un techo que se acerca a las cifras de la tabla merece una inspección profesional aunque todavía no se vea nada."
         ]
       },
       {
-        "type": "p",
-        "text": "¿Un cambio de techo necesita permiso? En el condado de Chesterfield, cambiar el techo o las tejas está en la lista de trabajos que no requieren permiso, pero las reparaciones estructurales, como cabríos dañados, sí lo requieren. El código de construcción de Virginia también exime el reemplazo de una cantidad ilimitada de cubierta de techo en casas, con una condición de velocidad del viento, y el reemplazo de hasta 256 pies cuadrados de entablado. Explicamos los detalles en nuestra guía de permisos de techo y revestimiento en el condado de Chesterfield."
+        "type": "tip",
+        "text": "Consejo profesional: mire el techo desde el suelo o desde una ventana del segundo piso, y revise el ático con una linterna después de una lluvia fuerte. Deje que sea un profesional quien camine sobre el techo."
+      },
+      {
+        "type": "h2",
+        "text": "¿Reparar o cambiar?"
       },
       {
         "type": "p",
-        "text": "¿Planea más de un proyecto? Nuestras guías sobre [permisos para reemplazo de techo y revestimiento](/blog/roof-replacement-siding-permit-chesterfield-county-virginia) y [Hardie board vs. revestimiento de vinilo](/blog/hardie-board-vs-vinyl-siding-virginia) son una buena siguiente lectura."
+        "text": "Unas pocas tejas que faltan o un tapajuntas dañado alrededor de una chimenea muchas veces se pueden reparar. La pérdida de gránulos en todo el techo, tejas enroscadas en caras completas o goteras en varios puntos suelen indicar que hay que cambiarlo. Le damos una evaluación honesta con fotos para que decida con información clara."
       },
       {
         "type": "cta",
         "title": "Inspección de techo gratis en Richmond, VA",
         "text": "MAS Contractors hace evaluaciones honestas: le decimos si necesita reemplazar o solo reparar, y se lo damos por escrito.",
         "link": "/services/roofing",
-        "linkText": "Agende su inspección de techo gratis"
+        "linkText": "Programe su inspección gratis"
       },
       {
         "type": "h2",
-        "text": "La mejor época del año para cambiar el techo en Richmond"
+        "text": "¿Un cambio de techo necesita permiso?"
       },
       {
         "type": "p",
-        "text": "Finales del verano y el otoño (agosto a noviembre) son el mejor momento para cambiar un techo en el área de Richmond. Las tiras selladoras de las tejas se activan con el calor, y fabricantes como Owens Corning publican procedimientos especiales para instalar tejas a 40 °F (4 °C) o menos porque pueden no sellar de inmediato. El clima seco del otoño también reduce el riesgo de retrasos por lluvia, y las tejas instaladas en otoño tienen todo el invierno para sellar antes de la siguiente temporada de tormentas."
+        "text": "En el condado de Chesterfield, cambiar el techo o las tejas está en la lista de trabajos que no necesitan permiso, pero las reparaciones estructurales, como vigas dañadas, sí lo necesitan. El código de construcción de Virginia también exime el reemplazo de cualquier cantidad de cubierta de techo en viviendas de una o dos familias, con una condición de velocidad del viento, y el reemplazo de hasta 256 pies cuadrados de tablero. Nuestra guía sobre [permisos de techo y revestimiento en el condado de Chesterfield](/blog/roof-replacement-siding-permit-chesterfield-county-virginia) tiene los detalles."
+      },
+      {
+        "type": "h2",
+        "text": "¿Cuál es la mejor época para cambiar el techo?"
       },
       {
         "type": "p",
-        "text": "La primavera (marzo a mayo) también es excelente. Si puede, evite pleno verano: con más de 95 °F el trabajo es muy duro para los equipos y, si no se manejan bien, las tejas asfálticas pueden deformarse durante la instalación."
+        "text": "Las tejas asfálticas se sellan con tiras que se activan con el calor. Owens Corning publica un procedimiento especial para instalar tejas a 40 °F o menos, porque las tiras pueden no sellar enseguida y puede hacer falta sellar las tejas a mano para que resistan el viento. Por eso el clima templado y seco es el momento más fácil para cambiar un techo en la zona de Richmond; en invierno también se puede, siguiendo ese procedimiento. Programamos según el pronóstico y nunca dejamos un techo abierto sin protección."
       },
       {
-        "type": "tip",
-        "text": "Consejo profesional: si va a usar tejas arquitectónicas con resistencia a las algas, busque la designación 'AR'. Revise los términos de garantía del fabricante para la designación AR del producto que elija; puede valer la pena la pequeña diferencia de precio en techos orientados al norte o muy sombreados en el área de Richmond."
+        "type": "p",
+        "text": "¿Planea más de un proyecto? Nuestras guías sobre [qué incluye un cambio de techo](/blog/roof-replacement-materials-permits-richmond-va) y [revestimiento Hardie vs. vinilo](/blog/hardie-board-vs-vinyl-siding-virginia) son una buena lectura."
+      },
+      {
+        "type": "cta",
+        "title": "Programe su presupuesto gratis",
+        "text": "Cada trabajo es diferente y trae sus propios retos, por eso ofrecemos presupuestos gratis. Primero vemos su casa, sin presión.",
+        "link": "/contact",
+        "linkText": "Solicite su presupuesto gratis"
       }
     ],
     "references": [
+      {
+        "name": "National Association of Home Builders / Bank of America — Estudio de vida útil de los componentes de la vivienda (febrero de 2007)",
+        "url": "https://standards.nsf.org/higherlogic/ws/public/download/348/NAHB%202007%20StudyUseful%20Life%20of%20Home%20Components.pdf"
+      },
+      {
+        "name": "Owens Corning — ¿Es hora de cambiar su techo? (30/6/2025), que cita la tabla de vida útil estimada de InterNACHI",
+        "url": "https://www.owenscorning.com/en-us/roofing/blog/when-to-replace-your-roof"
+      },
       {
         "name": "Owens Corning — Instalación de tejas en clima frío (boletín técnico)",
         "url": "https://www.owenscorning.com/dms/10022497"
@@ -802,16 +827,16 @@
         "url": "https://www.chesterfield.gov/4030/Residential-Permits-and-Inspections-Proc"
       },
       {
-        "name": "Código Administrativo de Virginia 13VAC5-63-80 — Código Uniforme Estatal de Construcción, Sección 108 (Solicitud de permiso)",
+        "name": "Código Administrativo de Virginia 13VAC5-63-80 — Código de Construcción Uniforme Estatal, Sección 108 (Solicitud de permiso)",
         "url": "https://law.lis.virginia.gov/admincode/title13/agency5/chapter63/section80/"
       }
     ],
-    "reviewed": "2026-10-16",
-    "usesCompanyData": true,
+    "reviewed": "2026-12-04",
+    "usesCompanyData": false,
     "regulatory": true,
     "relatedPosts": [
-      "roof-replacement-siding-permit-chesterfield-county-virginia",
-      "hardie-board-vs-vinyl-siding-virginia"
+      "roof-replacement-materials-permits-richmond-va",
+      "roof-replacement-siding-permit-chesterfield-county-virginia"
     ]
   },
   {
@@ -1573,7 +1598,7 @@
       },
       {
         "type": "p",
-        "text": "Las casas construidas antes de 1990 en barrios de Chesterfield y Henrico suelen tener aberturas de ventana que se han salido de escuadra con el asentamiento de la casa, así que cada abertura debe medirse por separado y no darse por igual. Si su casa se construyó antes de 1978, el marco de las ventanas también puede tener pintura con plomo. Según la regla de Renovación, Reparación y Pintura (RRP) de la EPA, quien cobre por alterar superficies pintadas en una casa anterior a 1978 debe estar certificado y usar prácticas de trabajo seguras con el plomo. Nosotros hacemos pruebas y seguimos este protocolo en cada proyecto aplicable."
+        "text": "Las casas con años en Chesterfield y Henrico pueden tener aberturas de ventana que se han salido de escuadra con el asentamiento de la casa, así que cada abertura debe medirse por separado y no darse por igual. Si su casa se construyó antes de 1978, el marco de las ventanas también puede tener pintura con plomo. Según la regla de Renovación, Reparación y Pintura (RRP) de la EPA, quien cobre por alterar superficies pintadas en una casa anterior a 1978 debe estar certificado y usar prácticas de trabajo seguras con el plomo."
       },
       {
         "type": "p",
@@ -1680,7 +1705,7 @@
         "url": "https://www.menards.com/main/search.html?search=vinyl+double+hung+replacement+window"
       }
     ],
-    "reviewed": "2026-11-17",
+    "reviewed": "2026-11-29",
     "usesCompanyData": false,
     "regulatory": false,
     "relatedPosts": [
@@ -2102,11 +2127,11 @@
       },
       {
         "type": "tip",
-        "text": "Consejo profesional: deje aclimatar todas las molduras de madera en el cuarto de 48 a 72 horas antes de instalarlas. La madera maciza que llega directo de un almacén seco a una casa húmeda de Virginia se dilata después de instalada y puede abrir las juntas en pocas semanas."
+        "text": "Consejo profesional: deje aclimatar las molduras de madera en el cuarto antes de instalarlas. La madera maciza que llega directo de un almacén seco a una casa húmeda de Virginia se mueve después de instalada y puede abrir las juntas."
       }
     ],
     "references": [],
-    "reviewed": "2026-10-16",
+    "reviewed": "2026-11-29",
     "usesCompanyData": true,
     "regulatory": false,
     "relatedPosts": [
@@ -2258,11 +2283,26 @@
       },
       {
         "type": "h2",
+        "text": "Materiales para remodelar un baño, en resumen"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Azulejo: la porcelana es la opción práctica para pisos y duchas; es densa y, por definición, absorbe 0.5 % de agua o menos.",
+          "Impermeabilización y base: la capa detrás del azulejo importa más que el azulejo.",
+          "Tocador: decida pronto si será sencillo o doble, porque el ancho y la plomería tienen que coincidir.",
+          "Grifería y sanitarios: elíjalos antes de la demolición; los inodoros, grifos y regaderas con la etiqueta WaterSense gastan menos agua.",
+          "¿Tina o ducha?: una ducha a ras de piso es más fácil de usar y limpiar; conserve la tina si es la única de la casa y la necesita.",
+          "Ventilación: un extractor del tamaño correcto y con salida al exterior protege todo lo demás."
+        ]
+      },
+      {
+        "type": "h2",
         "text": "Azulejo: material, tamaño y patrón"
       },
       {
         "type": "p",
-        "text": "El azulejo define tanto el aspecto del cuarto como las horas de trabajo que lleva. La porcelana es la opción práctica para baños: no necesita sellado y aguanta bien la humedad. La piedra natural es muy bonita, pero necesita sellado y más mantenimiento. El azulejo de gran formato tiene menos juntas, lo que ayuda a que un baño pequeño se vea más grande y es más fácil de limpiar. Los mosaicos y los patrones complicados llevan más tiempo de colocación, y eso explica gran parte de la diferencia entre una cotización de azulejo y otra. Nuestro equipo de [Instalación de azulejo en Richmond, VA](/services/tile-work) puede llevarle muestras para que las vea con la luz de su casa."
+        "text": "El azulejo define tanto el aspecto del cuarto como las horas de trabajo que lleva. La porcelana es la opción práctica para baños: no necesita sellado y aguanta bien la humedad. La piedra natural es muy bonita, pero necesita sellado y más mantenimiento. El azulejo de gran formato tiene menos juntas, lo que ayuda a que un baño pequeño se vea más grande y es más fácil de limpiar. Los mosaicos y los patrones complicados llevan más tiempo de colocación, y eso explica gran parte de la diferencia entre una cotización de azulejo y otra. Nuestro equipo de [Instalación de azulejo en Richmond, VA](/services/tile-work) puede llevarle muestras para que las vea con la luz de su casa. El Tile Council of North America define el azulejo de porcelana como un azulejo denso que absorbe 0.5 % de agua o menos; el que no es de porcelana absorbe más."
       },
       {
         "type": "p",
@@ -2291,7 +2331,7 @@
       },
       {
         "type": "p",
-        "text": "Grifos, válvula de la ducha, toalleros e iluminación conviene elegirlos juntos para que el acabado combine. Elija la grifería antes de demoler: la válvula de la ducha y la plomería de base dependen del modelo exacto. Los inodoros y grifos con la etiqueta WaterSense de la EPA usan menos agua, y vale la pena pedirlos. Cambiar la barra fluorescente del tocador por lámparas LED con regulador da mejor luz y un cuarto más tranquilo."
+        "text": "Los grifos, las válvulas de la ducha, los toalleros y la iluminación conviene elegirlos juntos para que el acabado combine. Elija la grifería antes de la demolición: la válvula de la ducha y la plomería dependen del modelo exacto. Busque la etiqueta WaterSense de la EPA: los inodoros WaterSense usan 1.28 galones por descarga o menos (el estándar federal es 1.6), los grifos de lavamanos WaterSense usan 1.5 galones por minuto o menos (el caudal estándar es 2.2) y las regaderas WaterSense no pasan de 2.0 galones por minuto (las estándar usan 2.5). Cambiar una barra fluorescente sobre el tocador por luces LED con regulador da mejor luz y un ambiente más tranquilo."
       },
       {
         "type": "h2",
@@ -2334,6 +2374,30 @@
       {
         "type": "p",
         "text": "Como no hay dos baños que escondan las mismas sorpresas, el mejor siguiente paso es un [presupuesto gratis](/contact): revisamos el subpiso, la ventilación y la plomería, y le damos una lista escrita de materiales para que compare opciones en igualdad de condiciones."
+      },
+      {
+        "type": "h2",
+        "text": "Qué cambia el precio de remodelar un baño"
+      },
+      {
+        "type": "p",
+        "text": "No publicamos precios de baños porque dos baños del mismo tamaño pueden ser trabajos muy distintos. Esto es lo que mueve la cifra:"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "La distribución: dejar el inodoro, la ducha y el tocador en su lugar es más sencillo que mover desagües y tuberías.",
+          "Lo que aparece en la demolición: el daño en el subsuelo o la estructura por goteras viejas hay que repararlo antes de poner nada nuevo.",
+          "El azulejo: el material, el tamaño y el diseño cambian el costo del material y el tiempo de colocación.",
+          "El tipo de ducha: una ducha de azulejo a medida con nicho y vidrio es un trabajo distinto a una tina con panel.",
+          "La grifería y el tocador: los modelos que elija y si están en inventario o son de pedido especial.",
+          "Ventilación y electricidad: un extractor nuevo con salida al exterior, iluminación nueva o circuitos nuevos.",
+          "Permisos: la plomería nueva o movida, el trabajo eléctrico más allá de cambiar una lámpara y los cambios estructurales necesitan permiso en el condado de Chesterfield."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Por eso primero vemos su baño y le damos un [presupuesto gratis por escrito](/contact) con los materiales detallados, para que compare opciones en igualdad de condiciones."
       },
       {
         "type": "h2",
@@ -2529,9 +2593,25 @@
       {
         "name": "Home Depot: resultados de búsqueda de \"bathroom exhaust fan with light\", tienda de Midlothian (consultado el 2026-11-17)",
         "url": "https://www.homedepot.com/s/bathroom%20exhaust%20fan%20with%20light"
+      },
+      {
+        "name": "Tile Council of North America — Preguntas frecuentes: porcelana vs. no porcelana",
+        "url": "https://tcnatile.com/resource-center/faq/porcelain-vs-non-porcelain/"
+      },
+      {
+        "name": "EPA de EE. UU., WaterSense — Inodoros residenciales",
+        "url": "https://www.epa.gov/watersense/residential-toilets"
+      },
+      {
+        "name": "EPA de EE. UU., WaterSense — Grifos de baño",
+        "url": "https://www.epa.gov/watersense/bathroom-faucets"
+      },
+      {
+        "name": "EPA de EE. UU., WaterSense — Regaderas",
+        "url": "https://www.epa.gov/watersense/showerheads"
       }
     ],
-    "reviewed": "2026-11-17",
+    "reviewed": "2026-12-04",
     "usesCompanyData": true,
     "regulatory": true,
     "relatedPosts": [

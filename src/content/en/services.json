@@ -71,11 +71,11 @@
       },
       {
         "question": "What adds the most value to a kitchen remodel in Richmond?",
-        "answer": "The highest-return kitchen upgrades in the Richmond market are typically cabinet replacement or refacing, new countertops (quartz adds the most perceived value), updated lighting (under-cabinet and recessed), and new appliances. In the 2025 Cost vs. Value report from Zonda Media, a midrange minor kitchen remodel recouped about 113% of its cost at resale nationally; results in your market will vary. Focus on function first: improved layout, better storage, and workflow — those improvements sell homes."
+        "answer": "In the 2025 Cost vs. Value report from Zonda Media, a midrange minor kitchen remodel recouped about 113% of its cost at resale on average nationally; results in your market will vary. Focus on function first: a better layout, more storage and a smoother workflow make the kitchen better to live in and easier to show."
       },
       {
         "question": "How do I choose between quartz and granite countertops?",
-        "answer": "Quartz is engineered, non-porous, and requires no sealing — the most popular choice in Richmond for busy kitchens. Granite is natural stone with unique veining, requires annual sealing, and handles heat slightly better. Both add strong resale value. Price depends on the slab, edge profile and cutouts, so we bring samples to your home and include the exact material in your free estimate."
+        "answer": "Quartz is an engineered surface and granite is natural stone with unique veining. Care and sealing needs differ by product, so ask for the fabricator's care instructions for the exact slab before you choose. Price depends on the slab, edge profile and cutouts, so we bring samples to your home and include the exact material in your free estimate."
       },
       {
         "question": "Does a kitchen remodeling contractor need a license in Virginia?",
@@ -100,7 +100,7 @@
     "challenges": [
       {
         "title": "Cabinet Alignment in Older Homes",
-        "desc": "Walls in Richmond homes built before 1990 are rarely plumb or square. Installing cabinets requires extensive shimming and scribing to create level runs — a detail that less experienced crews skip, leading to visible gaps and doors that won't close properly."
+        "desc": "Walls in older homes are often out of plumb or square. Installing cabinets requires extensive shimming and scribing to create level runs — a detail that less experienced crews skip, leading to visible gaps and doors that won't close properly."
       },
       {
         "title": "Plumbing Relocation Costs",
@@ -108,19 +108,19 @@
       },
       {
         "title": "Load-Bearing Wall Removal",
-        "desc": "Opening up a kitchen to the living area almost always involves a load-bearing wall. This requires a structural engineer, an LVL beam, and temporary support walls during framing — permitted and inspected work that adds 2–4 weeks to the schedule."
+        "desc": "Opening up a kitchen to the living area often involves a load-bearing wall. Removing it takes a beam sized for the load (often an engineered LVL), temporary support walls during framing, and a building permit with inspections from Chesterfield County — time we build into the schedule."
       },
       {
         "title": "Material Lead Times",
-        "desc": "Semi-custom cabinets have 6–10 week lead times. Not ordering them on Day 1 of design is the most common single reason kitchen remodels fall behind schedule. We lock in cabinet orders before demo begins."
+        "desc": "In our experience, semi-custom cabinets take 6–10 weeks to arrive, and ordering late is one of the main reasons kitchen remodels fall behind schedule. We lock in cabinet orders before demo begins."
       }
     ],
     "proTips": [
       "Lock in cabinet and countertop selections before demo starts — material lead times control your schedule, not the labor.",
       "Design your lighting layout before any drywall goes up. Adding recessed lights after the fact means cutting, patching, and repainting — an expensive, avoidable mistake.",
-      "Use the 36-inch work triangle rule: the combined distance between sink, stove, and refrigerator should total 12–26 feet. Layouts outside this range feel awkward to work in.",
-      "Order 15% extra tile as a buffer for cuts, breakage, and future repairs — tile dye lots change between production runs and matching tile 2 years later is nearly impossible.",
-      "Quartz is the smarter countertop choice for Virginia's humidity — non-porous, never needs sealing, and outperforms granite in high-use kitchens."
+      "Plan the layout around how you cook: keep a clear path between the sink, cooktop and refrigerator, and leave landing space next to each one.",
+      "Order extra tile for cuts, breakage, and future repairs — tile dye lots change between production runs, so matching tile years later is hard.",
+      "Bring countertop samples home and look at them next to your cabinets and in your own light before you choose."
     ],
     "safetyGear": [
       "Safety glasses",
@@ -798,11 +798,11 @@
       },
       {
         "question": "Does a home addition require an architect in Virginia?",
-        "answer": "Not always. Virginia law doesn't require an architect or engineer license for the person who prepares plans for single- and two-family homes of up to three stories, and Chesterfield County says a registered architect or engineer is not required for most single-family dwellings. Some items do require professionals — for example a sealed soil report for additions with habitable space in the Triassic basin, engineered footings in shrink-swell soils, and engineered full-height two-story walls over 12 feet. We coordinate with licensed architects and engineers whenever your project needs them."
+        "answer": "Not always. Virginia law (§ 54.1-402) doesn't require an architect or engineer for the plans of one- and two-family homes of up to three stories, although a unique design of structural elements still needs one. Chesterfield County also requires some work from a Virginia-registered design professional: its residential soil testing rules (updated July 1, 2022) call for a soil test for new dwellings and additions, with listed exceptions such as deck and screen-porch additions, and full-height two-story walls over 12 feet must be engineered. We coordinate with licensed architects and engineers whenever your project needs them."
       },
       {
         "question": "Will a home addition increase my property taxes in Chesterfield?",
-        "answer": "Generally yes — adding finished square footage typically increases your home's assessed value, which raises property taxes. The increase is usually modest relative to the added value. We encourage clients to ask the Chesterfield County Real Estate Assessor's Office for a specific estimate before starting."
+        "answer": "Generally yes — adding finished square footage typically increases your home's assessed value, which raises property taxes. We encourage clients to ask the Chesterfield County Real Estate Assessor's Office for a specific estimate before starting."
       },
       {
         "question": "How close to my property line can I build an addition?",
@@ -831,22 +831,22 @@
       },
       {
         "title": "Roofline Integration",
-        "desc": "Matching the pitch, drainage direction, and materials of the existing roof while creating a weathertight connection is one of the most complex aspects of addition work. Poor roofline integration is the most common source of long-term leaks on home additions."
+        "desc": "Matching the pitch, drainage direction, and materials of the existing roof while creating a weathertight connection is one of the most complex aspects of addition work. Where the new roof meets an existing wall, step flashing and a kickout flashing are what keep water out of the wall below."
       },
       {
         "title": "Permit Timeline in Virginia",
-        "desc": "Chesterfield County's goal is to review residential plans within 10 working days, but additions involve more departments and more complex drawings than a deck, and a soil report may be required. We submit all documents in Week 1 to avoid schedule delays."
+        "desc": "Chesterfield County's house and addition pamphlet (2019) states a goal of reviewing residential plans within 10 working days, but additions need approvals from more departments than a deck, and the county's 2022 soil rules call for a soil test for most additions. We submit all documents in week 1 to avoid schedule delays."
       },
       {
         "title": "Electrical Panel Capacity",
-        "desc": "Most Richmond homes built before 2000 have 150–200A panels already near capacity. A new addition frequently requires a panel upgrade — a cost that must be planned early in the budget, not discovered during rough-in."
+        "desc": "Many older homes have electrical panels with little spare capacity. A new addition can require a panel upgrade, so we check the panel early in planning, not during rough-in."
       }
     ],
     "proTips": [
       "Order windows, doors, and roofing materials the day permits are submitted — they'll arrive by the time framing is ready, and late materials are a common cause of addition delays.",
-      "Build in a 20% contingency into your addition budget — opening walls and excavating around existing foundations reliably uncovers surprises.",
+      "Plan a contingency in your addition budget — opening walls and excavating around existing foundations can uncover surprises.",
       "Ask Chesterfield Building Inspection early whether your project needs a soil report or engineered items — having them ready when you apply avoids review delays.",
-      "Insulate the connection between old and new construction with particular care — this joint is the most common source of energy loss and moisture problems in additions.",
+      "Insulate and seal the connection between old and new construction with particular care — if that joint isn't sealed, it's where air and moisture find their way in.",
       "If your addition includes a bathroom, locate it near existing plumbing stacks to minimize drain run lengths and venting complexity."
     ],
     "safetyGear": [
@@ -1032,7 +1032,7 @@
     "faq": [
       {
         "question": "What's the best decking material for Richmond, VA?",
-        "answer": "Composite decking (like Trex or TimberTech) is our top recommendation for Richmond's climate — it resists moisture, UV fading, and insects without the annual maintenance of wood. Pressure-treated lumber is a cost-effective alternative. We help you weigh the upfront cost vs. long-term maintenance savings of each option."
+        "answer": "Composite decking (like Trex or TimberTech) is our usual recommendation for Richmond decks, and pressure-treated lumber is the lower-cost alternative. Each composite brand publishes its own care instructions and warranty, so we go over them with you for the exact product. We help you weigh the upfront cost against the long-term upkeep of each option."
       },
       {
         "question": "Do I need a permit to build a deck in Chesterfield County?",
@@ -1048,7 +1048,7 @@
       },
       {
         "question": "How long does a composite deck last in Virginia?",
-        "answer": "Quality composite decking (Trex, TimberTech, Fiberon) carries 25–30 year warranties and is engineered to withstand Virginia's humidity, UV exposure, and temperature swings. Unlike wood, composite won't rot, splinter, or require annual sealing or staining. The higher upfront cost is offset over time by zero ongoing sealing and staining costs."
+        "answer": "Warranties vary by brand and product line: Trex, for example, lists limited residential warranties of 25 to 50 years for its decking and railing. Read the warranty for the exact product you choose, including the installation rules it requires. A composite deck still sits on a wood frame, so the ledger, joists and footings need the same care as any deck."
       },
       {
         "question": "Does a deck add value to my home in Richmond?",
@@ -1088,22 +1088,22 @@
         "desc": "Composite decking expands and contracts with temperature, and boards installed too tight can buckle upward in Virginia's summer heat. Following the manufacturer's gap spacing at install prevents this — it's a common mistake that requires expensive re-work to fix."
       },
       {
-        "title": "Wood Rot at Post-to-Footing Contact",
-        "desc": "Pressure-treated posts set directly in concrete will rot at the concrete interface within 10–15 years in Virginia's humidity. We always use post bases that keep wood elevated and allow drainage — extending structural life by decades."
+        "title": "Post-to-Footing Connection",
+        "desc": "Where a post meets its footing has to follow an approved detail. Chesterfield County's deck guide shows the post set on the footing with backfill around it, or attached to the footing with a mechanical fastener. We build to the detail approved on your permit and keep the bottom of the post where water can drain away."
       }
     ],
     "proTips": [
-      "Use stainless steel or hot-dipped galvanized hardware throughout — standard zinc screws rust and bleed red streaks into deck boards within 2–3 Virginia winters.",
+      "Use hardware rated for treated lumber throughout: Chesterfield County's deck guide calls for hot-dipped galvanized (ASTM A153 or B695 Class 55), stainless steel, or an approved coated fastener with ACQ-treated lumber.",
       "Install post bases anchored to concrete footings instead of burying posts in the ground — it keeps the post ends out of ground contact and moisture.",
-      "Add blocking between joists every 8 feet to prevent lateral joist movement — it's required for composite decking installation per most manufacturers' warranties.",
-      "Plan your decking board direction during design — boards parallel to the house make the deck feel wider; boards at 45° look dramatic but generate 15% more waste.",
-      "Budget for the permit fee (currently $114 for a deck in Chesterfield County, plus a 2% state levy) and allow time for plan review before scheduling material delivery."
+      "Read the composite manufacturer's installation guide before framing: joist spacing and blocking depend on the product you choose, and its warranty depends on following that guide.",
+      "Plan your decking board direction during design — boards parallel to the house make the deck feel wider; boards at 45° look dramatic but take more cutting and more material.",
+      "Budget for the permit fee (Chesterfield County's residential fee schedule for 7/1/2026–6/30/2027 lists $114 for a deck, plus a 2% state levy) and allow time for plan review before scheduling material delivery."
     ],
     "safetyGear": [
       "Safety glasses",
       "Work gloves",
       "Hard hat (framing phase)",
-      "Fall protection (above 6 feet)",
+      "Fall protection (work at height)",
       "Hearing protection",
       "Dust mask (pressure-treated lumber)"
     ],
@@ -1441,7 +1441,7 @@
       },
       {
         "title": "Flashing at Every Penetration",
-        "desc": "Every window, door, electrical box, and hose bib must be properly flashed before new siding is installed. Skipping this is the most common cause of moisture intrusion behind new siding — often invisible until interior damage appears years later."
+        "desc": "Every window, door, electrical box, and hose bib must be properly flashed before new siding is installed. Skipping this lets water get behind the new siding, often unseen until interior damage appears years later."
       }
     ],
     "proTips": [
@@ -1532,11 +1532,11 @@
       },
       {
         "question": "Are there rebates or tax credits for new windows in Virginia?",
-        "answer": "The federal Energy Efficient Home Improvement Credit (25C), which covered part of the cost of ENERGY STAR windows, no longer applies to windows installed after December 31, 2025. Some Virginia utility companies run their own energy-efficiency rebate programs, and those change from year to year — check with your electric or gas provider before you order. We provide the product certifications and invoices any rebate program asks for."
+        "answer": "The federal Energy Efficient Home Improvement Credit (25C), which covered part of the cost of ENERGY STAR Most Efficient windows, no longer applies to windows installed after December 31, 2025. Some Virginia utility companies run their own energy-efficiency rebate programs, and those change from year to year — check with your electric or gas provider before you order. We provide the product certifications and invoices any rebate program asks for."
       },
       {
         "question": "What are the signs I need new windows?",
-        "answer": "Key signs include: cold drafts near closed windows, condensation forming between the panes (failed seal), difficulty opening or locking windows, visible rot or warping in the frame, noticeably higher energy bills, or excessive outside noise entering the home. Single-pane windows and any windows over 20 years old are strong replacement candidates even without visible damage — they can underperform modern efficiency standards."
+        "answer": "Key signs include: cold drafts near closed windows, condensation forming between the panes (failed seal), difficulty opening or locking windows, visible rot or warping in the frame, noticeably higher energy bills, or excessive outside noise entering the home. Single-pane windows are strong replacement candidates even without visible damage — they can underperform modern efficiency standards."
       },
       {
         "question": "Why is there condensation on my new windows?",
@@ -1565,7 +1565,7 @@
       },
       {
         "title": "Lead Paint in Pre-1978 Homes",
-        "desc": "Homes built before 1978 may have lead paint on window frames and trim. Disturbing lead paint without proper containment and EPA RRP-certified procedures creates health and legal liability. We test and follow RRP protocols for all pre-1978 projects."
+        "desc": "Homes built before 1978 may have lead paint on window frames and trim. Under the EPA's Renovation, Repair and Painting (RRP) Rule, replacing windows in a pre-1978 home must be done by a certified firm using lead-safe work practices. Ask any contractor for its EPA firm certification before the work starts."
       },
       {
         "title": "Egress Compliance in Bedrooms",
@@ -1573,15 +1573,15 @@
       },
       {
         "title": "Thermal Seal Failure Between Panes",
-        "desc": "Condensation or fogging between double-pane glass means the argon fill has escaped and the insulating value is gone. This is a sign that the surrounding frame and flashing should also be inspected for moisture damage before new windows are installed."
+        "desc": "Condensation or fogging between double-pane glass means the seal between the panes has failed. It's also a sign that the surrounding frame and flashing should be inspected for moisture damage before new windows are installed."
       }
     ],
     "proTips": [
       "Measure each window opening individually — even windows that appear identical in the same room frequently differ by 1/4\" or more, and custom sizing is essential for a tight install.",
       "Use low-expansion spray foam around window frames — standard high-expansion foam can bow the frame and cause the window to bind or fail to lock.",
-      "For south- and west-facing windows, ask about glass with a low solar heat gain coefficient (SHGC) — it reduces summer heat gain while keeping good light transmission, which can meaningfully reduce cooling costs in Virginia.",
+      "For west- and east-facing windows, ask about glass with a low solar heat gain coefficient (SHGC) or plan shading. ENERGY STAR places the Richmond area in its North-Central climate zone, so check that the windows are certified for that zone.",
       "Replace windows before repainting exterior trim — you'll avoid scraping and repainting freshly installed windows, and caulk lines will be cleaner.",
-      "If your home was built before 1978, test for lead paint before removal — an EPA-recognized test kit is inexpensive compared with remediation costs and legal exposure."
+      "If your home was built before 1978, ask the contractor how it will handle lead paint: under the EPA's RRP Rule, paint is tested by a certified renovator, or the work is done as if lead is present."
     ],
     "safetyGear": [
       "Safety glasses",
@@ -1780,7 +1780,7 @@
       },
       {
         "question": "What's the best material for a front door in Virginia?",
-        "answer": "Fiberglass is our top recommendation for Richmond's climate — it resists warping, doesn't rust, and can be textured to look exactly like wood grain. Steel doors offer the best security at a lower price. Wood doors are beautiful but require more maintenance in Virginia's humidity."
+        "answer": "Fiberglass is our usual recommendation: it doesn't rust and can be textured to look like wood grain. Steel doors are a common lower-cost option, and wood doors are beautiful but need regular refinishing. Whatever you choose, follow the manufacturer's finishing and care instructions — warranties often depend on them."
       },
       {
         "question": "Can you install a door where there wasn't one before?",
@@ -1788,7 +1788,7 @@
       },
       {
         "question": "Does replacing my front door increase home value?",
-        "answer": "Yes — entry door replacement consistently ranks as one of the highest-return exterior improvements. In the 2025 Cost vs. Value report from Zonda Media, a steel entry door replacement recouped about 216% of its cost at resale on average across the U.S.; results vary by market. Beyond resale, a new door improves curb appeal, security, energy efficiency, and your daily experience every time you come home."
+        "answer": "It can. In the 2025 Cost vs. Value report from Zonda Media, a steel entry door replacement recouped about 216% of its cost at resale on average across the U.S.; results vary by market. Beyond resale, a new door improves curb appeal, security, energy efficiency, and your daily experience every time you come home."
       },
       {
         "question": "How do I know if my door frame needs replacing along with the door?",
@@ -1817,26 +1817,26 @@
     "challenges": [
       {
         "title": "Out-of-Square Rough Openings",
-        "desc": "Door frames in homes over 15 years old are rarely perfectly plumb and square. Setting a door without correcting the rough framing leads to binding, failure to latch, and uneven gaps — problems that worsen as the house continues to settle."
+        "desc": "Door frames in older homes are often out of plumb and square. Setting a door without correcting the rough framing leads to binding, failure to latch, and uneven gaps — problems that worsen as the house continues to settle."
       },
       {
         "title": "Header Sizing for Wider Openings",
-        "desc": "Converting a 32\" door to a 36\" or double-door opening requires enlarging the structural header above it. In load-bearing walls, this needs a structural engineer's calculation and a temporary support wall during framing — permitted work."
+        "desc": "Converting a 32\" door to a 36\" or double-door opening requires enlarging the structural header above it. In a load-bearing wall the header has to be sized for the load it carries, sometimes as an engineered header, and the wall is held up with temporary support during framing. Chesterfield County requires a building permit to enlarge or add a door opening."
       },
       {
         "title": "Sill Pan Waterproofing",
-        "desc": "Water always finds the lowest point — and exterior door sills are a prime entry point during Virginia's heavy rain events. Every exterior door installation requires a properly sloped sill pan with end dams to redirect water away from the subfloor."
+        "desc": "Water always finds the lowest point — and exterior door sills are a prime entry point during Virginia's heavy rain events. Every exterior door needs its sill flashed and sealed the way its manufacturer specifies — often with a sill pan or layers of sill flashing tape — so water is sent back outside instead of into the subfloor."
       },
       {
         "title": "Long-Term Weatherstrip Performance",
-        "desc": "A door that seals perfectly on Day 1 may develop drafts within 1–2 years as weatherstripping compresses. Quality compression seals and door sweeps outlast cheaper alternatives by 3–5× across Virginia's temperature range from 15°F to 100°F."
+        "desc": "A door that seals perfectly on day one can start letting air in as its weatherstripping compresses and wears. Good compression seals and door sweeps, adjusted at installation and checked over the years, keep it sealing."
       }
     ],
     "proTips": [
-      "Use 3-inch structural screws through the hinge into the structural framing — not just the door jamb. This is the single most impactful security upgrade on any residential door.",
+      "Use 3-inch structural screws through the hinges into the framing — not just the door jamb — so the hinge side of the door is tied to the structure, not only to the thin jamb.",
       "Check the floor for level at the threshold location before setting a door — an unlevel floor requires a custom threshold bevel that's much easier to address before the door is hung.",
-      "Fiberglass doors must be painted before installation if they'll be exposed to direct sunlight — uncoated fiberglass fades and becomes brittle from UV within 2 years.",
-      "For any exterior installation, always install a drip cap above the door frame — it's cheap insurance against the most common source of water infiltration at door heads.",
+      "Finish fiberglass doors exactly as the manufacturer specifies (primer, paint or stain, and which edges to seal); skipping the finish can void the warranty.",
+      "For any exterior installation, install a drip cap or head flashing above the door frame, integrated with the house wrap and siding, so water at the head is sent outside.",
       "Measure your door swing radius against furniture and walls before ordering — a door that opens into a cabinet is an expensive and embarrassing mistake to fix after installation."
     ],
     "safetyGear": [
@@ -2040,11 +2040,11 @@
       },
       {
         "question": "Does crown molding add value to a home in Richmond?",
-        "answer": "Crown molding and quality trim work add perceived value that exceeds their installation cost — particularly in the Richmond market where buyers compare homes carefully. While trim isn't isolated as a line item in appraisals, real estate agents consistently report that well-trimmed homes sell faster and attract stronger offers. Coffered ceilings and custom built-ins photograph exceptionally well and create a lasting first impression at showings."
+        "answer": "Trim isn't a separate line item in an appraisal, and we don't promise a resale return. What it does is change how a room looks and feels every day — and crown molding, coffered ceilings and custom built-ins photograph well when it's time to sell."
       },
       {
         "question": "What's the best way to add trim to a room that currently has none?",
-        "answer": "Start with base molding and door casings — highest visual impact per dollar. Add crown molding if ceilings are 9 feet or higher, and consider board and batten or wainscoting for dining rooms, hallways, and entryways. We design complete trim packages for individual rooms or whole homes that are cohesive in style and properly scaled to your ceiling heights and architectural character."
+        "answer": "Start with base molding and door casings — they make the biggest visual change. Add crown molding, especially with taller ceilings, and consider board and batten or wainscoting for dining rooms, hallways, and entryways. We design complete trim packages for individual rooms or whole homes that are cohesive in style and properly scaled to your ceiling heights and architectural character."
       },
       {
         "question": "Can I remove the old trim myself before you start?",
@@ -2073,11 +2073,11 @@
       },
       {
         "title": "Matching Historic Profiles",
-        "desc": "Richmond has a large stock of pre-1960 homes with custom millwork profiles that were milled locally and no longer exist in catalog form. Matching them requires sourcing a custom knife and running the profile in small quantities — a specialty most contractors don't offer."
+        "desc": "Older Richmond homes often have custom millwork profiles that were milled locally and are no longer sold in catalogs. Matching them requires sourcing a custom knife and running the profile in small quantities."
       },
       {
         "title": "Wood Movement in Virginia's Humidity",
-        "desc": "Solid wood trim moves 1/8\" to 3/16\" seasonally as humidity swings from 30% in winter to 80%+ in summer. Nailing schedules, joint gaps, and caulking technique must account for this movement to prevent nail pops and opening joints within the first year."
+        "desc": "Solid wood trim moves with the seasons as indoor humidity changes. Nailing schedules, joint gaps, and caulking technique must account for this movement to prevent nail pops and opening joints."
       },
       {
         "title": "Compound Miter Cuts on Cathedral Ceilings",
@@ -2085,7 +2085,7 @@
       }
     ],
     "proTips": [
-      "Acclimate all wood trim in the space for 48–72 hours before installation — solid wood brought directly from a dry warehouse into a humid Virginia home will expand and cause joint opening within weeks.",
+      "Let wood trim acclimate in the room before installation — solid wood brought straight from a dry warehouse into a humid Virginia home will move and open joints.",
       "Prime all MDF cut ends immediately after cutting — unpainted MDF edges absorb moisture and swell noticeably, especially at base trim near exterior walls.",
       "Use flexible paintable caulk at every inside corner and wall junction — paint without caulk will crack at these joints as the house moves seasonally.",
       "Build coffered ceiling frames on the floor where possible, test-fit them dry, then lift the assembled grid into position — dramatically faster and more accurate than building in place on a ladder.",
@@ -2094,7 +2094,7 @@
     "safetyGear": [
       "Safety glasses",
       "Hearing protection (miter saw)",
-      "N95 dust mask (MDF dust)",
+      "Dust mask (MDF dust); N-100 respirator if old paint may contain lead (EPA)",
       "Work gloves",
       "Knee pads (base trim installation)"
     ],
@@ -2272,11 +2272,11 @@
     "faq": [
       {
         "question": "Can I convert my garage into living space in Chesterfield County?",
-        "answer": "Yes, but it requires a building permit and must meet residential building codes — including insulation levels, HVAC, electrical, and egress requirements. Chesterfield County's permit-required list includes converting a garage to a habitable space. MAS Contractors handles all permit coordination and code compliance as part of the project."
+        "answer": "Yes, with a building permit: Chesterfield County's permit-required list includes converting a garage to a habitable space, and the finished room has to meet the residential building code like any other living space. MAS Contractors handles permit coordination and code compliance as part of the project."
       },
       {
         "question": "What's the difference between a three-season and four-season sunroom?",
-        "answer": "A three-season room is insulated and screened but not conditioned by your HVAC system — usable spring through fall in Richmond. A four-season room is fully insulated with its own heating and cooling, usable year-round. Four-season rooms cost 30–50% more but add significantly more livable square footage to your home's appraised value."
+        "answer": "A three-season room is insulated and screened but not conditioned by your HVAC system — usable spring through fall in Richmond. A four-season room is fully insulated with its own heating and cooling, usable year-round. Because it is heated and cooled, a four-season room also gets an insulation inspection in Chesterfield County."
       },
       {
         "question": "Can I finish my basement as a bedroom in Richmond, VA?",
@@ -2292,7 +2292,7 @@
       },
       {
         "question": "Will a custom room addition increase my home value in Richmond?",
-        "answer": "Finished square footage generally increases appraised value in Richmond. Sunrooms and bonus rooms add living space that Richmond buyers actively seek — particularly home offices since 2020. The real return is years of daily use at a fraction of the cost of moving to a larger home."
+        "answer": "Finished square footage generally increases appraised value, but we don't promise a resale return. The return you can count on is a sunroom or bonus room you use every day without having to move."
       },
       {
         "question": "Can I turn my screened porch or deck into a sunroom?",
@@ -2321,11 +2321,11 @@
       },
       {
         "title": "Egress Requirements for Basement Bedrooms",
-        "desc": "Converting basement space to a bedroom requires egress windows meeting strict dimensional codes. Cutting new openings in foundation walls requires structural lintels above and proper waterproofing at every penetration to prevent moisture intrusion — work that must be permitted and inspected."
+        "desc": "Converting basement space to a bedroom requires emergency escape windows that meet the residential code. Cutting new openings in foundation walls needs support above the opening and proper waterproofing at every penetration to prevent moisture intrusion — work that must be permitted and inspected."
       },
       {
         "title": "Garage Slab Moisture Transmission",
-        "desc": "Garage slabs lack vapor barriers and typically have expansion cracks. Before installing any flooring in a garage conversion, the slab must be tested for moisture transmission and treated appropriately. Skipping this step leads to flooring failure within 1–2 years."
+        "desc": "Before installing any flooring in a garage conversion, the slab should be checked for moisture and the flooring chosen or prepared for it, following the flooring manufacturer's limits for slab moisture."
       },
       {
         "title": "Thermal Envelope Continuity",
@@ -2333,7 +2333,7 @@
       }
     ],
     "proTips": [
-      "Test your garage slab for moisture before choosing flooring — tape plastic sheeting to the floor for 24 hours. Condensation on the underside means a vapor barrier or moisture-tolerant flooring system is required.",
+      "Ask for a moisture test of the garage slab before choosing flooring, and compare the result with the flooring manufacturer's limits.",
       "Size sunroom glazing carefully for Virginia's climate: too much south-facing unshaded glass creates an unusable hot box in July. Proper overhangs or Low-E glass manage solar gain without sacrificing winter light.",
       "Plan your HVAC solution before framing begins — adding a mini-split to a new room is often smarter and more efficient than extending an already-loaded duct system.",
       "Insulate between the garage conversion and the rest of the house even after it's conditioned — the existing separation wall is your second line of defense if the HVAC has any issue.",
@@ -2522,7 +2522,7 @@
     "faq": [
       {
         "question": "What's the best tile for a shower in Richmond, VA?",
-        "answer": "Porcelain tile is the most durable choice for Richmond showers. Tile tested at 0.5% water absorption or less (ASTM C373) can be certified as porcelain; it generally doesn't require sealing, and handles Virginia's humidity without issue. Check the manufacturer's wear and slip-resistance ratings for wet floors. Natural stone and marble are beautiful but require regular sealing and more precise installation to prevent staining and moisture penetration."
+        "answer": "Porcelain tile is our usual choice for Richmond showers. Tile tested at 0.5% water absorption or less (ASTM C373) can be certified as porcelain. Check the manufacturer's wear and slip-resistance ratings for wet floors. Natural stone and marble are beautiful but need the sealing and care their supplier specifies, and more precise installation."
       },
       {
         "question": "How long does tile installation take?",
@@ -2530,7 +2530,7 @@
       },
       {
         "question": "Do you use waterproofing membranes in every shower?",
-        "answer": "Absolutely — no exceptions. We use Schluter Kerdi or RedGard on every shower we tile. Cement board alone is not waterproof and will allow moisture into wall framing within 3–5 years. Proper waterproofing is the single most important factor in shower longevity."
+        "answer": "Absolutely — no exceptions. We use Schluter Kerdi or RedGard on every shower we tile. Tile and cement board are not waterproof on their own: cement board resists water but lets moisture through unless it is coated with waterproofing or has a drained barrier behind it. A continuous waterproofing layer is what protects the wall framing."
       },
       {
         "question": "What's the difference between ceramic and porcelain tile?",
@@ -2538,11 +2538,11 @@
       },
       {
         "question": "Can you install large-format tile (24×24\" or bigger)?",
-        "answer": "Yes — and it's one of our specialties. Tiles with an edge over 15\" require a flatter substrate (ANSI A108.02 allows a maximum of 1/8\" variation in 10 feet), back-buttering technique, large-format thinset, and a lippage control system during installation. Getting these details right is what separates large-format tile that looks stunning from tile that chips, lipps, or cracks within a year."
+        "answer": "Yes — and it's one of our specialties. Tiles with at least one edge 15\" or longer require a flatter substrate (ANSI A108.02 allows at most 1/8\" of variation in 10 feet, and 1/16\" in 24 inches), back-buttering technique, large-format thinset, and a lippage control system during installation. Getting these details right is what separates large-format tile that looks stunning from tile that rocks, shows lippage or cracks."
       },
       {
         "question": "Can tile be installed over existing tile?",
-        "answer": "In some cases, yes — if the existing tile is firmly bonded, level, and the substrate can handle the added weight and height. In wet areas like showers, we typically recommend full demo to inspect and replace the waterproofing — installing over a compromised membrane is the most common cause of shower failures."
+        "answer": "In some cases, yes — if the existing tile is firmly bonded, level, and the substrate can handle the added weight and height. In wet areas like showers, we typically recommend full demolition to inspect and replace the waterproofing, because tiling over a damaged membrane leaves the problem behind the new tile."
       },
       {
         "question": "Does a tile installer need a license in Virginia?",
@@ -2567,11 +2567,11 @@
     "challenges": [
       {
         "title": "Substrate Flatness for Large-Format Tile",
-        "desc": "Large format tiles (over 15\" on an edge) require substrates flat to 1/8\" in 10 feet — far tighter than standard tile work. Old subfloors almost never meet this without self-leveling underlayment. Skipping this prep causes tiles to rock, crack, and show lippage visible from across the room."
+        "desc": "Large-format tiles (at least one edge 15\" or longer) require a substrate flat to 1/8\" in 10 feet — far tighter than standard tile work. Older subfloors may need a self-leveling underlayment to get there. Skipping this prep causes tiles to rock, crack, and show lippage visible from across the room."
       },
       {
         "title": "Waterproofing System Compatibility",
-        "desc": "Different tile types, adhesives, and waterproofing membranes must be chemically compatible. Using the wrong thinset over a membrane — or incompatible products — causes delamination within 2–3 years: a complete tile tear-out to fix."
+        "desc": "Different tile types, adhesives, and waterproofing membranes must be chemically compatible. Using the wrong thinset over a membrane — or incompatible products — can make the tile delaminate, and the fix is a complete tile tear-out."
       },
       {
         "title": "Natural Stone Variation and Pre-Sealing",
@@ -2579,20 +2579,20 @@
       },
       {
         "title": "Movement Joints at Every Change of Plane",
-        "desc": "Grout is rigid — it will crack at stress points where tile meets walls, curbs, and changes of plane. These locations must be filled with matching silicone caulk, not grout. This is the most commonly skipped detail in tile work and the leading cause of cracked grout lines within 12 months."
+        "desc": "Grout is rigid — it will crack at stress points where tile meets walls, curbs, and changes of plane. Industry installation guidance calls for movement joints at every change of plane, filled with matching silicone caulk, not grout."
       }
     ],
     "proTips": [
       "Always dry-lay your tile pattern across the full floor or shower before mixing any thinset — it reveals where cuts fall, confirms the layout looks right, and lets you adjust the starting point to avoid awkward slivers at visible edges.",
-      "Seal natural stone and unglazed porcelain before grouting — grout will permanently stain unsealed stone within 30 minutes of contact. Apply sealer, let it cure fully, then grout.",
+      "Seal natural stone and unglazed porcelain before grouting — grout can stain unsealed stone. Apply sealer, let it cure fully, then grout.",
       "Use movement joints (silicone caulk, not grout) at every change of plane — where floor meets wall, where tile meets the tub curb, at inside corners of showers. Structures move; grout doesn't.",
       "Back-butter large format tiles in addition to spreading thinset on the substrate — good coverage under the tile matters. Voids create hollow spots that crack under foot traffic.",
-      "For shower floors, maintain a 1/4\" per foot slope toward the drain on the mortar bed before setting tile — a shower floor that doesn't drain completely stays wet and grows mold in Virginia's humidity."
+      "For shower floors, build the slope to the drain the way the shower system's instructions specify before setting tile — a shower floor that doesn't drain completely stays wet and grows mold in Virginia's humidity."
     ],
     "safetyGear": [
       "Safety glasses",
       "Knee pads",
-      "N95 dust mask (cutting tile produces silica dust)",
+      "Dust mask or respirator (cutting tile)",
       "Hearing protection (tile saw)",
       "Chemical-resistant gloves (thinset & grout)",
       "Non-slip work boots"
