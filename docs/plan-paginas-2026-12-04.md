@@ -37,7 +37,7 @@ Sale de `docs/sondeo-palabras-clave-2026-12-04.md` (Search Console, últimos 3 m
 - "master bathroom remodel richmond va" tiene 81 impresiones en posición 61: la página casi no habla de baño principal. Agregar una sección "Master Bathroom Remodels" (distribución, ducha a nivel, doble lavabo, ventilación según código con fuente) y una pregunta frecuente.
 - La página subió de 62 a 42 en noviembre; esta sección ataca la búsqueda más grande que le queda.
 
-### 5. Enlaces internos
+### 5. Enlaces internos — ✅ publicado el 2026-12-05 (3 posts, desde el admin)
 - Tres posts no enlazan a ningún servicio: cómo elegir contratista, cómo verificar la licencia y "cada remodelación es distinta". Enlazarlos a la home y a `/services` con textos como "licensed general contractor in Richmond".
 - Cuando exista la página de Chesterfield, enlazarla desde los 3 posts de permisos de Chesterfield (deck, ampliación, techo/siding), que ya posicionan bien.
 
