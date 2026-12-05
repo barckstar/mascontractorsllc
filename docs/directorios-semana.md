@@ -48,8 +48,8 @@ Ojo: hay otras empresas llamadas "MAS" en otros estados (Michigan, Pensilvania, 
 | Orden | Sitio | Para qué sirve | Estado |
 |---|---|---|---|
 | 1 | **Apple Business Connect**: reclamar y corregir | Mapas de iPhone y Siri | ☐ (falta la clave) |
-| 2 | **Yelp**: recuperar cuenta, corregir teléfono y horario | Alimenta a Apple Maps | ☐ |
-| 3 | **BBB**: teléfono y una sola ubicación | Confianza y enlace | ☐ |
+| 2 | **Yelp**: recuperar cuenta, corregir teléfono y horario | Alimenta a Apple Maps | ✅ 2026-11-22: teléfono 833-4600, horario L–V 8–5, Suite 107 (cuenta info@) |
+| 3 | **BBB**: teléfono y una sola ubicación | Confianza y enlace | ✅ enviado 2026-12-04 (BBB revisa en ≤3 días hábiles) |
 | 4 | **Facebook**: ocultar dirección, poner horario | Perfil social y reseñas | ☐ |
 | 5 | **Bing Webmaster Tools** (importar la propiedad desde Search Console) | Búsqueda de Bing, ChatGPT y respuestas con IA | ☐ |
 | 6 | **Google Business Profile**: fotos de obras, cada servicio con descripción | "near me" y Maps | ☐ |
