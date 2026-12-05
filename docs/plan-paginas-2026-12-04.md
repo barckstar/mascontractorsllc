@@ -33,7 +33,7 @@ Sale de `docs/sondeo-palabras-clave-2026-12-04.md` (Search Console, últimos 3 m
 - Ayuda a las búsquedas "class a contractor" (89 impresiones, posición ~16) y da confianza. Cambio pequeño.
 - Pendiente aparte: la dirección de la licencia en DPOR (Deerwater vs. Branchway) es cosa de Raúl; el número sí es seguro de publicar.
 
-### 4. Servicio de baños: baño principal y Chesterfield
+### 4. Servicio de baños: baño principal y Chesterfield — ✅ publicado el 2026-12-05
 - "master bathroom remodel richmond va" tiene 81 impresiones en posición 61: la página casi no habla de baño principal. Agregar una sección "Master Bathroom Remodels" (distribución, ducha a nivel, doble lavabo, ventilación según código con fuente) y una pregunta frecuente.
 - La página subió de 62 a 42 en noviembre; esta sección ataca la búsqueda más grande que le queda.
 
