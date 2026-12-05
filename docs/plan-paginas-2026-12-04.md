@@ -28,7 +28,7 @@ Sale de `docs/sondeo-palabras-clave-2026-12-04.md` (Search Console, últimos 3 m
 - Subió de 43 a 16.5 en noviembre; falta empujarlo. Respuesta directa arriba ("cuánto tarda"), tabla por fases y qué alarga el plazo (permisos de Chesterfield con fuente oficial, pedidos de gabinetes y encimeras según fabricante).
 - Plazos solo si salen de una fuente o se rotulan como experiencia de MAS (`usesCompanyData`).
 
-### 3. Licencia DPOR visible
+### 3. Licencia DPOR visible — ✅ publicado el 2026-12-04 (commit 10419d2)
 - Hoy el bloque de certificaciones enlaza a dpor.virginia.gov pero **no muestra el número**. Poner "Virginia Class A Contractor · License 2705159124" con enlace a la consulta oficial, en home, About y el pie.
 - Ayuda a las búsquedas "class a contractor" (89 impresiones, posición ~16) y da confianza. Cambio pequeño.
 - Pendiente aparte: la dirección de la licencia en DPOR (Deerwater vs. Branchway) es cosa de Raúl; el número sí es seguro de publicar.

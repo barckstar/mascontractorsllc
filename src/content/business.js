@@ -16,7 +16,8 @@ export const BUSINESS = {
     { display: "(804) 593-9468", href: "tel:+18045939468", kind: "direct" },
   ],
   // Licencia de contratista (verificada en la consulta oficial de DPOR el 2026-12-04).
-  // DPOR no tiene enlace directo a la ficha: se enlaza la búsqueda y se muestra el número.
+  // DPOR no tiene enlace directo a la ficha: la búsqueda acepta POST con search-text y,
+  // con un solo resultado, abre la ficha (Certifications.jsx lo usa así).
   license: {
     number: "2705159124",
     rank: "Class A",
