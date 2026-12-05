@@ -47,7 +47,7 @@ Sale de `docs/sondeo-palabras-clave-2026-12-04.md` (Search Console, últimos 3 m
 - 1,036 impresiones (19 % de todo) en 97 búsquedas con "chesterfield", posición media 31.5. Es nuestra zona y no hay página.
 - Ya estaba en el plan del 28 nov con una condición: **3–5 obras reales en Chesterfield con fotos** (qué se hizo, dónde, cuánto tardó), para no hacer una página vacía de "ciudad + servicio" que Google ignora.
 - Lo que ya tenemos para llenarla con datos verificados: los permisos del condado (decks, ampliaciones, techo y siding) que ya están en el blog con fuente oficial.
-- **Decisión para Leo:** esperar las obras de Raúl, o publicar ya una primera versión con los permisos y los servicios y agregar las obras cuando lleguen.
+- **Decisión de Leo (2026-12-05): esperar las obras de Raúl.** Lo que se le pide está en `docs/preguntas-raul.md` (sección 4).
 
 ### 7. Página de construcción comercial
 - 213 impresiones, posición 43, y no hay página: hoy solo lo menciona la home.
