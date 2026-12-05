@@ -1,13 +1,13 @@
 # Pendientes para hablar con Raúl
 
-Actualizado: 2026-11-22. Marcar con [x] lo que se resuelva y anotar la respuesta al lado.
+Actualizado: 2026-12-05. Marcar con [x] lo que se resuelva y anotar la respuesta al lado.
 
 ## 1. Accesos (lo más urgente: sin esto no se puede avanzar)
 
 - [ ] **Facebook / Meta Business:** darle a Leonel **control total** del portafolio "Mas Contractors LLC" y de la página, o que él mismo vincule el Instagram **@mascontractorsva**. Hoy Leonel tiene acceso parcial. Control total lo tienen Raúl, Danna y Nicauris (cualquiera de ellos puede hacerlo).
 - [ ] **Apple (Apple Business Connect):** la clave del Apple ID para reclamar la ficha de Apple Maps. Hoy está sin reclamar, con teléfono (804) 920-2569, Suite 218 y horario 7–4.
 - [x] **Yelp:** la maneja la cuenta info@ (2026-11-22). Teléfono, horario y suite corregidos.
-- [ ] **BBB:** ¿quién tiene el usuario del portal de negocios de BBB? Se necesita para cambiar el teléfono y dejar una sola ubicación en el perfil acreditado (ID 63417310).
+- [x] **BBB:** acceso con la cuenta info@ (2026-12-04). Enviado a revisión de BBB: dirección Suite 107, teléfono 833-4600, contactos, horario. Antes: ¿quién tiene el usuario del portal de negocios de BBB? Se necesita para cambiar el teléfono y dejar una sola ubicación en el perfil acreditado (ID 63417310).
 
 ## 2. Datos que solo él sabe
 
@@ -25,9 +25,20 @@ Actualizado: 2026-11-22. Marcar con [x] lo que se resuelva y anotar la respuesta
 
 ## 4. Decisiones
 
-- [ ] ¿Mostrar el número de licencia DPOR en el sitio con enlace a la consulta oficial? (ojo: la consulta de DPOR enseña la dirección registrada).
-- [ ] **Páginas por ciudad:** qué obras reales se hicieron en Midlothian, Chesterfield, Henrico y Glen Allen (tipo de obra, fotos, duración). Sin eso no se hacen, porque Google castiga páginas casi iguales.
-- [ ] ¿Crear perfiles en **Houzz** y **Nextdoor**? (gratis; Houzz domina las búsquedas de remodelación).
+- [x] **Número de licencia DPOR en el sitio:** publicado el 2026-12-04/05 por decisión de Leo (certificaciones, pie, contacto). El botón abre la ficha de DPOR, que **muestra 9000 Deerwater Ter** hasta que se actualice la dirección (ver sección 2).
+- [ ] **Página de Chesterfield (la de más impacto en Google: ~1,000 apariciones en 3 meses, posición media 31).** Necesitamos **3 a 5 obras terminadas dentro del condado de Chesterfield** (North Chesterfield, Midlothian, Chester, Brandermill, Bon Air, Woodlake, Moseley…). De cada una:
+  - Zona o vecindario (no la dirección exacta) y año.
+  - Qué se hizo (ej.: "baño principal completo", "techo de tejas y canaletas", "deck de 12×16 con permiso").
+  - 3–6 fotos: antes, durante y después. Si ya están en el admin (Fotos de obra), solo decir cuáles.
+  - Cuánto tardó la obra y si llevó permiso del condado.
+  - Si el cliente dejó reseña en Google o acepta que pongamos su nombre de pila. Opcional.
+  - Nada de precios (regla del sitio).
+- [ ] **Después, las demás ciudades** (Midlothian, Henrico, Glen Allen): lo mismo, 3–5 obras reales por ciudad. Sin obras no se hacen, porque Google ignora o castiga las páginas de "ciudad + servicio" casi iguales.
+- [ ] **Página de construcción comercial (~210 apariciones en 3 meses, posición 43, sin página propia).** Confirmar:
+  - Qué obras comerciales hace MAS hoy (oficinas, restaurantes, locales, consultorios, build-outs) y cuáles no.
+  - 2–3 ejemplos terminados con fotos, tipo de negocio, zona y qué se hizo. El de Berkadia que menciona `llms.txt`: ¿es real y se puede nombrar?
+  - Si trabajan como contratista general o como subcontratista en esas obras.
+- [x] **Houzz** completo (2026-12-04). **Nextdoor:** textos listos en `docs/perfil-nextdoor.md`, falta registrarse. Antes: ¿Crear perfiles en **Houzz** y **Nextdoor**? (gratis; Houzz domina las búsquedas de remodelación).
 - [ ] ¿Entrar a una cámara de comercio? Chesterfield ($450/año) o Hispana de Virginia ($495/año). Dan enlace y directorio.
 - [ ] **Facebook:** ¿ocultar la dirección (solo área de servicio) y poner horario?
 - [ ] **Reseñas de Google en vivo en el sitio:** falta una clave de Google Places creada desde la cuenta info@mascontractors.com (la cuenta de Gmail no tiene facturación activa).
