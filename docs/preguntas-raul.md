@@ -23,7 +23,7 @@ Actualizado: 2026-12-07. Marcar con [x] lo que se resuelva y anotar la respuesta
 
 - [ ] **Marcas que MAS compra e instala de verdad:** tejas (Owens Corning, GAF, CertainTeed), revestimiento (James Hardie, LP SmartSide), decks (Trex, TimberTech) y ventanas (Andersen). Sin esto no se puede aplicar a sus programas de contratistas. Owens Corning y GAF son las únicas con enlace a la web confirmado.
 - [ ] **Seguro:** ¿responsabilidad civil de **$1,000,000 por ocurrencia** y workers' comp? Hardie y Owens Corning lo piden. Si los tiene, ¿hay certificado (COI) para enviar? Hardie pide también **6 clientes de referencia**: ¿cuáles?
-- [ ] **Propiedad:** ¿el 51 % o más de la empresa es de personas hispanas con ciudadanía o residencia legal en EE. UU.? Sirve para el directorio de minorías de la Cámara de Chesterfield y para la certificación SWaM de Virginia, que es gratis.
+- [ ] **Propiedad:** ¿el 51 % o más de la empresa es de personas hispanas con ciudadanía o residencia legal en EE. UU.? Sirve para el directorio de minorías de la Cámara de Chesterfield y para la certificación SWaM de Virginia, que es gratis. **Leo cree que MAS ya tiene una certificación de minorías (2026-12-07):** pedir a Raúl el certificado (quién la emitió —¿SWaM de Virginia u otra?—, número y vencimiento). Hasta verlo, no se menciona en el sitio ni en los formularios.
 - [ ] **Contactos de socios:** inspectores, agentes inmobiliarios, diseñadores y property managers con quienes trabaje, para pedirles que enlacen a MAS en sus listas de contratistas de confianza.
 - [ ] **Rebuilding Together Richmond:** ¿puede MAS donar una obra o mano de obra? Sus socios salen con enlace en su web.
 

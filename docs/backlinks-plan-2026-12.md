@@ -40,7 +40,7 @@ Fecha: **2026-12-07**. Sigue a `plan-backlinks-trust.md` (2026-11-17), que dejab
 | 16 | **James Hardie ALLIANCE** | Medio-alto (el localizador empieza en el nivel Select; el enlace no se verificó) | No lo dice | M | **Raúl**: $1M de responsabilidad civil, workers' comp, crédito y 6 clientes de referencia | ☐ | [jameshardie.com/alliance](https://www.jameshardie.com/alliance/), [faq](https://www.jameshardie.com/faq/) |
 | 17 | **Andersen Certified Contractor** (ventanas y puertas) | Medio (aparece en "Find a Contractor"; el enlace no se verificó) | No lo dice | A (capacitación presencial, liderar con Andersen) | Raúl | ☐ | [andersenwindows.com certified-contractor](https://www.andersenwindows.com/for-professionals/certified-contractor) |
 | 18 | **CertainTeed**: credencial Master Craftsman (examen) → ShingleMaster | Medio (hay un "Find A Pro"; el enlace no se verificó) | No lo dice | M | Raúl | ☐ | [certainteed.com master-craftsman](https://www.certainteed.com/master-craftsman-roofing-contractor) |
-| 19 | **Certificación SWaM de Virginia** (empresa de minoría) | Bajo para SEO (el directorio está detrás de un CAPTCHA); útil para contratos del estado | "There is no cost for certification in Virginia." | M (papeles de propiedad) | **Raúl** (51 % o más de dueños de minoría) | ☐ | [sbsd.virginia.gov/certification-division](https://sbsd.virginia.gov/certification-division/), [faqs](https://sbsd.virginia.gov/faqs/) |
+| 19 | **Certificación SWaM de Virginia** (empresa de minoría) | Bajo para SEO (el directorio está detrás de un CAPTCHA); útil para contratos del estado | "There is no cost for certification in Virginia." | M (papeles de propiedad) | **Raúl** (51 % o más de dueños de minoría) | ⚠️ Leo cree que MAS ya la tiene (2026-12-07); falta ver el certificado | [sbsd.virginia.gov/certification-division](https://sbsd.virginia.gov/certification-division/), [faqs](https://sbsd.virginia.gov/faqs/) |
 | 20 | **Socios locales**: inspectores, agentes inmobiliarios, diseñadores, property managers ("trusted contractors") | Alto (local) | Gratis | A (relaciones) | **Raúl** da la lista de contactos; Claude prepara el correo (borrador H) | ☐ | — |
 
 ### Descartados o de poco valor (2026-12-07)
@@ -92,7 +92,7 @@ Medir: Search Console → Enlaces → "Sitios que más enlazan", una vez al mes.
 - [ ] **Seguro**: ¿responsabilidad civil de **$1,000,000 por ocurrencia** y workers' comp? Hardie y Owens Corning lo piden. Si sí, ¿hay certificado (COI) para enviar?
 - [ ] **Años en el negocio**: Andersen pide 3 o más. La licencia DPOR es de diciembre de 2015, pero "Founded in 2014" sigue sin confirmar (ver `preguntas-raul.md`).
 - [ ] **6 clientes de referencia** (Hardie).
-- [ ] **Propiedad**: ¿51 % o más en manos de personas de minoría (hispanos) con ciudadanía o residencia legal? Sirve para el directorio de minorías y para SWaM.
+- [ ] **Propiedad**: ¿51 % o más en manos de personas de minoría (hispanos) con ciudadanía o residencia legal? Sirve para el directorio de minorías y para SWaM. Leo cree que ya hay una certificación de minorías: pedir el certificado (emisor, número, vencimiento).
 - [ ] ¿Puede donar una obra o mano de obra a **Rebuilding Together**?
 - [ ] Contactos de **socios**: inspectores, agentes, diseñadores y property managers con quienes trabaje.
 - [ ] Una **foto del dueño o del equipo** y 2–3 frases de historia (para la prensa, VAHCC y Patch).
