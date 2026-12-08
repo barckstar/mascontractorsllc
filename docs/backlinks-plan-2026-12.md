@@ -205,3 +205,12 @@ Las dos se pagan en línea en su página (`/join/` y `/membership`). No hace fal
 > Website: https://mascontractors.com
 
 Regla: responder solo preguntas que encajen (remodelación, permisos, techos, decks, contratistas en Virginia). Nada de cifras de MAS (precios o "500+ proyectos") que no estén confirmadas.
+
+---
+
+## 5. Registro de avance
+
+- **2026-12-07:** Leo decidió registrar HARO, Qwoted y Patch con **info@mascontractors.com** y a nombre de **Raúl Torrico** (el dueño, que es a quien cita la prensa).
+  - HARO: suscripción gratis enviada con info@. Falta confirmar el correo de bienvenida en info@.
+  - Qwoted (Basic, gratis): formulario lleno ("I'm Looking to Earn Media" → "pitch myself", Raúl Torrico, info@). Faltan la contraseña, aceptar los términos y "Continue" (Leo).
+  - Patch Richmond: Patch generó con IA un borrador de ficha a partir de la web. Para editarlo pide cuenta (info@, Raúl Torrico; casilla de noticias desmarcada); falta la contraseña (Leo). **Antes de publicar hay que corregir el borrador:** quitar la dirección (Raúl no la quiere visible; dejar solo el área de servicio), el horario (dice lun–sáb 12 AM–11:59 PM; el real es lun–vie 8–5), "4.9-star Google rating" (no cuadra con Google), "family-owned", "over 11 years", "insured and bonded" y "on time and within budget" (sin confirmar), y revisar las preguntas frecuentes (la de pagos no puede llevar dinero de MAS).
