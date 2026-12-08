@@ -72,6 +72,18 @@ const nextConfig = {
                 destination: '/gallery',
                 permanent: true,
             },
+            // /index answered 200 with the home page, and the old language switcher
+            // (fixed in stripLocale) linked to /es/index, which Search Console lists as a 404.
+            {
+                source: '/index',
+                destination: '/',
+                permanent: true,
+            },
+            {
+                source: '/es/index',
+                destination: '/es',
+                permanent: true,
+            },
             // Legacy Cloudflare email protection link found in Search Console
             {
                 source: '/cdn-cgi/l/email-protection',
