@@ -41,6 +41,17 @@
 5. **Menciones en prensa local:** HARO, Qwoted y Patch (ver `backlinks-plan-2026-12.md`). Una nota que nombre a MAS como contratista de Richmond es justo el tipo de texto que ChatGPT resume.
 6. **Contenido que responde preguntas.** Los posts con fuente ya ayudan. ChatGPT cita páginas que responden directo ("¿necesito permiso para un deck en Chesterfield?"). La página de Chesterfield, que espera las obras de Raúl, sumaría mucho.
 
+## Avance
+
+- **2026-12-12, Bing Places:** reclamada por Leo, importando desde Google Business Profile (verificación instantánea, sincronización semanal). Se publicó con:
+  - dirección oculta, teléfono 833-4600 y horario de lunes a viernes, 8 a 5;
+  - los servicios reales; ya no salen calderas ni plomería.
+- **Ojo:** con la sincronización, **Google manda**. Lo que se corrija se corrige en el Perfil de Negocio de Google, no en Bing. Quedan en Google:
+  - **Descripción:** dice "family-owned", "insured", "11+ years" y "500 projects", todo sin prueba (ver `preguntas-raul.md`). Cambiarla es decisión de Raúl.
+  - **Categorías "Piedra y mampostería" y "Contratistas de suelos":** confirmar si MAS las hace; si no, quitarlas.
+  - **Fotos:** Bing no tiene ninguna. Sube 5 o más en Bing Places, o espera a que se sincronicen las de Google.
+- **ChatGPT no tiene un sistema para inscribir sitios.** La página oficial de OpenAI (platform.openai.com/docs/bots) solo habla de `robots.txt` y de sus IP. Lo que cuenta es Bing y dejar entrar a su robot, y las dos cosas ya están.
+
 ## Cómo medir (una vez al mes)
 
 Abrir ChatGPT en una ventana privada, sin sesión, y preguntar en inglés:
