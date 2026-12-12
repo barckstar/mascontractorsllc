@@ -52,6 +52,11 @@
   - **Fotos:** Bing no tiene ninguna. Sube 5 o más en Bing Places, o espera a que se sincronicen las de Google.
 - **ChatGPT no tiene un sistema para inscribir sitios.** La página oficial de OpenAI (platform.openai.com/docs/bots) solo habla de `robots.txt` y de sus IP. Lo que cuenta es Bing y dejar entrar a su robot, y las dos cosas ya están.
 
+- **2026-12-12, accesos de la empresa:**
+  - **Search Console:** info@ ya es propietario verificado, junto con la cuenta personal de Leo.
+  - **Bing Webmaster Tools:** info@ importó el sitio desde Search Console y lo ve con todos sus datos.
+- **Bing Webmaster → AI Performance (beta):** cuenta las veces que las IA de Microsoft y sus socios (Copilot y otros) citan el sitio. Del 6 nov al 10 dic de 2026 hubo **57 citas**, en días sueltos. Mirar aquí cada mes, junto con las preguntas de abajo.
+
 ## Cómo medir (una vez al mes)
 
 Abrir ChatGPT en una ventana privada, sin sesión, y preguntar en inglés:
