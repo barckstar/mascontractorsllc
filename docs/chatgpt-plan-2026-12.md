@@ -1,0 +1,59 @@
+# ChatGPT: estar indexados y que nos recomiende en Richmond — 2026-12-12
+
+## Lo que hay que saber primero
+
+- **Nadie puede garantizar el primer lugar en ChatGPT.** No se paga ni se pide: ChatGPT arma la respuesta buscando en la web en ese momento y resume lo que más fuentes repiten.
+- **Fuente:** la página oficial de OpenAI sobre sus robots (platform.openai.com/docs/bots, leída el 2026-12-12). Dice que `OAI-SearchBot` es el robot que pone sitios en las respuestas de búsqueda de ChatGPT, y que un sitio que lo bloquea no aparece. `GPTBot` es otro robot, el de entrenamiento.
+- **Cómo es hoy la respuesta.** Busqué en Bing "best general contractor richmond va" el 2026-12-12. Salen:
+  - el mapa de Bing, con Turner, Hunnicutt, TEEL y Virginia Foundation Solutions;
+  - Houzz ("Best 15 General Contractors in Richmond");
+  - Yelp ("The best 10…");
+  - una lista de generalcontractors.org.
+  - **MAS no aparece.** Las respuestas de ChatGPT para "recomiéndame un contratista" se parecen a esto: mapa, reseñas y listas de "los mejores".
+
+## Ya está hecho (no repetir)
+
+- `robots.txt` deja pasar a todos los robots, incluidos `OAI-SearchBot` y `GPTBot`. Lo comprobé en vivo: el servidor responde Vercel y no hay bloqueo de Cloudflare.
+- Sitemap, IndexNow (Bing) y `/llms.txt`.
+- JSON-LD de `GeneralContractor` con área de servicio, y los datos de contacto iguales en Google, Yelp, Houzz y BBB.
+- **2026-12-12:** quité de `/llms.txt` lo que no está verificado y que ChatGPT podría repetir como cierto:
+  - "Founded in 2014", "500+ projects" y "11+ years";
+  - "Certified James Hardie installer";
+  - "fully insured" y el seguro;
+  - la obra de Berkadia.
+
+  Puse "BBB Accredited", que sí está confirmado. Si Raúl manda las pruebas (ver `preguntas-raul.md`), esos datos se vuelven a poner.
+
+## Qué mueve la aguja, en orden
+
+1. **Reseñas: es lo que más pesa.** Hoy hay 11 en Google. Los que salen arriba tienen decenas.
+   - Pedir reseña al terminar cada obra, con el enlace `mascontractors.com/review` y los textos de `docs/mensaje-resenas.md`.
+   - Meta: 25–30 en Google y algunas en Yelp y Houzz.
+2. **Ficha de Bing Places (Leo/Raúl).** ChatGPT busca en la web, y en Bing ya existe nuestra ficha, copiada de Google. Tiene dos problemas:
+   - Dice "Wilkinson Terrace" como localidad.
+   - Entre los servicios lista cosas que MAS no hace: boiler repair, dryer repair, plumbing, dock and barn construction, electrical inspection.
+
+   Hay que reclamarla en bingplaces.com con la cuenta de Google de la empresa, corregir la ciudad a North Chesterfield y dejar solo los servicios reales.
+3. **Estar en las listas de "los mejores" de Richmond.** Son lo que ChatGPT cita:
+   - **Houzz y Yelp:** ya tenemos perfil. Les faltan reseñas.
+   - **Otras listas:** generalcontractors.org, Expertise.com, ThreeBest Rated y similares. Hay que revisar en cada sitio si aceptan postulaciones gratis antes de prometer nada. No pagar por "badges".
+4. **Ficha duplicada de BBB.** Bing todavía muestra la ficha vieja: 9000 Deerwater Ter, (804) 920-2569, "fundado 23 jul 2014". Hay que pedirle a BBB que la una con la ficha acreditada (ID 63417310), o que la cierre. Si no, ChatGPT puede dar el teléfono equivocado.
+5. **Menciones en prensa local:** HARO, Qwoted y Patch (ver `backlinks-plan-2026-12.md`). Una nota que nombre a MAS como contratista de Richmond es justo el tipo de texto que ChatGPT resume.
+6. **Contenido que responde preguntas.** Los posts con fuente ya ayudan. ChatGPT cita páginas que responden directo ("¿necesito permiso para un deck en Chesterfield?"). La página de Chesterfield, que espera las obras de Raúl, sumaría mucho.
+
+## Cómo medir (una vez al mes)
+
+Abrir ChatGPT en una ventana privada, sin sesión, y preguntar en inglés:
+
+- "best general contractor in Richmond VA"
+- "who should I hire for a kitchen remodel in Chesterfield VA"
+- "siding contractor Chesterfield VA"
+- "roofing contractor Richmond VA"
+- "deck builder Chesterfield VA permit"
+- "licensed Class A contractor Richmond VA"
+
+Anotar aquí si sale MAS, en qué lugar y qué fuentes cita ChatGPT. Las fuentes que cita dicen dónde conviene estar.
+
+| Fecha | Pregunta | ¿Sale MAS? | Lugar | Fuentes que cita |
+|---|---|---|---|---|
+| | | | | |
