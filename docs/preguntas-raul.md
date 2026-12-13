@@ -1,6 +1,6 @@
 # Pendientes para hablar con Raúl
 
-Actualizado: 2026-12-07. Marcar con [x] lo que se resuelva y anotar la respuesta al lado.
+Actualizado: 2026-12-12. Marcar con [x] lo que se resuelva y anotar la respuesta al lado.
 
 ## 1. Accesos (lo más urgente: sin esto no se puede avanzar)
 
@@ -28,11 +28,15 @@ Actualizado: 2026-12-07. Marcar con [x] lo que se resuelva y anotar la respuesta
 - [ ] **Contactos de socios:** inspectores, agentes inmobiliarios, diseñadores y property managers con quienes trabaje, para pedirles que enlacen a MAS en sus listas de contratistas de confianza.
 - [ ] **Rebuilding Together Richmond:** ¿puede MAS donar una obra o mano de obra? Sus socios salen con enlace en su web.
 
-## 3. Confirmar o quitar del sitio (`public/llms.txt`)
+## 3. Datos que se quitaron de `/llms.txt` el 2026-12-12 (vuelven solo con prueba)
 
-- [ ] "Founded in 2014" (la licencia DPOR es de diciembre de 2015).
-- [ ] "500+ projects".
-- [ ] "Certified James Hardie installer": desde el 2026-11-28 ya no sale en la página de siding; sigue en `llms.txt`. Si hay certificado, se vuelve a poner con su prueba.
+Se quitaron porque no había cómo comprobarlos y ChatGPT/Copilot leen ese archivo. Si Raúl manda la prueba, se vuelven a poner.
+
+- [ ] "Founded in 2014" (la licencia DPOR es de diciembre de 2015). ¿Cuál es el año real?
+- [ ] "500+ projects" y "11+ years".
+- [ ] "Fully insured": ¿hay certificado de seguro (COI)? (ver también la pregunta del seguro arriba).
+- [ ] "Certified James Hardie installer": ¿hay certificado?
+- [ ] "Berkadia project in Richmond": ¿es real y se puede nombrar?
 
 ## 4. Decisiones
 
@@ -54,3 +58,19 @@ Actualizado: 2026-12-07. Marcar con [x] lo que se resuelva y anotar la respuesta
 - [ ] **Facebook:** ¿ocultar la dirección (solo área de servicio) y poner horario?
 - [ ] **Reseñas de Google en vivo en el sitio:** falta una clave de Google Places creada desde la cuenta info@mascontractors.com (la cuenta de Gmail no tiene facturación activa).
 - [ ] **Tipografía Conthrax (títulos del sitio):** ¿se compró la licencia de uso web comercial?
+
+## 5. Perfil de Google, Bing y ChatGPT (2026-12-12)
+
+Contexto en `docs/chatgpt-plan-2026-12.md`. Bing Places ya está reclamado, pero copia todo del Perfil de Google una vez por semana: **lo que se corrija, se corrige en Google**.
+
+- [ ] **Nueva descripción del Perfil de Google:** aprobar el texto de `docs/descripcion-perfil-google.md` (678 de 750 caracteres, con traducción). Antes, confirmar estas 4 frases; si alguna no es cierta, se quita:
+  - [ ] ¿MAS hace obras **comerciales** hoy?
+  - [ ] ¿El presupuesto gratis se entrega **por escrito**?
+  - [ ] ¿MAS **tramita los permisos** del condado cuando la obra los necesita?
+  - [ ] ¿Atienden en **español**?
+- [ ] **Categorías del perfil:** hoy salen "Piedra y mampostería" y "Contratistas de suelos". ¿MAS hace esos trabajos? Si no, se quitan.
+- [ ] **Descripción actual:** dice "family-owned", "insured", "11+ years" y "500 projects". Si son ciertos, ¿hay prueba? Si no, quedan fuera con la descripción nueva.
+- [ ] **Ficha duplicada de BBB** (9000 Deerwater Ter, (804) 920-2569, "fundada el 23 jul 2014"): ¿autoriza pedir a BBB que la una a la acreditada o la cierre? Confunde a Google y a ChatGPT.
+- [ ] **Patch Richmond:** solo deja crear el perfil desde EE. UU. Raúl u otra persona de la oficina tiene que entrar con info@ para terminarlo (el borrador está guardado sin publicar).
+- [ ] **Foto de Raúl** (de frente, fondo neutro) para su perfil de experto en Qwoted.
+- [ ] **Reseñas:** pedir a cada cliente al terminar la obra con el enlace `mascontractors.com/review` (textos en `docs/mensaje-resenas.md`). Es lo que más pesa para que ChatGPT y Google lo recomienden.
