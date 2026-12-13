@@ -679,7 +679,7 @@ html[lang="es"] :is(h1, h2, h3) {
   }
 }
 
-/* Hero copy rise on service pages: transform only, so the text is visible (and counts
+/* Hero copy rise (service pages, /services, /gallery): transform only, so the text is visible (and counts
    as LCP) from the first paint, before React loads. */
 .hero-rise {
   animation: hero-rise 0.7s ease-out both;

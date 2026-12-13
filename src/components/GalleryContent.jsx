@@ -36,12 +36,8 @@ export default function GalleryContent({ gallery }) {
                     )}
                     <div className="absolute inset-0 bg-gradient-to-b from-[#1e1e1e] via-[#1e1e1e]/90 to-[#1e1e1e]" />
                 </div>
-                <m.div
-                    initial={{ opacity: 0, y: -20 }}
-                    animate={{ opacity: 1, y: 0 }}
-                    transition={{ duration: 0.8 }}
-                    className="relative text-center"
-                >
+                {/* CSS rise (no opacity:0 waiting for React): the H1 paints with the HTML. */}
+                <div className="hero-rise relative text-center">
                     <h1 className="font-contrax text-5xl md:text-7xl font-medium text-[#9fe300] mb-4 tracking-wider mt-44 md:mt-32 lg:mt-36">
                         <span className="mb-4 block font-body text-sm font-semibold normal-case tracking-normal text-gray-300 md:text-base">{common.h1Gallery}</span>{" "}
                         {g.title}
@@ -50,7 +46,7 @@ export default function GalleryContent({ gallery }) {
                     <p className="mt-6 text-gray-400 text-lg font-body tracking-wide">
                         {g.subtitle}
                     </p>
-                </m.div>
+                </div>
             </div>
 
             {/* Category Filter */}
