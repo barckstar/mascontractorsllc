@@ -49,7 +49,7 @@
 - **Ojo:** con la sincronización, **Google manda**. Lo que se corrija se corrige en el Perfil de Negocio de Google, no en Bing. Quedan en Google:
   - **Descripción:** dice "family-owned", "insured", "11+ years" y "500 projects", todo sin prueba (ver `preguntas-raul.md`). Cambiarla es decisión de Raúl.
   - **Categorías "Piedra y mampostería" y "Contratistas de suelos":** confirmar si MAS las hace; si no, quitarlas.
-  - **Fotos:** Bing no tiene ninguna. Sube 5 o más en Bing Places, o espera a que se sincronicen las de Google.
+  - **Fotos:** ✅ 2026-12-12: subidas 8 fotos de obra a Bing Places (cocina, 2 baños, ampliación, deck, techo, siding y molduras; copia sin metadatos en `negocio/bing-places-fotos/`). Están junto a los 3 logos que ya venían de Google.
 - **ChatGPT no tiene un sistema para inscribir sitios.** La página oficial de OpenAI (platform.openai.com/docs/bots) solo habla de `robots.txt` y de sus IP. Lo que cuenta es Bing y dejar entrar a su robot, y las dos cosas ya están.
 
 - **2026-12-12, accesos de la empresa:**
