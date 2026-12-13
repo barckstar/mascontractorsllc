@@ -72,4 +72,13 @@ Anotar aquí si sale MAS, en qué lugar y qué fuentes cita ChatGPT. Las fuentes
 
 | Fecha | Pregunta | ¿Sale MAS? | Lugar | Fuentes que cita |
 |---|---|---|---|---|
-| | | | | |
+| 2026-12-13 | "what do you know about MAS Contractors LLC…" (marca) | Sí, ficha completa | — | mascontractors.com (home, about, services, gallery, contact), BBB, DPOR, BuildZoom |
+| 2026-12-13 | "best general contractor in Richmond VA" | No | — | Mapa: VIVO (5.0/128), James River Construction (4.9/27), AHG (4.8/63), Ryson (5.0/43), HomeTek (5.0/28) |
+| 2026-12-13 | "who should I hire for a kitchen remodel in Chesterfield VA" | No | — | Dreamworkers (5.0/31), PCS Contracting (5.0/14), Revest (5.0/28), James River Remodeling (5.0/24) |
+
+**Lectura del 2026-12-13 (ChatGPT sin sesión):**
+- **Indexado: sí.** Con el nombre de la empresa, ChatGPT lee el sitio y lo cita, con BBB y DPOR.
+- **Recomendado: todavía no.** Todos los recomendados tienen 5.0 o 4.9 y **entre 14 y 128 reseñas**. MAS tiene 11 con 4.9. La palanca sigue siendo las reseñas.
+- **Lo que ChatGPT repite del sitio y no está verificado:** "family-owned", "11+ years", "hundreds of projects", "licensed and insured" (About, home y metadescripciones en `dictionaries/*.json`) y el pago "50% upfront, 50% upon completion", que ChatGPT presentó como algo a revisar. En `/llms.txt` ya se quitaron, pero el sitio los sigue diciendo. Decisión pendiente con Raúl (`preguntas-raul.md`).
+- También publicó la dirección (411 Branchway Rd, Suite 107), que sale del sitio (pie, contacto, mapa), y los dos teléfonos directos de `business.js`.
+- Atribuyó a BBB la licencia **2705159724**; la real es **2705159124**. No se pudo abrir BBB (verificación anti-robots). Revisarlo con la cuenta info@; si BBB tiene el número mal, pedir la corrección.

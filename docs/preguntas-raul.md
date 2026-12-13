@@ -74,3 +74,5 @@ Contexto en `docs/chatgpt-plan-2026-12.md`. Bing Places ya está reclamado, pero
 - [ ] **Patch Richmond:** solo deja crear el perfil desde EE. UU. Raúl u otra persona de la oficina tiene que entrar con info@ para terminarlo (el borrador está guardado sin publicar).
 - [ ] **Foto de Raúl** (de frente, fondo neutro) para su perfil de experto en Qwoted.
 - [ ] **Reseñas:** pedir a cada cliente al terminar la obra con el enlace `mascontractors.com/review` (textos en `docs/mensaje-resenas.md`). Es lo que más pesa para que ChatGPT y Google lo recomienden.
+- [ ] **Lo que el sitio dice de MAS y ChatGPT repite (2026-12-13):** "family-owned", "11+ years", "hundreds of projects", "licensed and insured" y la forma de pago "50% upfront, 50% upon completion". ¿Es cierto cada uno? ¿Se quiere publicar la forma de pago? Lo que no se confirme se quita del sitio. Del seguro, pedir el certificado (COI).
+- [ ] **Dirección y teléfonos directos en el sitio:** el sitio publica 411 Branchway Rd, Suite 107 y los teléfonos (540) 376-4453 y (804) 593-9468, y ChatGPT los muestra. Raúl pidió ocultar la dirección en los directorios: ¿también en el sitio?
