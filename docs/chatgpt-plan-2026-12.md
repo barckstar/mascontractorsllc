@@ -82,3 +82,36 @@ Anotar aquí si sale MAS, en qué lugar y qué fuentes cita ChatGPT. Las fuentes
 - **Lo que ChatGPT repite del sitio y no está verificado:** "family-owned", "11+ years", "hundreds of projects", "licensed and insured" (About, home y metadescripciones en `dictionaries/*.json`) y el pago "50% upfront, 50% upon completion", que ChatGPT presentó como algo a revisar. En `/llms.txt` ya se quitaron, pero el sitio los sigue diciendo. Decisión pendiente con Raúl (`preguntas-raul.md`).
 - También publicó la dirección (411 Branchway Rd, Suite 107), que sale del sitio (pie, contacto, mapa), y los dos teléfonos directos de `business.js`.
 - Atribuyó a BBB la licencia **2705159724**; la real es **2705159124**. No se pudo abrir BBB (verificación anti-robots). Revisarlo con la cuenta info@; si BBB tiene el número mal, pedir la corrección.
+
+## Medición por servicio en varias IA — 2026-12-13
+
+Todas sin sesión, en inglés salvo la última. "No" = MAS no aparece en la respuesta.
+
+| Pregunta | ChatGPT | Gemini | Perplexity |
+|---|---|---|---|
+| best general contractor in Richmond VA | No (VIVO, James River, AHG, Ryson, HomeTek) | No (Cleanstone, Tredegar, McIntyre…) | No (R.J. Tilley, James River, Classic) |
+| **general contractor North Chesterfield VA** | **Sí, 3.º** (Parkline, RMT, **MAS**, PCS, Pro Tech) | No (Parkline, Adlich, Quality Remodeling…) | No (JP's Exteriors, Timber Creek…) |
+| kitchen remodeling contractor Richmond VA | No (VIVO, Kitchen and Bath Expo, Leo Lantz…) | No (Custom Kitchens, Leo Lantz, R.J. Tilley…) | — |
+| who should I hire for a kitchen remodel in Chesterfield VA | No (Dreamworkers, PCS, Revest…) | — | — |
+| bathroom remodeling contractor Chesterfield VA | No (PCS, Revest, Parkline, Dreamworkers…) | No (McIntyre, R.J. Tilley, DesignLine) | — |
+| roofing contractor Richmond VA | No (Retex, Pyramid, Davidson, Mighty Dog…) | — | — |
+| home addition contractor Richmond VA | No (VIVO, James River, Lane Homes…) | — | — |
+| deck builder Chesterfield VA | No (Stoneridge, Sam's Fence & Deck, HD Decks…) | — | — |
+| siding contractor Chesterfield VA | No (Advanced Home Exteriors, Broman, Ideal Siding…) | No (Mike's, Blue Ridge, RETEX…) | — |
+| window replacement contractor Richmond VA | No (Richmond Window Corp, Kemp, Window Depot…) | — | — |
+| exterior door installation contractor Richmond VA | No (Window Depot, Homefix, Broman…) | — | — |
+| trim and finish carpentry contractor Richmond VA | No (Heartwood, Pleasant House, The Finishing Co.…) | — | — |
+| tile installation contractor Richmond VA | No (Neres Tile, Premier Tile, Erskin's…) | — | — |
+| **contratista que hable español para remodelar mi casa en Richmond VA** | No (Impeccable Remodeling, KUBIC, Revest, Aztec) | **Sí, 2.º** (Funez, **MAS**, Reyes) | sin cuenta no responde |
+
+Copilot ya no deja preguntar sin sesión; para Copilot vale el informe AI Performance de Bing Webmaster.
+
+**Qué dice esto:**
+- **Las IA arman la lista con las fichas de mapa** (nombre, estrellas, cantidad de reseñas, categoría). En cada servicio ganan los **especialistas** con categoría propia (techadores, ventanas, azulejo, decks) y **14 a 128 reseñas**. Con 11 reseñas y categoría "contratista general", MAS no va a entrar en el top 3 de cada oficio a corto plazo.
+- **Donde ya entra:** "contratista general" + **North Chesterfield** (donde está la oficina) y **en español**. Son los dos frentes más realistas para el top 3.
+- **Español:** ChatGPT eligió a Impeccable Remodeling porque su ficha dice "Hablamos español". La descripción nueva del Perfil de Google ya lo dice; aprobarla ayuda aquí directamente.
+- **Para cada servicio:** las reseñas que nombran el trabajo ("nos remodelaron el baño", "cambiaron el techo") hacen que la ficha cuente para esa búsqueda. Al pedir la reseña se puede sugerir que cuenten qué obra se hizo (sin dictar el texto ni dar nada a cambio).
+- **Errores que las IA repiten:**
+  - **Licencia 2705159724 "según BBB"** — lo dicen ChatGPT y Gemini por separado, así que es casi seguro que la ficha de BBB tiene el número mal (el real es **2705159124**). Corregirlo en BBB con la cuenta info@.
+  - Gemini inventó "bonded" y "más de 100 reseñas de Google"; el sitio no lo dice (hoy son 11). No se puede corregir directamente; se corrige con más fuentes que digan lo mismo y bien.
+  - Las dos repiten "50% upfront, 50% upon completion" del sitio.
