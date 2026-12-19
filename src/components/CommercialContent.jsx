@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { BUSINESS } from "@/content/business";
 import { localePath } from "@/i18n/config";
-import { Blueprint, IsoBuilding, Ticker, TiltPhotos, SpecNum } from "./fx";
+import { Blueprint, BuildScene, Ticker, TiltPhotos, SpecNum } from "./fx";
 
 // Commercial construction landing page (server component, no client JS).
 // Facts only from verified sources: DPOR license lookup (Class A, CBC + RBC
@@ -43,8 +43,8 @@ export default function CommercialContent({ lang, t }) {
                             </a>
                         </div>
                     </div>
-                    <div className="relative -my-12 scale-[0.7] sm:my-0 sm:scale-100">
-                        <IsoBuilding floors={t.floors} plate={230} gap={52} />
+                    <div className="relative -my-14 scale-[0.75] sm:my-0 sm:scale-90 xl:scale-100">
+                        <BuildScene steps={t.buildSteps} pauseLabel={t.pauseAnimation} />
                     </div>
                 </div>
 

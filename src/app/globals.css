@@ -852,70 +852,137 @@ html[lang="es"] :is(h1, h2, h3) {
   mask-image: radial-gradient(ellipse at center, #000 30%, transparent 75%);
 }
 
-/* Isometric building: a stack of floor plates. --i is the floor index (0 = ground). */
+/* Commercial building that builds itself in five stages (BuildScene in fx.jsx):
+   1 ground, 2 foundation slab, 3 tilt-up walls, 4 roof + rooftop unit,
+   5 windows and doors. Every face carries its finished transform in --to and
+   its starting one in --from; one keyframe per stage moves it between the two.
+   The loop runs forward then backward (alternate), so the building assembles,
+   holds, and comes apart in reverse order. Default (reduced motion) = the
+   finished building, still. A pause checkbox stops it (WCAG 2.2.2). */
 .fx-iso {
   perspective: 1400px;
 }
 .fx-iso-stage {
   position: relative;
-  width: var(--plate, 220px);
-  height: var(--plate, 220px);
+  width: 280px;
+  height: 280px;
   transform-style: preserve-3d;
-  transform: rotateX(58deg) rotateZ(-42deg);
+  transform: rotateX(58deg) rotateZ(-38deg);
 }
-.fx-floor {
+.fx-face {
   position: absolute;
-  inset: 0;
-  transform: translateZ(calc(var(--i) * var(--gap, 46px)));
-  border: 1.5px solid rgba(159, 227, 0, 0.75);
-  border-radius: 6px;
-  background:
-    linear-gradient(rgba(159, 227, 0, 0.12) 1px, transparent 1px) 0 0 / 22px 22px,
-    linear-gradient(90deg, rgba(159, 227, 0, 0.12) 1px, transparent 1px) 0 0 / 22px 22px,
-    rgba(20, 20, 20, 0.72);
-  box-shadow: 0 0 30px rgba(159, 227, 0, 0.18), inset 0 0 24px rgba(159, 227, 0, 0.08);
+  transform: var(--to);
 }
-.fx-floor-top {
-  background:
-    linear-gradient(135deg, rgba(159, 227, 0, 0.35), rgba(159, 227, 0, 0.05)),
-    rgba(20, 20, 20, 0.8);
-}
-/* Corner columns: vertical lines standing up from the ground plate. */
-.fx-column {
-  position: absolute;
-  width: 2px;
-  margin-left: -1px;
+.fx-face-x {
   transform-origin: 50% 0;
-  transform: rotateX(90deg);
-  background: linear-gradient(to bottom, rgba(159, 227, 0, 0.7), rgba(159, 227, 0, 0.15));
+}
+.fx-face-y {
+  transform-origin: 0 50%;
+}
+.fx-ground {
+  border: 1px solid rgba(159, 227, 0, 0.25);
+  border-radius: 12px;
+  background:
+    linear-gradient(rgba(159, 227, 0, 0.1) 1px, transparent 1px) 0 0 / 20px 20px,
+    linear-gradient(90deg, rgba(159, 227, 0, 0.1) 1px, transparent 1px) 0 0 / 20px 20px,
+    radial-gradient(circle at 50% 50%, rgba(159, 227, 0, 0.12), transparent 70%),
+    #171717;
+  box-shadow: 0 40px 80px rgba(0, 0, 0, 0.55);
+}
+.fx-slab {
+  border: 1px solid rgba(159, 227, 0, 0.55);
+  background: rgba(70, 70, 70, 0.9);
+}
+.fx-wall {
+  border: 1.5px solid rgba(159, 227, 0, 0.8);
+  background: rgba(18, 18, 18, 0.6);
+  box-shadow: inset 0 0 22px rgba(159, 227, 0, 0.12);
+}
+.fx-roof {
+  border: 1.5px solid rgba(159, 227, 0, 0.85);
+  background: linear-gradient(135deg, rgba(159, 227, 0, 0.38), rgba(159, 227, 0, 0.08)), rgba(20, 20, 20, 0.85);
+}
+.fx-unit {
+  border: 1px solid rgba(159, 227, 0, 0.7);
+  background: #2b2b2b;
+}
+.fx-win {
+  position: absolute;
+  border: 1px solid rgba(159, 227, 0, 0.85);
+  background:
+    repeating-linear-gradient(90deg, transparent 0 17px, rgba(159, 227, 0, 0.85) 17px 18px),
+    rgba(159, 227, 0, 0.26);
+  box-shadow: 0 0 12px rgba(159, 227, 0, 0.35);
+}
+.fx-win-v {
+  background:
+    repeating-linear-gradient(0deg, transparent 0 17px, rgba(159, 227, 0, 0.85) 17px 18px),
+    rgba(159, 227, 0, 0.26);
+}
+.fx-door {
+  position: absolute;
+  border: 1.5px solid #9fe300;
+  background: linear-gradient(90deg, #0e0e0e 49%, rgba(159, 227, 0, 0.9) 49% 51%, #0e0e0e 51%);
+}
+.fx-dot {
+  display: inline-block;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #9fe300;
+  box-shadow: 0 0 8px #9fe300;
+}
+/* Pause control: only shown when there is motion to pause. */
+.fx-pause-ctl {
+  display: none;
+}
+.fx-pause:focus-visible + .fx-pause-ctl {
+  outline: 2px solid #9fe300;
+  outline-offset: 3px;
+}
+.fx-icon-play,
+.fx-pause:checked + .fx-pause-ctl .fx-icon-pause {
+  display: none;
+}
+.fx-pause:checked + .fx-pause-ctl .fx-icon-play {
+  display: inline;
 }
 @media (prefers-reduced-motion: no-preference) {
-  .fx-floor {
-    animation: fx-floor-in 0.9s cubic-bezier(0.2, 0.8, 0.2, 1) both;
-    animation-delay: calc(0.25s + var(--i) * 0.22s);
+  .fx-pause-ctl {
+    display: inline-flex;
   }
-  .fx-column {
-    animation: fx-column-in 0.8s ease-out 0.2s both;
-  }
-  .fx-iso-stage {
-    animation: fx-iso-turn 2.6s cubic-bezier(0.2, 0.8, 0.2, 1) both;
-  }
-}
-@keyframes fx-floor-in {
-  from {
-    opacity: 0;
-    transform: translateZ(calc(var(--i) * var(--gap, 46px) + 160px));
+  .fx-build .fx-s1 { animation: fx-s1 11s ease-in-out infinite alternate both; }
+  .fx-build .fx-s2 { animation: fx-s2 11s ease-in-out infinite alternate both; }
+  .fx-build .fx-s3 { animation: fx-s3 11s ease-in-out infinite alternate both; }
+  .fx-build .fx-s4 { animation: fx-s4 11s ease-in-out infinite alternate both; }
+  .fx-build .fx-s5 { animation: fx-s5 11s ease-in-out infinite alternate both; }
+  .fx-build:has(.fx-pause:checked) [class*="fx-s"] {
+    animation-play-state: paused;
   }
 }
-@keyframes fx-column-in {
-  from {
-    opacity: 0;
-  }
+/* Each stage: hidden at --from, appears, moves to --to, then holds. */
+@keyframes fx-s1 {
+  0%, 2% { opacity: 0; transform: var(--from); }
+  12% { opacity: 1; transform: var(--to); }
 }
-@keyframes fx-iso-turn {
-  from {
-    transform: rotateX(58deg) rotateZ(-70deg);
-  }
+@keyframes fx-s2 {
+  0%, 12% { opacity: 0; transform: var(--from); }
+  15% { opacity: 1; transform: var(--from); }
+  24% { transform: var(--to); }
+}
+@keyframes fx-s3 {
+  0%, 24% { opacity: 0; transform: var(--from); }
+  27% { opacity: 1; transform: var(--from); }
+  42% { transform: var(--to); }
+}
+@keyframes fx-s4 {
+  0%, 42% { opacity: 0; transform: var(--from); }
+  45% { opacity: 1; transform: var(--from); }
+  55% { transform: var(--to); }
+}
+@keyframes fx-s5 {
+  0%, 55% { opacity: 0; transform: var(--from); }
+  66% { opacity: 1; transform: var(--to); }
 }
 
 /* 3D map tile with a floating pin and pulse rings (Chesterfield hero). */

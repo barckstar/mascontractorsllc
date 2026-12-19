@@ -1311,11 +1311,14 @@
     "lead": "MAS Contractors LLC tiene licencia de contratista Clase A de Virginia con la especialidad de Edificación Comercial (CBC). Desde nuestra oficina en North Chesterfield hacemos techos comerciales, acondicionamiento de interiores y trabajos de exterior en Richmond, el condado de Chesterfield, Henrico y alrededores.",
     "ctaEstimate": "Pida un presupuesto gratis",
     "ctaCall": "Llame al",
-    "floors": [
-      "Interiores",
-      "Envolvente",
-      "Techos"
+    "buildSteps": [
+      "Terreno",
+      "Cimientos",
+      "Muros",
+      "Techo",
+      "Ventanas y puertas"
     ],
+    "pauseAnimation": "Pausar animación",
     "specs": [
       {
         "value": "Clase A",

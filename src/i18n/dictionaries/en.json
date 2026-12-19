@@ -1311,11 +1311,14 @@
     "lead": "MAS Contractors LLC holds a Virginia Class A contractor license with the Commercial Building (CBC) specialty. From our office in North Chesterfield we take on commercial roofing, interior build-outs and exterior work in Richmond, Chesterfield County, Henrico and the surrounding area.",
     "ctaEstimate": "Request a Free Estimate",
     "ctaCall": "Call",
-    "floors": [
-      "Interiors",
-      "Envelope",
-      "Roof systems"
+    "buildSteps": [
+      "Ground",
+      "Foundation",
+      "Walls",
+      "Roof",
+      "Windows & doors"
     ],
+    "pauseAnimation": "Pause animation",
     "specs": [
       {
         "value": "Class A",
