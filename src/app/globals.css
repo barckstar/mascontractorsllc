@@ -831,3 +831,266 @@ html[lang="es"] :is(h1, h2, h3) {
     transform: scaleX(0);
   }
 }
+
+/* ───────────────────────── Page "personality" effects (fx-*) ─────────────────────────
+   Shared by the commercial and Chesterfield pages (components/fx.jsx). Pure CSS 3D:
+   no WebGL, no JS, so it costs nothing on the main thread. Rules followed:
+   - only transform/opacity animate (compositor);
+   - every animation plays once (no endless loops that would need a pause button);
+   - motion lives inside prefers-reduced-motion: no-preference, so the default is
+     the finished, static scene;
+   - scroll-driven effects are progressive enhancement behind @supports. */
+
+/* Blueprint grid behind a hero, fading out at the edges. */
+.fx-blueprint {
+  background-image:
+    linear-gradient(rgba(159, 227, 0, 0.07) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(159, 227, 0, 0.07) 1px, transparent 1px),
+    linear-gradient(rgba(159, 227, 0, 0.035) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(159, 227, 0, 0.035) 1px, transparent 1px);
+  background-size: 96px 96px, 96px 96px, 24px 24px, 24px 24px;
+  mask-image: radial-gradient(ellipse at center, #000 30%, transparent 75%);
+}
+
+/* Isometric building: a stack of floor plates. --i is the floor index (0 = ground). */
+.fx-iso {
+  perspective: 1400px;
+}
+.fx-iso-stage {
+  position: relative;
+  width: var(--plate, 220px);
+  height: var(--plate, 220px);
+  transform-style: preserve-3d;
+  transform: rotateX(58deg) rotateZ(-42deg);
+}
+.fx-floor {
+  position: absolute;
+  inset: 0;
+  transform: translateZ(calc(var(--i) * var(--gap, 46px)));
+  border: 1.5px solid rgba(159, 227, 0, 0.75);
+  border-radius: 6px;
+  background:
+    linear-gradient(rgba(159, 227, 0, 0.12) 1px, transparent 1px) 0 0 / 22px 22px,
+    linear-gradient(90deg, rgba(159, 227, 0, 0.12) 1px, transparent 1px) 0 0 / 22px 22px,
+    rgba(20, 20, 20, 0.72);
+  box-shadow: 0 0 30px rgba(159, 227, 0, 0.18), inset 0 0 24px rgba(159, 227, 0, 0.08);
+}
+.fx-floor-top {
+  background:
+    linear-gradient(135deg, rgba(159, 227, 0, 0.35), rgba(159, 227, 0, 0.05)),
+    rgba(20, 20, 20, 0.8);
+}
+/* Corner columns: vertical lines standing up from the ground plate. */
+.fx-column {
+  position: absolute;
+  width: 2px;
+  margin-left: -1px;
+  transform-origin: 50% 0;
+  transform: rotateX(90deg);
+  background: linear-gradient(to bottom, rgba(159, 227, 0, 0.7), rgba(159, 227, 0, 0.15));
+}
+@media (prefers-reduced-motion: no-preference) {
+  .fx-floor {
+    animation: fx-floor-in 0.9s cubic-bezier(0.2, 0.8, 0.2, 1) both;
+    animation-delay: calc(0.25s + var(--i) * 0.22s);
+  }
+  .fx-column {
+    animation: fx-column-in 0.8s ease-out 0.2s both;
+  }
+  .fx-iso-stage {
+    animation: fx-iso-turn 2.6s cubic-bezier(0.2, 0.8, 0.2, 1) both;
+  }
+}
+@keyframes fx-floor-in {
+  from {
+    opacity: 0;
+    transform: translateZ(calc(var(--i) * var(--gap, 46px) + 160px));
+  }
+}
+@keyframes fx-column-in {
+  from {
+    opacity: 0;
+  }
+}
+@keyframes fx-iso-turn {
+  from {
+    transform: rotateX(58deg) rotateZ(-70deg);
+  }
+}
+
+/* 3D map tile with a floating pin and pulse rings (Chesterfield hero). */
+.fx-map {
+  perspective: 1200px;
+}
+.fx-map-tile {
+  position: relative;
+  width: var(--tile, 280px);
+  height: var(--tile, 280px);
+  transform-style: preserve-3d;
+  transform: rotateX(60deg) rotateZ(-30deg);
+  border: 1.5px solid rgba(159, 227, 0, 0.6);
+  border-radius: 18px;
+  background:
+    radial-gradient(circle at 50% 50%, rgba(159, 227, 0, 0.22), transparent 55%),
+    linear-gradient(rgba(159, 227, 0, 0.12) 1px, transparent 1px) 0 0 / 28px 28px,
+    linear-gradient(90deg, rgba(159, 227, 0, 0.12) 1px, transparent 1px) 0 0 / 28px 28px,
+    #161616;
+  box-shadow: 0 40px 80px rgba(0, 0, 0, 0.6), 0 0 40px rgba(159, 227, 0, 0.12);
+}
+/* Roads: two thin bands crossing the tile. */
+.fx-map-tile::before,
+.fx-map-tile::after {
+  content: "";
+  position: absolute;
+  background: rgba(255, 255, 255, 0.12);
+}
+.fx-map-tile::before {
+  left: 0;
+  right: 0;
+  top: 58%;
+  height: 6px;
+  transform: rotate(-8deg);
+}
+.fx-map-tile::after {
+  top: 0;
+  bottom: 0;
+  left: 38%;
+  width: 6px;
+  transform: rotate(12deg);
+}
+.fx-map-ring {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 46%;
+  aspect-ratio: 1;
+  translate: -50% -50%;
+  border: 1.5px solid rgba(159, 227, 0, 0.7);
+  border-radius: 50%;
+}
+.fx-map-ring + .fx-map-ring {
+  width: 80%;
+  border-color: rgba(159, 227, 0, 0.35);
+}
+/* The pin stands upright with its tip on the tile's center. */
+.fx-map-pin {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 64px;
+  height: 86px;
+  margin: -84px 0 0 -32px;
+}
+.fx-map-pin svg {
+  width: 100%;
+  height: 100%;
+  filter: drop-shadow(0 0 18px rgba(159, 227, 0, 0.55));
+}
+@media (prefers-reduced-motion: no-preference) {
+  .fx-map-tile {
+    animation: fx-map-in 1.4s cubic-bezier(0.2, 0.8, 0.2, 1) both;
+  }
+  .fx-map-pin svg {
+    animation: fx-pin-drop 0.9s cubic-bezier(0.3, 1.4, 0.5, 1) 0.9s both;
+  }
+  .fx-map-ring {
+    animation: fx-ring 1.8s ease-out 1.3s 3 both;
+  }
+  .fx-map-ring + .fx-map-ring {
+    animation-delay: 1.7s;
+  }
+}
+@keyframes fx-map-in {
+  from {
+    opacity: 0;
+    transform: rotateX(75deg) rotateZ(-60deg) scale(0.8);
+  }
+}
+@keyframes fx-pin-drop {
+  from {
+    opacity: 0;
+    transform: translateY(-90px);
+  }
+}
+@keyframes fx-ring {
+  from {
+    opacity: 0;
+    scale: 0.3;
+  }
+}
+
+/* Photos tilted in 3D that straighten on hover. */
+.fx-tilt-row {
+  perspective: 1600px;
+}
+.fx-tilt {
+  transform-style: preserve-3d;
+  rotate: y 0deg;
+  translate: 0 0;
+  scale: 1;
+  transition: rotate 0.6s cubic-bezier(0.2, 0.8, 0.2, 1), scale 0.6s cubic-bezier(0.2, 0.8, 0.2, 1),
+    translate 0.6s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+@media (min-width: 768px) {
+  .fx-tilt {
+    rotate: y var(--ry, 0deg);
+    translate: 0 var(--ty, 0px);
+  }
+}
+.fx-tilt:hover,
+.fx-tilt:focus-within {
+  rotate: y 0deg;
+  translate: 0 -8px;
+  scale: 1.03;
+}
+
+/* Trades/places strip that slides sideways as the page scrolls (no autoplay). */
+.fx-ticker {
+  overflow: clip;
+}
+.fx-ticker-track {
+  display: flex;
+  gap: 3rem;
+  width: max-content;
+}
+@supports ((animation-timeline: view()) and (animation-range: entry)) {
+  @media (prefers-reduced-motion: no-preference) {
+    .fx-ticker-track {
+      animation: fx-ticker linear both;
+      animation-timeline: view();
+      animation-range: cover;
+    }
+  }
+}
+@keyframes fx-ticker {
+  from {
+    translate: 0 0;
+  }
+  to {
+    translate: -35% 0;
+  }
+}
+
+/* Sections that rise into place as they scroll into view. Content is visible
+   by default; only supporting browsers with motion allowed get the effect. */
+@supports ((animation-timeline: view()) and (animation-range: entry)) {
+  @media (prefers-reduced-motion: no-preference) {
+    .fx-rise {
+      animation: fx-rise linear both;
+      animation-timeline: view();
+      animation-range: entry 0% entry 60%;
+    }
+  }
+}
+@keyframes fx-rise {
+  from {
+    opacity: 0.2;
+    translate: 0 48px;
+  }
+}
+
+/* Outlined spec numbers ("01", "MAS-02"…). */
+.fx-outline-num {
+  color: transparent;
+  -webkit-text-stroke: 1px rgba(159, 227, 0, 0.55);
+}

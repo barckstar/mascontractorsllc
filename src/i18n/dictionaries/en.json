@@ -426,7 +426,8 @@
     ],
     "button": "GET A FREE ESTIMATE",
     "ready": "Ready to start your project? Let's talk.",
-    "areaLink": "Contractor in Chesterfield County"
+    "areaLink": "Contractor in Chesterfield County",
+    "expertiseLink": "Commercial construction"
   },
   "certifications": {
     "dporAlt": "DPOR License - Virginia Contractor",
@@ -795,6 +796,10 @@
         "title": "Services"
       },
       {
+        "url": "/commercial-construction",
+        "title": "Commercial Construction"
+      },
+      {
         "url": "/chesterfield-va",
         "title": "Chesterfield County, VA"
       },
@@ -963,7 +968,9 @@
       "blogEyebrow": "Blog · Richmond, VA",
       "servicesEyebrow": "Services · Richmond, VA",
       "chesterfield": "General contractor in Chesterfield County",
-      "chesterfieldEyebrow": "North Chesterfield, VA"
+      "chesterfieldEyebrow": "North Chesterfield, VA",
+      "commercial": "Commercial construction, Class A licensed",
+      "commercialEyebrow": "Commercial · Richmond, VA"
     },
     "privacy": {
       "title": "Privacy Policy | MAS Contractors LLC",
@@ -978,6 +985,17 @@
         "Remodeling Contractor Chesterfield County",
         "Midlothian VA Contractor",
         "Chesterfield County Building Permit"
+      ]
+    },
+    "commercial": {
+      "title": "Commercial Contractor in Richmond, VA | MAS Contractors",
+      "description": "Class A licensed commercial contractor (CBC) in Richmond, VA: commercial roofing, interior build-outs and exteriors. Office in North Chesterfield.",
+      "keywords": [
+        "Commercial Contractor Richmond VA",
+        "Commercial General Contractor Richmond",
+        "Commercial Roofing Richmond VA",
+        "Office Build-Out Richmond VA",
+        "Class A Contractor Richmond"
       ]
     }
   },
@@ -1285,6 +1303,172 @@
     "sources": {
       "permits": "https://www.chesterfield.gov/4030/Residential-Permits-and-Inspections-Proc",
       "residential": "https://www.chesterfield.gov/4361/Residential-Construction"
+    }
+  },
+  "commercialPage": {
+    "eyebrow": "Commercial Construction · Richmond, VA",
+    "h1": "Commercial Contractor in Richmond, VA",
+    "lead": "MAS Contractors LLC holds a Virginia Class A contractor license with the Commercial Building (CBC) specialty. From our office in North Chesterfield we take on commercial roofing, interior build-outs and exterior work in Richmond, Chesterfield County, Henrico and the surrounding area.",
+    "ctaEstimate": "Request a Free Estimate",
+    "ctaCall": "Call",
+    "floors": [
+      "Interiors",
+      "Envelope",
+      "Roof systems"
+    ],
+    "specs": [
+      {
+        "value": "Class A",
+        "label": "Virginia contractor license"
+      },
+      {
+        "value": "CBC · RBC",
+        "label": "Commercial and residential building specialties"
+      },
+      {
+        "value": "BBB",
+        "label": "Accredited Business"
+      },
+      {
+        "value": "Free",
+        "label": "Site visit and estimate"
+      }
+    ],
+    "specsNote": "License specialties as shown on the DPOR license lookup, checked December 18, 2026.",
+    "verifyLicense": "Verify the license on DPOR",
+    "buildTitle": "What we build",
+    "buildText": "Commercial work grouped the way a project is built: top, shell and inside.",
+    "groups": [
+      {
+        "code": "MAS-01",
+        "title": "Roof systems",
+        "items": [
+          "TPO roofing",
+          "EPDM rubber roofing",
+          "Metal roofing",
+          "Slate roofing"
+        ]
+      },
+      {
+        "code": "MAS-02",
+        "title": "Building envelope",
+        "items": [
+          "Doors and windows",
+          "James Hardie® siding installation"
+        ]
+      },
+      {
+        "code": "MAS-03",
+        "title": "Interior build-outs",
+        "items": [
+          "Metal framing",
+          "Drywall, finish and insulation",
+          "Paint and finish",
+          "LVP flooring installation"
+        ]
+      }
+    ],
+    "ticker": [
+      "Roof systems",
+      "Metal framing",
+      "Drywall",
+      "Doors & windows",
+      "Siding",
+      "LVP flooring",
+      "Paint & finish"
+    ],
+    "photosTitle": "On the job",
+    "photos": [
+      {
+        "src": "/gallery/Berkadia4.jpg",
+        "alt": "Commercial office interior under construction by MAS Contractors",
+        "caption": "Interior build-out"
+      },
+      {
+        "src": "/gallery/RoofDetail-StandingSeam.jpg",
+        "alt": "Standing seam metal roof detail installed by MAS Contractors",
+        "caption": "Metal roofing"
+      },
+      {
+        "src": "/gallery/Siding.jpeg",
+        "alt": "Siding installation by MAS Contractors",
+        "caption": "Building envelope"
+      }
+    ],
+    "licenseTitle": "What a Class A license means",
+    "licenseLead": "Virginia sorts contractor licenses by the size of the jobs a contractor may take. Under Code of Virginia § 54.1-1100:",
+    "licenseRows": [
+      {
+        "cls": "Class A",
+        "single": "$150,000 or more",
+        "year": "$1 million or more"
+      },
+      {
+        "cls": "Class B",
+        "single": "$30,000 or more, but less than $150,000",
+        "year": "$250,000 or more, but less than $1 million"
+      },
+      {
+        "cls": "Class C",
+        "single": "Over $1,000 but less than $30,000",
+        "year": "Less than $250,000"
+      }
+    ],
+    "licenseHead": {
+      "cls": "License",
+      "single": "Single contract",
+      "year": "Total in 12 months"
+    },
+    "licenseNote": "A contractor needs the class that covers the job. Before you sign, look the contractor up by name or license number on the DPOR license lookup, and check the class and specialties shown there.",
+    "licenseSource": "Source: Code of Virginia § 54.1-1100, read December 18, 2026.",
+    "processTitle": "How a commercial project runs with us",
+    "steps": [
+      {
+        "title": "Contact",
+        "text": "Call or write to us with the address and what the space needs."
+      },
+      {
+        "title": "Site visit",
+        "text": "We walk the site with you and look at the scope, access and schedule."
+      },
+      {
+        "title": "Estimate & agreement",
+        "text": "You get a free estimate. Once approved, we send a detailed contract."
+      },
+      {
+        "title": "Build & closeout",
+        "text": "We build to the agreed scope and walk the finished work with you."
+      }
+    ],
+    "faqTitle": "Frequently asked questions",
+    "faq": [
+      {
+        "q": "Does MAS Contractors do commercial construction?",
+        "a": "Yes. We take on commercial roofing (TPO, EPDM rubber, metal and slate), building envelope work such as doors, windows and siding, and interior build-outs: metal framing, drywall and insulation, paint and LVP flooring."
+      },
+      {
+        "q": "Is MAS Contractors licensed for commercial work in Virginia?",
+        "a": "Yes. MAS Contractors LLC holds Virginia Class A contractor license #{license}, with the Commercial Building (CBC) and Residential Building (RBC) specialties shown on the DPOR license lookup."
+      },
+      {
+        "q": "What license class does a contractor need for a $150,000 commercial job?",
+        "a": "Class A. Under Code of Virginia § 54.1-1100, a single contract of $150,000 or more, or $1 million or more in contracts in 12 months, requires a Class A license."
+      },
+      {
+        "q": "Where do you take commercial projects?",
+        "a": "From our office in North Chesterfield we work in Richmond, Chesterfield County, Henrico, Midlothian and Glen Allen."
+      },
+      {
+        "q": "Do you offer free estimates for commercial projects?",
+        "a": "Yes. We visit the site, review the scope with you and give you a free estimate."
+      }
+    ],
+    "ctaTitle": "Planning a commercial project?",
+    "ctaText": "Every job is different and has its own challenges, so we start with a free site visit and estimate.",
+    "breadcrumbHome": "Home",
+    "breadcrumb": "Commercial Construction",
+    "sources": {
+      "classes": "https://law.lis.virginia.gov/vacode/title54.1/chapter11/section54.1-1100/"
     }
   }
 }

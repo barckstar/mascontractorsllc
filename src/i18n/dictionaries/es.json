@@ -426,7 +426,8 @@
     ],
     "button": "PIDA UN PRESUPUESTO GRATIS",
     "ready": "¿Listo para empezar su proyecto? Hablemos.",
-    "areaLink": "Contratista en el condado de Chesterfield"
+    "areaLink": "Contratista en el condado de Chesterfield",
+    "expertiseLink": "Construcción comercial"
   },
   "certifications": {
     "dporAlt": "Licencia DPOR - Contratista de Virginia",
@@ -795,6 +796,10 @@
         "title": "Servicios"
       },
       {
+        "url": "/commercial-construction",
+        "title": "Construcción comercial"
+      },
+      {
         "url": "/chesterfield-va",
         "title": "Condado de Chesterfield"
       },
@@ -963,7 +968,9 @@
       "blogEyebrow": "Blog · Richmond, VA",
       "servicesEyebrow": "Servicios · Richmond, VA",
       "chesterfield": "Contratista general en el condado de Chesterfield",
-      "chesterfieldEyebrow": "North Chesterfield, VA"
+      "chesterfieldEyebrow": "North Chesterfield, VA",
+      "commercial": "Construcción comercial, licencia Clase A",
+      "commercialEyebrow": "Comercial · Richmond, VA"
     },
     "privacy": {
       "title": "Política de privacidad | MAS Contractors LLC",
@@ -978,6 +985,17 @@
         "Remodelación condado de Chesterfield",
         "Contratista Midlothian VA",
         "Permiso de construcción Chesterfield"
+      ]
+    },
+    "commercial": {
+      "title": "Contratista comercial en Richmond, VA | MAS Contractors",
+      "description": "Contratista comercial con licencia Clase A (CBC) en Richmond, VA: techos comerciales, interiores y exteriores. Oficina en North Chesterfield.",
+      "keywords": [
+        "Contratista comercial Richmond VA",
+        "Construcción comercial Richmond",
+        "Techos comerciales Richmond VA",
+        "Remodelación de oficinas Richmond VA",
+        "Contratista Clase A Richmond"
       ]
     }
   },
@@ -1285,6 +1303,172 @@
     "sources": {
       "permits": "https://www.chesterfield.gov/4030/Residential-Permits-and-Inspections-Proc",
       "residential": "https://www.chesterfield.gov/4361/Residential-Construction"
+    }
+  },
+  "commercialPage": {
+    "eyebrow": "Construcción comercial · Richmond, VA",
+    "h1": "Contratista comercial en Richmond, VA",
+    "lead": "MAS Contractors LLC tiene licencia de contratista Clase A de Virginia con la especialidad de Edificación Comercial (CBC). Desde nuestra oficina en North Chesterfield hacemos techos comerciales, acondicionamiento de interiores y trabajos de exterior en Richmond, el condado de Chesterfield, Henrico y alrededores.",
+    "ctaEstimate": "Pida un presupuesto gratis",
+    "ctaCall": "Llame al",
+    "floors": [
+      "Interiores",
+      "Envolvente",
+      "Techos"
+    ],
+    "specs": [
+      {
+        "value": "Clase A",
+        "label": "Licencia de contratista de Virginia"
+      },
+      {
+        "value": "CBC · RBC",
+        "label": "Especialidades de edificación comercial y residencial"
+      },
+      {
+        "value": "BBB",
+        "label": "Empresa acreditada"
+      },
+      {
+        "value": "Gratis",
+        "label": "Visita y presupuesto"
+      }
+    ],
+    "specsNote": "Especialidades de la licencia según la consulta de licencias de DPOR, revisada el 18 de diciembre de 2026.",
+    "verifyLicense": "Verificar la licencia en DPOR",
+    "buildTitle": "Lo que construimos",
+    "buildText": "El trabajo comercial ordenado como se construye una obra: arriba, por fuera y por dentro.",
+    "groups": [
+      {
+        "code": "MAS-01",
+        "title": "Techos",
+        "items": [
+          "Techos TPO",
+          "Techos de caucho EPDM",
+          "Techos de metal",
+          "Techos de pizarra"
+        ]
+      },
+      {
+        "code": "MAS-02",
+        "title": "Envolvente del edificio",
+        "items": [
+          "Puertas y ventanas",
+          "Instalación de revestimiento James Hardie®"
+        ]
+      },
+      {
+        "code": "MAS-03",
+        "title": "Acondicionamiento de interiores",
+        "items": [
+          "Estructura metálica",
+          "Drywall, acabado y aislamiento",
+          "Pintura y acabados",
+          "Instalación de pisos LVP"
+        ]
+      }
+    ],
+    "ticker": [
+      "Techos",
+      "Estructura metálica",
+      "Drywall",
+      "Puertas y ventanas",
+      "Revestimiento",
+      "Pisos LVP",
+      "Pintura y acabados"
+    ],
+    "photosTitle": "En la obra",
+    "photos": [
+      {
+        "src": "/gallery/Berkadia4.jpg",
+        "alt": "Interior de oficina comercial en construcción por MAS Contractors",
+        "caption": "Acondicionamiento de interiores"
+      },
+      {
+        "src": "/gallery/RoofDetail-StandingSeam.jpg",
+        "alt": "Detalle de techo de metal de junta alzada instalado por MAS Contractors",
+        "caption": "Techos de metal"
+      },
+      {
+        "src": "/gallery/Siding.jpeg",
+        "alt": "Instalación de revestimiento por MAS Contractors",
+        "caption": "Envolvente del edificio"
+      }
+    ],
+    "licenseTitle": "Qué significa una licencia Clase A",
+    "licenseLead": "Virginia clasifica las licencias de contratista según el tamaño de las obras que puede tomar. Según el Código de Virginia § 54.1-1100:",
+    "licenseRows": [
+      {
+        "cls": "Clase A",
+        "single": "$150,000 o más",
+        "year": "$1 millón o más"
+      },
+      {
+        "cls": "Clase B",
+        "single": "$30,000 o más, pero menos de $150,000",
+        "year": "$250,000 o más, pero menos de $1 millón"
+      },
+      {
+        "cls": "Clase C",
+        "single": "Más de $1,000 pero menos de $30,000",
+        "year": "Menos de $250,000"
+      }
+    ],
+    "licenseHead": {
+      "cls": "Licencia",
+      "single": "Un solo contrato",
+      "year": "Total en 12 meses"
+    },
+    "licenseNote": "El contratista necesita la clase que cubre la obra. Antes de firmar, búsquelo por nombre o número de licencia en la consulta de licencias de DPOR y revise la clase y las especialidades que aparecen ahí.",
+    "licenseSource": "Fuente: Código de Virginia § 54.1-1100, leído el 18 de diciembre de 2026.",
+    "processTitle": "Cómo trabajamos una obra comercial",
+    "steps": [
+      {
+        "title": "Contacto",
+        "text": "Llámenos o escríbanos con la dirección y lo que necesita el espacio."
+      },
+      {
+        "title": "Visita",
+        "text": "Recorremos el lugar con usted y revisamos el alcance, el acceso y los plazos."
+      },
+      {
+        "title": "Presupuesto y contrato",
+        "text": "Le damos un presupuesto gratis. Cuando lo aprueba, le enviamos un contrato detallado."
+      },
+      {
+        "title": "Obra y entrega",
+        "text": "Construimos lo acordado y recorremos el trabajo terminado con usted."
+      }
+    ],
+    "faqTitle": "Preguntas frecuentes",
+    "faq": [
+      {
+        "q": "¿MAS Contractors hace construcción comercial?",
+        "a": "Sí. Hacemos techos comerciales (TPO, caucho EPDM, metal y pizarra), trabajos de envolvente como puertas, ventanas y revestimiento, y acondicionamiento de interiores: estructura metálica, drywall y aislamiento, pintura y pisos LVP."
+      },
+      {
+        "q": "¿MAS Contractors tiene licencia para obras comerciales en Virginia?",
+        "a": "Sí. MAS Contractors LLC tiene la licencia de contratista Clase A de Virginia n.º {license}, con las especialidades de Edificación Comercial (CBC) y Edificación Residencial (RBC) que muestra la consulta de licencias de DPOR."
+      },
+      {
+        "q": "¿Qué clase de licencia necesita un contratista para una obra comercial de $150,000?",
+        "a": "Clase A. Según el Código de Virginia § 54.1-1100, un solo contrato de $150,000 o más, o $1 millón o más en contratos en 12 meses, exige licencia Clase A."
+      },
+      {
+        "q": "¿Dónde hacen obras comerciales?",
+        "a": "Desde nuestra oficina en North Chesterfield trabajamos en Richmond, el condado de Chesterfield, Henrico, Midlothian y Glen Allen."
+      },
+      {
+        "q": "¿Dan presupuestos gratis para obras comerciales?",
+        "a": "Sí. Visitamos el lugar, revisamos el alcance con usted y le damos un presupuesto gratis."
+      }
+    ],
+    "ctaTitle": "¿Planea una obra comercial?",
+    "ctaText": "Cada obra es distinta y trae sus propios retos, por eso empezamos con una visita y un presupuesto gratis.",
+    "breadcrumbHome": "Inicio",
+    "breadcrumb": "Construcción comercial",
+    "sources": {
+      "classes": "https://law.lis.virginia.gov/vacode/title54.1/chapter11/section54.1-1100/"
     }
   }
 }

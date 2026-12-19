@@ -83,6 +83,7 @@ export default function LocalBusiness({ reviews = REVIEWS_SNAPSHOT }) {
                             <div>
                                 <h3 className="text-white font-bold mb-1">{lb.expertiseTitle}</h3>
                                 <p className="text-sm text-gray-400">{lb.expertiseText}</p>
+                                <Link href={href("/commercial-construction")} className="text-sm text-[#9fe300] underline underline-offset-4 hover:text-white">{lb.expertiseLink}</Link>
                             </div>
                         </div>
 
