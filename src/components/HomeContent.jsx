@@ -1,8 +1,7 @@
 "use client";
-import React, { useRef } from "react";
 import Image from "next/image";
 import Link from "next/link";
-import { m, useScroll, useTransform } from "framer-motion";
+import { m } from "framer-motion";
 import { useI18n, fill } from "@/i18n/I18nProvider";
 import { HOME_PHOTOS } from "@/content/homePhotos";
 import Certifications from "./Certifications";
@@ -31,21 +30,17 @@ const SERVICE_ICONS = {
 function Hero({ photos }) {
     const { t, href } = useI18n();
     const h = t.home;
-    const ref = useRef(null);
-    const { scrollYProgress } = useScroll({ target: ref, offset: ["start start", "end start"] });
-    const up = useTransform(scrollYProgress, [0, 1], [0, -90]);
-    const down = useTransform(scrollYProgress, [0, 1], [0, 70]);
     const [kitchen, bath, haven, builtIns] = HOME_PHOTOS.hero.map((src) => photos[src]);
 
     const tiles = [
-        { photo: kitchen, motion: up, place: "col-start-1 col-end-5 row-start-1 row-end-5", sizes: "(max-width: 1024px) 66vw, 30vw", priority: true },
-        { photo: bath, motion: down, place: "col-start-5 col-end-7 row-start-1 row-end-4", sizes: "(max-width: 1024px) 33vw, 15vw" },
-        { photo: haven, motion: down, place: "col-start-5 col-end-7 row-start-4 row-end-7", sizes: "(max-width: 1024px) 33vw, 15vw" },
-        { photo: builtIns, motion: up, place: "col-start-1 col-end-5 row-start-5 row-end-7", sizes: "(max-width: 1024px) 66vw, 30vw" },
+        { photo: kitchen, drift: "hero-drift-up", place: "col-start-1 col-end-5 row-start-1 row-end-5", sizes: "(max-width: 1024px) 66vw, 30vw", priority: true },
+        { photo: bath, drift: "hero-drift-down", place: "col-start-5 col-end-7 row-start-1 row-end-4", sizes: "(max-width: 1024px) 33vw, 15vw" },
+        { photo: haven, drift: "hero-drift-down", place: "col-start-5 col-end-7 row-start-4 row-end-7", sizes: "(max-width: 1024px) 33vw, 15vw" },
+        { photo: builtIns, drift: "hero-drift-up", place: "col-start-1 col-end-5 row-start-5 row-end-7", sizes: "(max-width: 1024px) 66vw, 30vw" },
     ];
 
     return (
-        <section ref={ref} className="relative overflow-hidden pt-44 pb-16 md:pt-48 lg:pt-52 lg:pb-24">
+        <section className="hero-timeline relative overflow-hidden pt-44 pb-16 md:pt-48 lg:pt-52 lg:pb-24">
             {/* Blueprint grid + glow */}
             <div
                 aria-hidden="true"
@@ -108,8 +103,8 @@ function Hero({ photos }) {
                 {/* Real-project collage */}
                 <div className="relative">
                     <div className="grid h-[360px] grid-cols-6 grid-rows-6 gap-3 sm:h-[480px] md:gap-4 lg:h-[580px]">
-                        {tiles.map(({ photo, motion, place, sizes, priority }, i) => (
-                            <m.div key={photo.src} style={{ y: motion }} className={place}>
+                        {tiles.map(({ photo, drift, place, sizes, priority }, i) => (
+                            <div key={photo.src} className={`${drift} ${place}`}>
                                 <m.div
                                     initial={priority ? { scale: 1.06 } : { opacity: 0, scale: 1.06, y: 30 }}
                                     animate={{ opacity: 1, scale: 1, y: 0 }}
@@ -119,7 +114,7 @@ function Hero({ photos }) {
                                     <Photo photo={photo} sizes={sizes} priority={priority} className="transition-transform duration-[1.4s] ease-out group-hover:scale-110" />
                                     <div className="absolute inset-0 bg-gradient-to-t from-black/45 via-transparent to-transparent" />
                                 </m.div>
-                            </m.div>
+                            </div>
                         ))}
                     </div>
 
@@ -145,11 +140,6 @@ export default function HomeContent({ reviews, posts, photos, services: allServi
     // Services without a card above still get a crawlable link from the home page.
     const carded = new Set(data.homeGreenCards.map((c) => c.slug));
     const services = allServices.filter((s) => !carded.has(s.slug));
-    const buildRef = useRef(null);
-    const { scrollYProgress: buildProgress } = useScroll({ target: buildRef, offset: ["start 75%", "center 45%"] });
-    const aboutRef = useRef(null);
-    const { scrollYProgress: aboutProgress } = useScroll({ target: aboutRef, offset: ["start end", "end start"] });
-    const aboutFloat = useTransform(aboutProgress, [0, 1], [60, -60]);
 
     const [aboutMain, aboutDetail] = HOME_PHOTOS.about.map((src) => photos[src]);
     const strip = HOME_PHOTOS.strip.map((src) => photos[src]);
@@ -158,7 +148,7 @@ export default function HomeContent({ reviews, posts, photos, services: allServi
     const ratingLabel = fill(reviews.count === 1 ? t.reviews.countOne : t.reviews.countMany, { count: reviews.count });
 
     return (
-        <div className="min-h-screen overflow-hidden bg-[#1e1e1e]">
+        <div className="min-h-screen overflow-clip bg-[#1e1e1e]">
             <Hero photos={photos} />
 
             {/* Construction tape: every service, always moving */}
@@ -187,16 +177,16 @@ export default function HomeContent({ reviews, posts, photos, services: allServi
             </section>
 
             {/* 01 About */}
-            <section ref={aboutRef} className="mx-auto max-w-7xl px-6 py-24 md:px-16 md:py-32">
+            <section className="about-timeline mx-auto max-w-7xl px-6 py-24 md:px-16 md:py-32">
                 <div className="grid items-center gap-16 lg:grid-cols-2 lg:gap-20">
                     <m.div {...reveal} className="relative h-[400px] sm:h-[520px]">
                         <div className="absolute left-0 top-0 h-[78%] w-[84%] overflow-hidden rounded-3xl border border-white/10">
                             <Photo photo={aboutMain} sizes="(max-width: 1024px) 85vw, 42vw" />
                             <div className="absolute inset-0 bg-gradient-to-tr from-black/40 to-transparent" />
                         </div>
-                        <m.div style={{ y: aboutFloat }} className="absolute bottom-0 right-0 h-[58%] w-[44%] overflow-hidden rounded-3xl border-4 border-[#1e1e1e] shadow-2xl">
+                        <div className="about-float absolute bottom-0 right-0 h-[58%] w-[44%] overflow-hidden rounded-3xl border-4 border-[#1e1e1e] shadow-2xl">
                             <Photo photo={aboutDetail} sizes="(max-width: 1024px) 45vw, 22vw" />
-                        </m.div>
+                        </div>
                         {/* Rotating seal around the 3D logo */}
                         <div className="absolute bottom-2 left-2 h-32 w-32 md:bottom-4 md:left-4 md:h-40 md:w-40">
                             <svg viewBox="0 0 200 200" aria-hidden="true" className="absolute inset-0 h-full w-full motion-safe:animate-spin-slower">
@@ -389,7 +379,7 @@ export default function HomeContent({ reviews, posts, photos, services: allServi
             </section>
 
             {/* 04 How a build comes together — real job-site photos */}
-            <section ref={buildRef} className="relative overflow-hidden bg-[#151515] py-24 md:py-32">
+            <section className="build-timeline relative overflow-hidden bg-[#151515] py-24 md:py-32">
                 <div aria-hidden="true" className="absolute right-0 top-0 h-96 w-96 rounded-full bg-[#9fe300]/5 blur-[120px]" />
                 <div className="relative mx-auto max-w-7xl px-6 md:px-16">
                     <m.div {...reveal} className="mb-16 grid items-end gap-8 lg:grid-cols-2 lg:gap-20">
@@ -407,10 +397,9 @@ export default function HomeContent({ reviews, posts, photos, services: allServi
 
                     <div className="relative">
                         <div aria-hidden="true" className="absolute left-6 right-6 top-6 hidden h-px bg-white/10 md:block" />
-                        <m.div
+                        <div
                             aria-hidden="true"
-                            style={{ scaleX: buildProgress }}
-                            className="absolute left-6 right-6 top-6 hidden h-px origin-left bg-[#9fe300] shadow-[0_0_12px_#9fe300] md:block"
+                            className="build-line absolute left-6 right-6 top-6 hidden h-px origin-left bg-[#9fe300] shadow-[0_0_12px_#9fe300] md:block"
                         />
                         <div className="grid grid-cols-2 gap-4 md:grid-cols-4 md:gap-6">
                             {HOME_PHOTOS.build.map((src, i) => {

@@ -500,7 +500,8 @@
   },
   "beforeAfter": {
     "before": "ANTES",
-    "after": "DESPUÉS"
+    "after": "DESPUÉS",
+    "sliderLabel": "Deslice para comparar el antes y el después"
   },
   "aboutPage": {
     "heroAlt": "Sobre MAS Contractors - Equipo de contratistas generales con licencia y seguro en Richmond VA",

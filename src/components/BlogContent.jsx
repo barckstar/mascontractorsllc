@@ -33,7 +33,7 @@ export function formatDate(dateStr, lang) {
 export default function BlogContent({ posts }) {
     const { t, lang, href } = useI18n();
     const b = t.blogPage;
-    const sortedPosts = [...posts].sort(
+    const sortedPosts = posts.toSorted(
         (a, b) => new Date(b.publishDate) - new Date(a.publishDate)
     );
     const featured = sortedPosts[0];

@@ -500,7 +500,8 @@
   },
   "beforeAfter": {
     "before": "BEFORE",
-    "after": "AFTER"
+    "after": "AFTER",
+    "sliderLabel": "Drag to compare before and after"
   },
   "aboutPage": {
     "heroAlt": "About MAS Contractors - Licensed and Insured General Contractor Team in Richmond VA",

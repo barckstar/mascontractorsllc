@@ -189,6 +189,8 @@ export const Navbar = () => {
           className="p-2 text-white hover:text-[#9fe300] transition-colors"
           onClick={() => setOpen(!open)}
           aria-label={n.toggleMenu}
+          aria-expanded={open}
+          aria-controls="mobile-menu"
         >
           {open ? (
             <svg className="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor">
@@ -204,8 +206,11 @@ export const Navbar = () => {
       </div>
 
       {/* Mobile Menu Dropdown — CSS transition instead of Framer Motion */}
+      {/* inert while closed: the collapsed links must not take keyboard focus. */}
       <div
-        className={`md:hidden bg-[#1e1e1e]/95 border-t border-white/10 overflow-hidden transition-all duration-300 ease-in-out ${open ? "max-h-96 opacity-100" : "max-h-0 opacity-0"
+        id="mobile-menu"
+        inert={!open}
+        className={`md:hidden bg-[#1e1e1e]/95 border-t border-white/10 overflow-hidden transition-[max-height,opacity] duration-300 ease-in-out ${open ? "max-h-96 opacity-100" : "max-h-0 opacity-0"
           }`}
       >
         <div className="px-6 py-4 flex flex-col space-y-4">

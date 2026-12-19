@@ -714,3 +714,120 @@ html[lang="es"] :is(h1, h2, h3) {
     animation: none;
   }
 }
+
+/* Before/after comparison (BeforeAfter.jsx): a native range input covers the photos,
+   invisible. It is 44px wider than the photo (22px out on each side) so the center of
+   its 44px thumb lands exactly at value% of the photo, under the drawn handle.
+   WebKit and Firefox pseudo-elements stay in separate rules (one unknown selector drops the rule). */
+.ba-range {
+  position: absolute;
+  inset-block: 0;
+  inset-inline-start: -22px;
+  inline-size: calc(100% + 44px);
+  block-size: 100%;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  appearance: none;
+  background: transparent;
+  opacity: 0;
+  cursor: col-resize;
+  /* Horizontal drags move the divider; vertical swipes keep scrolling the page. */
+  touch-action: pan-y;
+  z-index: 20;
+}
+.ba-range::-webkit-slider-runnable-track {
+  block-size: 100%;
+  background: transparent;
+  border: 0;
+}
+.ba-range::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  inline-size: 44px;
+  block-size: 100%;
+  border: 0;
+  background: transparent;
+  cursor: col-resize;
+}
+.ba-range::-moz-range-track {
+  block-size: 100%;
+  background: transparent;
+  border: 0;
+}
+.ba-range::-moz-range-thumb {
+  inline-size: 44px;
+  block-size: 100%;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  cursor: col-resize;
+}
+
+/* Home scroll effects (HomeContent.jsx): CSS scroll-driven animations instead of Framer Motion
+   useScroll, so they run off the main thread. Decorative, so browsers without support (or users
+   who ask for less motion) just get the still layout. The page wrapper uses overflow: clip, not
+   hidden: hidden would make it the scroll container and freeze these timelines. */
+@supports ((animation-timeline: view()) and (animation-range: entry)) {
+  @media (prefers-reduced-motion: no-preference) {
+    /* Hero collage: tiles drift apart while the hero scrolls out (top of hero → bottom of hero at the top). */
+    .hero-timeline {
+      view-timeline: --hero block;
+    }
+    .hero-drift-up,
+    .hero-drift-down {
+      animation: hero-drift linear both;
+      animation-timeline: --hero;
+      animation-range: exit-crossing 0% exit-crossing 100%;
+    }
+    .hero-drift-up {
+      --drift: -90px;
+    }
+    .hero-drift-down {
+      --drift: 70px;
+    }
+
+    /* About: the small photo floats from +60px to -60px while the section crosses the screen. */
+    .about-timeline {
+      view-timeline: --about block;
+    }
+    .about-float {
+      animation: about-float linear both;
+      animation-timeline: --about;
+      animation-range: cover 0% cover 100%;
+    }
+
+    /* "How a build comes together": the green line draws from when the section's top reaches
+       75% of the screen until its middle is near the center. */
+    .build-timeline {
+      view-timeline: --build block;
+      view-timeline-inset: 0 25%;
+    }
+    .build-line {
+      animation: build-line linear both;
+      animation-timeline: --build;
+      animation-range: entry 0% cover 50%;
+    }
+  }
+}
+
+@keyframes hero-drift {
+  to {
+    transform: translateY(var(--drift));
+  }
+}
+
+@keyframes about-float {
+  from {
+    transform: translateY(60px);
+  }
+  to {
+    transform: translateY(-60px);
+  }
+}
+
+@keyframes build-line {
+  from {
+    transform: scaleX(0);
+  }
+}

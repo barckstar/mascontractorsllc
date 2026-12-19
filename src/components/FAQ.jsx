@@ -55,24 +55,27 @@ export default function FAQ() {
                                     : "border-white/10 bg-[#1e1e1e]"
                             }`}
                         >
-                            <button
-                                onClick={() => setActiveIndex(activeIndex === index ? null : index)}
-                                className="w-full flex items-center justify-between p-6 md:p-7 text-left focus:outline-none"
-                                aria-expanded={activeIndex === index}
-                            >
-                                <h3 className={`text-base md:text-lg font-contrax uppercase pr-4 transition-colors ${
-                                    activeIndex === index ? "text-white" : "text-gray-300"
-                                }`}>
-                                    {faq.question}
-                                </h3>
-                                <div className={`p-3 rounded-full flex-shrink-0 transition-all ${
-                                    activeIndex === index
-                                        ? "bg-secondary text-primary"
-                                        : "bg-white/5 text-secondary"
-                                }`}>
-                                    {activeIndex === index ? <FaMinus size={11} /> : <FaPlus size={11} />}
-                                </div>
-                            </button>
+                            <h3>
+                                <button
+                                    type="button"
+                                    onClick={() => setActiveIndex(activeIndex === index ? null : index)}
+                                    className="w-full flex items-center justify-between p-6 md:p-7 text-left rounded-2xl focus:outline-none focus-visible:outline focus-visible:outline-2 focus-visible:-outline-offset-4 focus-visible:outline-secondary"
+                                    aria-expanded={activeIndex === index}
+                                >
+                                    <span className={`text-base md:text-lg font-contrax uppercase pr-4 transition-colors ${
+                                        activeIndex === index ? "text-white" : "text-gray-300"
+                                    }`}>
+                                        {faq.question}
+                                    </span>
+                                    <span className={`inline-flex p-3 rounded-full flex-shrink-0 transition-all ${
+                                        activeIndex === index
+                                            ? "bg-secondary text-primary"
+                                            : "bg-white/5 text-secondary"
+                                    }`}>
+                                        {activeIndex === index ? <FaMinus size={11} /> : <FaPlus size={11} />}
+                                    </span>
+                                </button>
+                            </h3>
 
                             {/* The answer is always in the HTML (Google reads it and it matches
                                 the FAQPage schema); closed, it collapses to 0 height via CSS grid. */}
