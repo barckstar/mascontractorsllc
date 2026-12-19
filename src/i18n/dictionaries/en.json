@@ -425,7 +425,8 @@
       "On-time and on-budget delivery"
     ],
     "button": "GET A FREE ESTIMATE",
-    "ready": "Ready to start your project? Let's talk."
+    "ready": "Ready to start your project? Let's talk.",
+    "areaLink": "Contractor in Chesterfield County"
   },
   "certifications": {
     "dporAlt": "DPOR License - Virginia Contractor",
@@ -794,6 +795,10 @@
         "title": "Services"
       },
       {
+        "url": "/chesterfield-va",
+        "title": "Chesterfield County, VA"
+      },
+      {
         "url": "/gallery",
         "title": "Gallery"
       },
@@ -956,11 +961,24 @@
       "gallery": "Our work, project by project",
       "blog": "Guides for Richmond homeowners",
       "blogEyebrow": "Blog · Richmond, VA",
-      "servicesEyebrow": "Services · Richmond, VA"
+      "servicesEyebrow": "Services · Richmond, VA",
+      "chesterfield": "General contractor in Chesterfield County",
+      "chesterfieldEyebrow": "North Chesterfield, VA"
     },
     "privacy": {
       "title": "Privacy Policy | MAS Contractors LLC",
       "description": "How MAS Contractors LLC collects, uses and protects the information you share on mascontractors.com: the contact form, analytics and cookies."
+    },
+    "chesterfield": {
+      "title": "General Contractor in Chesterfield County, VA | MAS Contractors",
+      "description": "Licensed Class A general contractor based in North Chesterfield, VA: remodeling, additions, decks, roofing and siding across Chesterfield County.",
+      "keywords": [
+        "General Contractor Chesterfield VA",
+        "Contractor North Chesterfield VA",
+        "Remodeling Contractor Chesterfield County",
+        "Midlothian VA Contractor",
+        "Chesterfield County Building Permit"
+      ]
     }
   },
   "breadcrumbs": {
@@ -1115,5 +1133,158 @@
         "url": "https://www.emailjs.com/legal/privacy-policy/"
       }
     ]
+  },
+  "chesterfieldPage": {
+    "eyebrow": "Chesterfield County, Virginia",
+    "h1": "General Contractor in Chesterfield County, VA",
+    "lead": "MAS Contractors LLC is a general contractor with a Virginia Class A contractor license, and our office is in North Chesterfield. We remodel kitchens and bathrooms, build additions, decks and porches, and replace roofing, siding, windows and doors for homes across Chesterfield County, including North Chesterfield and Midlothian.",
+    "ctaEstimate": "Get a Free Estimate",
+    "ctaCall": "Call",
+    "factsTitle": "Why homeowners in Chesterfield call us",
+    "facts": [
+      {
+        "title": "Local office",
+        "text": "Our office is in North Chesterfield, so jobs across the county are close to home for our crew."
+      },
+      {
+        "title": "Class A license",
+        "text": "Virginia Class A contractor license, DPOR #{license}. You can check it on the state's official lookup."
+      },
+      {
+        "title": "BBB Accredited",
+        "text": "MAS Contractors LLC is a BBB Accredited Business."
+      },
+      {
+        "title": "Free estimates",
+        "text": "We visit the house, look at the job and give you a free estimate."
+      }
+    ],
+    "verifyLicense": "Verify the license on DPOR",
+    "servicesTitle": "Our services in Chesterfield County",
+    "servicesText": "Each page explains how the work is done, what can go wrong and what to ask before you hire.",
+    "permitsTitle": "Do I need a permit in Chesterfield County?",
+    "permitsLead": "Chesterfield County Building Inspection publishes which home projects need a building permit and which do not. These are the ones that come up most with our kind of work:",
+    "permitsHead": {
+      "work": "Work on a single-family home",
+      "permit": "Permit?"
+    },
+    "yes": "Yes",
+    "no": "No",
+    "permitRows": [
+      {
+        "work": "Building, replacing, adding to or structurally repairing a deck, attached to the house or not",
+        "permit": true
+      },
+      {
+        "work": "Building an addition onto the house or an attached garage",
+        "permit": true
+      },
+      {
+        "work": "Moving, adding or removing a wall",
+        "permit": true
+      },
+      {
+        "work": "New plumbing piping or fixtures, such as moving the kitchen sink",
+        "permit": true
+      },
+      {
+        "work": "New electrical wiring, or replacing a panel or service equipment",
+        "permit": true
+      },
+      {
+        "work": "Enlarging or adding a window or door opening",
+        "permit": true
+      },
+      {
+        "work": "Replacing windows and doors with no structural change",
+        "permit": false
+      },
+      {
+        "work": "Re-roofing, or repairing siding or drywall (structural repairs do need a permit)",
+        "permit": false
+      },
+      {
+        "work": "Installing cabinets, new floor coverings or painting",
+        "permit": false
+      },
+      {
+        "work": "Replacing sinks, toilets or faucets",
+        "permit": false
+      }
+    ],
+    "permitsNotes": [
+      "The no-permit list applies to single-family homes, not apartments or condominiums.",
+      "The county takes applications from the property owner, a licensed contractor, or the owner's agent with written permission from the owner. Applications can be filed online through the county's ELM portal.",
+      "Every project is different: during the free estimate we tell you which permits we expect your job to need."
+    ],
+    "permitsSource": "Source: Chesterfield County Building Inspection, “Residential Permits and Inspections Processes” and “Residential Construction”, checked December 18, 2026.",
+    "guidesTitle": "Permit guides for Chesterfield County",
+    "guides": [
+      {
+        "slug": "deck-permit-chesterfield-county-virginia",
+        "title": "Do I need a permit to build a deck in Chesterfield County?"
+      },
+      {
+        "slug": "home-addition-permit-chesterfield-county-virginia",
+        "title": "Do I need a permit for a home addition in Chesterfield County?"
+      },
+      {
+        "slug": "roof-replacement-siding-permit-chesterfield-county-virginia",
+        "title": "Do I need a permit for a roof replacement or siding in Chesterfield County?"
+      }
+    ],
+    "readGuide": "Read the guide",
+    "photosTitle": "Some of our work",
+    "photos": [
+      {
+        "src": "/gallery/Deck.jpeg",
+        "alt": "Composite deck built by MAS Contractors"
+      },
+      {
+        "src": "/gallery/Kitchen.jpeg",
+        "alt": "Kitchen remodel by MAS Contractors"
+      },
+      {
+        "src": "/gallery/Roofing.jpeg",
+        "alt": "Roof replacement by MAS Contractors"
+      }
+    ],
+    "seeGallery": "See the full gallery",
+    "faqTitle": "Frequently asked questions",
+    "faq": [
+      {
+        "q": "Do you work everywhere in Chesterfield County?",
+        "a": "Yes. Our office is in North Chesterfield and we take projects across Chesterfield County, including North Chesterfield and Midlothian. We also work in Richmond, Henrico and Glen Allen."
+      },
+      {
+        "q": "Do I need a permit to build a deck in Chesterfield County?",
+        "a": "Yes. Chesterfield County requires a building permit to build, replace, add to or structurally repair a deck, whether it is attached to the house or not."
+      },
+      {
+        "q": "Do I need a permit to replace my roof or siding in Chesterfield County?",
+        "a": "The county lists re-roofing and repairing siding as work that does not need a permit on a single-family home. Repairing or replacing structural parts does need one."
+      },
+      {
+        "q": "Do I need a permit to remodel my kitchen or bathroom?",
+        "a": "It depends on the work. New cabinets, floor coverings, paint and replacing sinks, toilets or faucets do not need a permit. New plumbing piping or fixtures, new wiring, a new panel, or moving a wall do."
+      },
+      {
+        "q": "How do I check that a contractor is licensed in Virginia?",
+        "a": "Search the contractor's name or license number on the license lookup of the Virginia Department of Professional and Occupational Regulation (DPOR). MAS Contractors LLC holds Class A license #{license}."
+      },
+      {
+        "q": "Do you offer free estimates in Chesterfield County?",
+        "a": "Yes. We visit the house, look at the job with you and give you a free estimate."
+      }
+    ],
+    "ctaTitle": "Planning a project in Chesterfield County?",
+    "ctaText": "Every job is different and has its own challenges, so we start with a free visit and estimate.",
+    "breadcrumbHome": "Home",
+    "breadcrumb": "Chesterfield County, VA",
+    "footerLink": "Chesterfield County, VA",
+    "sources": {
+      "permits": "https://www.chesterfield.gov/4030/Residential-Permits-and-Inspections-Proc",
+      "residential": "https://www.chesterfield.gov/4361/Residential-Construction"
+    }
   }
 }

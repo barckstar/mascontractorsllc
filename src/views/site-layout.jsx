@@ -83,7 +83,7 @@ export default async function SiteLayout({ children, params }) {
       "longitude": -77.6056
     },
     "areaServed": [
-      { "@type": "City", "name": "Richmond", "sameAs": "https://www.wikidata.org/wiki/Q43668" },
+      { "@type": "City", "name": "Richmond", "sameAs": "https://www.wikidata.org/wiki/Q43421" },
       { "@type": "City", "name": "North Chesterfield" },
       { "@type": "City", "name": "Midlothian" },
       { "@type": "City", "name": "Glen Allen" },

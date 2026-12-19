@@ -15,6 +15,7 @@ export default async function sitemap() {
             priority: 0.7,
             lastModified: new Date(p.publishDate),
         })),
+        { path: "/chesterfield-va", changeFrequency: "monthly", priority: 0.9 },
         { path: "/gallery", changeFrequency: "monthly", priority: 0.7 },
         { path: "/about", changeFrequency: "yearly", priority: 0.6 },
         { path: "/contact", changeFrequency: "yearly", priority: 0.8 },

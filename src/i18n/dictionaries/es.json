@@ -425,7 +425,8 @@
       "Entrega a tiempo y dentro del presupuesto"
     ],
     "button": "PIDA UN PRESUPUESTO GRATIS",
-    "ready": "¿Listo para empezar su proyecto? Hablemos."
+    "ready": "¿Listo para empezar su proyecto? Hablemos.",
+    "areaLink": "Contratista en el condado de Chesterfield"
   },
   "certifications": {
     "dporAlt": "Licencia DPOR - Contratista de Virginia",
@@ -794,6 +795,10 @@
         "title": "Servicios"
       },
       {
+        "url": "/chesterfield-va",
+        "title": "Condado de Chesterfield"
+      },
+      {
         "url": "/gallery",
         "title": "Galería"
       },
@@ -956,11 +961,24 @@
       "gallery": "Nuestro trabajo, proyecto a proyecto",
       "blog": "Guías para propietarios en Richmond",
       "blogEyebrow": "Blog · Richmond, VA",
-      "servicesEyebrow": "Servicios · Richmond, VA"
+      "servicesEyebrow": "Servicios · Richmond, VA",
+      "chesterfield": "Contratista general en el condado de Chesterfield",
+      "chesterfieldEyebrow": "North Chesterfield, VA"
     },
     "privacy": {
       "title": "Política de privacidad | MAS Contractors LLC",
       "description": "Cómo MAS Contractors LLC recoge, usa y protege la información que comparte en mascontractors.com: el formulario de contacto, la analítica y las cookies."
+    },
+    "chesterfield": {
+      "title": "Contratista general en Chesterfield, VA | MAS Contractors",
+      "description": "Contratista general con licencia Clase A en North Chesterfield, VA: remodelaciones, ampliaciones, decks, techos y siding en el condado de Chesterfield.",
+      "keywords": [
+        "Contratista general Chesterfield VA",
+        "Contratista North Chesterfield VA",
+        "Remodelación condado de Chesterfield",
+        "Contratista Midlothian VA",
+        "Permiso de construcción Chesterfield"
+      ]
     }
   },
   "breadcrumbs": {
@@ -1115,5 +1133,158 @@
         "url": "https://www.emailjs.com/legal/privacy-policy/"
       }
     ]
+  },
+  "chesterfieldPage": {
+    "eyebrow": "Condado de Chesterfield, Virginia",
+    "h1": "Contratista general en el condado de Chesterfield, VA",
+    "lead": "MAS Contractors LLC es un contratista general con licencia de contratista Clase A de Virginia, con oficina en North Chesterfield. Remodelamos cocinas y baños, construimos ampliaciones, decks y porches, y cambiamos techos, revestimiento (siding), ventanas y puertas en casas de todo el condado de Chesterfield, incluidos North Chesterfield y Midlothian.",
+    "ctaEstimate": "Pida un presupuesto gratis",
+    "ctaCall": "Llame al",
+    "factsTitle": "Por qué nos llaman en Chesterfield",
+    "facts": [
+      {
+        "title": "Oficina local",
+        "text": "Nuestra oficina está en North Chesterfield, así que las obras del condado nos quedan cerca."
+      },
+      {
+        "title": "Licencia Clase A",
+        "text": "Licencia de contratista Clase A de Virginia, DPOR n.º {license}. Puede comprobarla en la consulta oficial del estado."
+      },
+      {
+        "title": "Acreditados por el BBB",
+        "text": "MAS Contractors LLC es una empresa acreditada por el BBB."
+      },
+      {
+        "title": "Presupuesto gratis",
+        "text": "Visitamos la casa, vemos la obra y le damos un presupuesto gratis."
+      }
+    ],
+    "verifyLicense": "Verificar la licencia en DPOR",
+    "servicesTitle": "Nuestros servicios en el condado de Chesterfield",
+    "servicesText": "Cada página explica cómo se hace el trabajo, qué puede salir mal y qué preguntar antes de contratar.",
+    "permitsTitle": "¿Necesito permiso en el condado de Chesterfield?",
+    "permitsLead": "La oficina de Inspección de Edificios del condado de Chesterfield publica qué obras en casa necesitan permiso de construcción y cuáles no. Estas son las que más salen en nuestro tipo de trabajo:",
+    "permitsHead": {
+      "work": "Obra en una casa unifamiliar",
+      "permit": "¿Permiso?"
+    },
+    "yes": "Sí",
+    "no": "No",
+    "permitRows": [
+      {
+        "work": "Construir, reemplazar, ampliar o reparar la estructura de un deck, esté unido a la casa o no",
+        "permit": true
+      },
+      {
+        "work": "Construir una ampliación de la casa o de un garaje unido a ella",
+        "permit": true
+      },
+      {
+        "work": "Mover, agregar o quitar una pared",
+        "permit": true
+      },
+      {
+        "work": "Tubería o aparatos de plomería nuevos, como mover el fregadero de la cocina",
+        "permit": true
+      },
+      {
+        "work": "Cableado eléctrico nuevo, o cambiar el panel o el equipo de servicio",
+        "permit": true
+      },
+      {
+        "work": "Agrandar o abrir un hueco nuevo de ventana o puerta",
+        "permit": true
+      },
+      {
+        "work": "Cambiar ventanas y puertas sin cambios en la estructura",
+        "permit": false
+      },
+      {
+        "work": "Cambiar las tejas del techo, o reparar el siding o el drywall (las reparaciones de estructura sí llevan permiso)",
+        "permit": false
+      },
+      {
+        "work": "Instalar gabinetes, pisos nuevos o pintar",
+        "permit": false
+      },
+      {
+        "work": "Cambiar lavabos, inodoros o grifos",
+        "permit": false
+      }
+    ],
+    "permitsNotes": [
+      "La lista de obras sin permiso vale para casas unifamiliares, no para apartamentos ni condominios.",
+      "El condado recibe la solicitud del dueño, de un contratista con licencia o de un representante del dueño con su permiso por escrito. Se puede presentar en línea en el portal ELM del condado.",
+      "Cada obra es distinta: en la visita del presupuesto gratis le decimos qué permisos creemos que necesitará su proyecto."
+    ],
+    "permitsSource": "Fuente: Inspección de Edificios del condado de Chesterfield, “Residential Permits and Inspections Processes” y “Residential Construction”, consultadas el 18 de diciembre de 2026.",
+    "guidesTitle": "Guías de permisos del condado de Chesterfield",
+    "guides": [
+      {
+        "slug": "deck-permit-chesterfield-county-virginia",
+        "title": "¿Necesito permiso para construir un deck en el condado de Chesterfield?"
+      },
+      {
+        "slug": "home-addition-permit-chesterfield-county-virginia",
+        "title": "¿Necesito permiso para una ampliación en el condado de Chesterfield?"
+      },
+      {
+        "slug": "roof-replacement-siding-permit-chesterfield-county-virginia",
+        "title": "¿Necesito permiso para cambiar el techo o el siding en el condado de Chesterfield?"
+      }
+    ],
+    "readGuide": "Leer la guía",
+    "photosTitle": "Parte de nuestro trabajo",
+    "photos": [
+      {
+        "src": "/gallery/Deck.jpeg",
+        "alt": "Deck de material compuesto construido por MAS Contractors"
+      },
+      {
+        "src": "/gallery/Kitchen.jpeg",
+        "alt": "Remodelación de cocina de MAS Contractors"
+      },
+      {
+        "src": "/gallery/Roofing.jpeg",
+        "alt": "Cambio de techo de MAS Contractors"
+      }
+    ],
+    "seeGallery": "Ver toda la galería",
+    "faqTitle": "Preguntas frecuentes",
+    "faq": [
+      {
+        "q": "¿Trabajan en todo el condado de Chesterfield?",
+        "a": "Sí. Nuestra oficina está en North Chesterfield y hacemos obras en todo el condado de Chesterfield, incluidos North Chesterfield y Midlothian. También trabajamos en Richmond, Henrico y Glen Allen."
+      },
+      {
+        "q": "¿Necesito permiso para construir un deck en el condado de Chesterfield?",
+        "a": "Sí. El condado de Chesterfield pide permiso de construcción para construir, reemplazar, ampliar o reparar la estructura de un deck, esté unido a la casa o no."
+      },
+      {
+        "q": "¿Necesito permiso para cambiar el techo o el siding en el condado de Chesterfield?",
+        "a": "El condado pone el cambio de tejas y la reparación de siding entre las obras que no necesitan permiso en una casa unifamiliar. Reparar o reemplazar partes de la estructura sí lo necesita."
+      },
+      {
+        "q": "¿Necesito permiso para remodelar la cocina o el baño?",
+        "a": "Depende de la obra. Gabinetes nuevos, pisos, pintura y cambiar lavabos, inodoros o grifos no necesitan permiso. Tubería o aparatos de plomería nuevos, cableado nuevo, un panel nuevo o mover una pared sí lo necesitan."
+      },
+      {
+        "q": "¿Cómo compruebo que un contratista tiene licencia en Virginia?",
+        "a": "Busque el nombre o el número de licencia del contratista en la consulta de licencias del Departamento de Regulación Profesional y Ocupacional de Virginia (DPOR). MAS Contractors LLC tiene la licencia Clase A n.º {license}."
+      },
+      {
+        "q": "¿Dan presupuestos gratis en el condado de Chesterfield?",
+        "a": "Sí. Visitamos la casa, vemos la obra con usted y le damos un presupuesto gratis."
+      }
+    ],
+    "ctaTitle": "¿Planea una obra en el condado de Chesterfield?",
+    "ctaText": "Cada obra es distinta y trae sus propios retos, por eso empezamos con una visita y un presupuesto gratis.",
+    "breadcrumbHome": "Inicio",
+    "breadcrumb": "Condado de Chesterfield, VA",
+    "footerLink": "Condado de Chesterfield, VA",
+    "sources": {
+      "permits": "https://www.chesterfield.gov/4030/Residential-Permits-and-Inspections-Proc",
+      "residential": "https://www.chesterfield.gov/4361/Residential-Construction"
+    }
   }
 }

@@ -238,12 +238,13 @@ const PHOTO = {
     contact: "/gallery/Deck.jpeg",
     gallery: "/gallery/FR1.jpg",
     services: "/gallery/CustomRoomAdditions1.png",
+    chesterfield: "/gallery/Deck.jpeg",
 };
 
 // Static pages: eyebrow and headline come from meta.og in the dictionary.
 export function pageImage(lang, key) {
     const og = getDictionary(lang).meta.og;
-    const EYEBROW = { home: og.tagline, services: og.servicesEyebrow };
+    const EYEBROW = { home: og.tagline, services: og.servicesEyebrow, chesterfield: og.chesterfieldEyebrow };
     const TITLE = { home: og.homeTitle };
     return {
         alt: `MAS Contractors — ${TITLE[key] ?? og[key]}`,
