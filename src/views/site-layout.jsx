@@ -109,14 +109,17 @@ export default async function SiteLayout({ children, params }) {
       "Deck Building"
     ],
     // Profiles that describe this same business, so search engines and AI
-    // assistants join them into one entity. Add BBB and Yelp once their exact
-    // profile URLs are copied from a logged-in browser (both block bots).
+    // assistants join them into one entity. BBB is the accredited profile
+    // (ID 63417310, the one the seal links to); Yelp is the listing managed
+    // from the info@ account.
     "hasMap": "https://www.google.com/maps?cid=10366607539159563905",
     "sameAs": [
       "https://www.facebook.com/buildandrenovaterva",
       "https://www.instagram.com/mascontractorsva/",
       "https://www.google.com/maps?cid=10366607539159563905",
-      "https://www.houzz.com/professionals/general-contractors/mas-contractors-llc-pfvwus-pf~852168474"
+      "https://www.houzz.com/professionals/general-contractors/mas-contractors-llc-pfvwus-pf~852168474",
+      "https://www.bbb.org/us/va/north-chesterfield/profile/construction/mas-contractors-llc-0603-63417310",
+      "https://www.yelp.com/biz/mas-contractors-richmond-2"
     ],
     "priceRange": "$$",
     "openingHoursSpecification": {
