@@ -1158,6 +1158,15 @@
     "lead": "MAS Contractors LLC is a general contractor with a Virginia Class A contractor license, and our office is in North Chesterfield. We remodel kitchens and bathrooms, build additions, decks and porches, and replace roofing, siding, windows and doors for homes across Chesterfield County, including North Chesterfield and Midlothian.",
     "ctaEstimate": "Get a Free Estimate",
     "ctaCall": "Call",
+    "buildSteps": [
+      "Foundation",
+      "Walls",
+      "Kitchen",
+      "Bedroom",
+      "Bathroom",
+      "Living room"
+    ],
+    "pauseAnimation": "Pause animation",
     "factsTitle": "Why homeowners in Chesterfield call us",
     "facts": [
       {

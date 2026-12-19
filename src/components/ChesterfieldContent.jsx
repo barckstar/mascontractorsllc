@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { BUSINESS } from "@/content/business";
 import { localePath } from "@/i18n/config";
-import { Blueprint, MapPin3D, Ticker, TiltPhotos, SpecNum } from "./fx";
+import { Blueprint, HouseScene, Ticker, TiltPhotos, SpecNum } from "./fx";
 
 // Chesterfield County landing page. A server component on purpose: it is all
 // text, links and three photos, so it ships no JavaScript of its own and the
@@ -45,8 +45,8 @@ export default function ChesterfieldContent({ lang, t, services }) {
                             </a>
                         </div>
                     </div>
-                    <div className="relative -my-10 scale-[0.75] sm:my-0 sm:scale-100">
-                        <MapPin3D tile={280} />
+                    <div className="relative -my-10 scale-[0.85] sm:my-0 sm:scale-90 xl:scale-100">
+                        <HouseScene steps={t.buildSteps} pauseLabel={t.pauseAnimation} />
                     </div>
                 </div>
             </section>

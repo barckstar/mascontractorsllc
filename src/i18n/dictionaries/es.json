@@ -1158,6 +1158,15 @@
     "lead": "MAS Contractors LLC es un contratista general con licencia de contratista Clase A de Virginia, con oficina en North Chesterfield. Remodelamos cocinas y baños, construimos ampliaciones, decks y porches, y cambiamos techos, revestimiento (siding), ventanas y puertas en casas de todo el condado de Chesterfield, incluidos North Chesterfield y Midlothian.",
     "ctaEstimate": "Pida un presupuesto gratis",
     "ctaCall": "Llame al",
+    "buildSteps": [
+      "Cimientos",
+      "Muros",
+      "Cocina",
+      "Cuarto",
+      "Baño",
+      "Sala"
+    ],
+    "pauseAnimation": "Pausar animación",
     "factsTitle": "Por qué nos llaman en Chesterfield",
     "facts": [
       {

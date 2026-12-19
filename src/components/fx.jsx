@@ -12,10 +12,11 @@ export function Blueprint({ className = "" }) {
 // Commercial building that assembles in five stages and comes apart in
 // reverse, in a loop (CSS in globals.css, "Commercial building" block).
 // Geometry is in px on a 280x280 ground; z goes up.
-function box({ x, y, z, w, d, h, dz, step, cls, top = true }) {
+function box({ x, y, z, w, d, h, dz, step, st, cls, top = true }) {
+    const stage = st || `fx-s${step}`;
     const at = (zz) => `translateZ(${zz}px)`;
     const face = (key, style, axis, to, from) => (
-        <div key={key} className={`fx-face ${axis} ${cls} fx-s${step}`} style={{ ...style, "--to": to, "--from": from }} />
+        <div key={key} className={`fx-face ${axis} ${cls} ${stage}`} style={{ ...style, "--to": to, "--from": from }} />
     );
     const faces = [
         face("f", { left: x, top: y + d, width: w, height: h }, "fx-face-x", `${at(z)} rotateX(90deg)`, `${at(z + dz)} rotateX(90deg)`),
@@ -53,33 +54,41 @@ export function BuildScene({ steps, pauseLabel }) {
     ];
     const side = [glass("s1", { left: 12, top: 12, width: 30, height: 116 }, true), glass("s2", { left: 56, top: 12, width: 24, height: 116 }, true)];
     return (
+        <SceneFrame steps={steps} stageClass="fx-s" pauseLabel={pauseLabel} id="fx-build-pause">
+            {/* 1 ground */}
+            <div className="fx-face fx-ground fx-s1" style={{ inset: 0, "--to": "translateZ(0px)", "--from": "translateZ(0px) scale(0.8)" }} />
+            {/* 2 foundation slab rises out of the ground */}
+            {box({ x: 52, y: 62, w: 176, d: 156, z: 0, h: 12, dz: -40, step: 2, cls: "fx-slab" })}
+            {/* 3 walls tilt up */}
+            {wall("wf", { left: W.x, top: W.y + W.d, width: W.w, height: W.h }, "fx-face-x", W.z, frontBack(true))}
+            {wall("wb", { left: W.x, top: W.y, width: W.w, height: W.h }, "fx-face-x", W.z, frontBack(false))}
+            {wall("wl", { left: W.x, top: W.y, width: W.h, height: W.d }, "fx-face-y", W.z, side)}
+            {wall("wr", { left: W.x + W.w, top: W.y, width: W.h, height: W.d }, "fx-face-y", W.z, side)}
+            {/* 4 roof slab and a rooftop unit drop in */}
+            {box({ x: 54, y: 64, w: 172, d: 152, z: W.z + W.h, h: 6, dz: 90, step: 4, cls: "fx-roof" })}
+            {box({ x: 150, y: 96, w: 40, d: 30, z: W.z + W.h + 6, h: 14, dz: 140, step: 4, cls: "fx-unit" })}
+        </SceneFrame>
+    );
+}
+
+// Scene shell shared by BuildScene and HouseScene: the 3D stage, a legend whose
+// dots light up stage by stage, and the pause checkbox (only one scene per page).
+function SceneFrame({ steps, stageClass, pauseLabel, id, children }) {
+    return (
         <div className="fx-build flex flex-col items-center">
             <div aria-hidden="true" className="fx-iso flex items-center justify-center" style={{ height: 400 }}>
-                <div className="fx-iso-stage">
-                    {/* 1 ground */}
-                    <div className="fx-face fx-ground fx-s1" style={{ inset: 0, "--to": "translateZ(0px)", "--from": "translateZ(0px) scale(0.8)" }} />
-                    {/* 2 foundation slab rises out of the ground */}
-                    {box({ x: 52, y: 62, w: 176, d: 156, z: 0, h: 12, dz: -40, step: 2, cls: "fx-slab" })}
-                    {/* 3 walls tilt up */}
-                    {wall("wf", { left: W.x, top: W.y + W.d, width: W.w, height: W.h }, "fx-face-x", W.z, frontBack(true))}
-                    {wall("wb", { left: W.x, top: W.y, width: W.w, height: W.h }, "fx-face-x", W.z, frontBack(false))}
-                    {wall("wl", { left: W.x, top: W.y, width: W.h, height: W.d }, "fx-face-y", W.z, side)}
-                    {wall("wr", { left: W.x + W.w, top: W.y, width: W.h, height: W.d }, "fx-face-y", W.z, side)}
-                    {/* 4 roof slab and a rooftop unit drop in */}
-                    {box({ x: 54, y: 64, w: 172, d: 152, z: W.z + W.h, h: 6, dz: 90, step: 4, cls: "fx-roof" })}
-                    {box({ x: 150, y: 96, w: 40, d: 30, z: W.z + W.h + 6, h: 14, dz: 140, step: 4, cls: "fx-unit" })}
-                </div>
+                <div className="fx-iso-stage">{children}</div>
             </div>
-            <ol aria-hidden="true" className="mt-1 flex flex-wrap justify-center gap-x-5 gap-y-2 font-contrax text-[11px] uppercase tracking-[0.2em] text-white/70">
+            <ol aria-hidden="true" className="mt-1 flex max-w-md flex-wrap justify-center gap-x-5 gap-y-2 font-contrax text-[11px] uppercase tracking-[0.2em] text-white/70">
                 {steps.map((label, i) => (
                     <li key={label} className="flex items-center gap-2">
-                        <span className={`fx-dot fx-s${i + 1}`} style={{ "--to": "none", "--from": "none" }} />
+                        <span className={`fx-dot ${stageClass}${i + 1}`} style={{ "--to": "none", "--from": "none" }} />
                         {label}
                     </li>
                 ))}
             </ol>
-            <input type="checkbox" id="fx-build-pause" className="fx-pause sr-only" />
-            <label htmlFor="fx-build-pause" className="fx-pause-ctl mt-4 cursor-pointer items-center gap-2 rounded-full border border-white/15 px-4 py-1.5 font-body text-xs text-white/70 transition-colors hover:border-secondary hover:text-secondary">
+            <input type="checkbox" id={id} className="fx-pause sr-only" />
+            <label htmlFor={id} className="fx-pause-ctl mt-4 cursor-pointer items-center gap-2 rounded-full border border-white/15 px-4 py-1.5 font-body text-xs text-white/70 transition-colors hover:border-secondary hover:text-secondary">
                 <span aria-hidden="true" className="fx-icon-pause">❚❚</span>
                 <span aria-hidden="true" className="fx-icon-play">▶</span>
                 {pauseLabel}
@@ -88,23 +97,62 @@ export function BuildScene({ steps, pauseLabel }) {
     );
 }
 
-// Tilted 3D map tile with a pin and pulse rings.
-export function MapPin3D({ tile = 280 }) {
+// House that builds itself room by room, open like a dollhouse: the two back
+// walls are full height, the two walls facing the viewer stay low so every
+// room shows. Plan (x right, y toward the viewer): kitchen back-left,
+// bedroom back-right, living room front-left, bathroom front-right.
+export function HouseScene({ steps, pauseLabel }) {
+    const Z = 8; // top of the slab
+    const H = 72; // full wall height
+    const piece = (o) => box({ z: Z, dz: 70, ...o });
+    const floor = (key, x, y, w, d, cls, st) => (
+        <div key={key} className={`fx-face ${cls} ${st}`} style={{ left: x, top: y, width: w, height: d, "--to": `translateZ(${Z + 0.5}px)`, "--from": `translateZ(${Z + 0.5}px)` }} />
+    );
     return (
-        <div aria-hidden="true" className="fx-map relative flex items-center justify-center" style={{ height: tile + 120 }}>
-            <div className="fx-map-tile" style={{ "--tile": `${tile}px` }}>
-                <span className="fx-map-ring" />
-                <span className="fx-map-ring" />
-            </div>
-            {/* Outside the tilted tile so it stands upright; the tile turns around
-                its center, so the center of this box is the tile's center. */}
-            <span className="fx-map-pin">
-                <svg viewBox="0 0 64 86" fill="none">
-                    <path d="M32 84C32 84 60 52 60 30C60 14.5 47.5 2 32 2C16.5 2 4 14.5 4 30C4 52 32 84 32 84Z" fill="#9fe300" />
-                    <circle cx="32" cy="30" r="11" fill="#141414" />
-                </svg>
-            </span>
-        </div>
+        <SceneFrame steps={steps} stageClass="fx-hs" pauseLabel={pauseLabel} id="fx-house-pause">
+            {/* 1 foundation */}
+            <div className="fx-face fx-ground fx-hs1" style={{ inset: 0, "--to": "translateZ(0px)", "--from": "translateZ(0px) scale(0.8)" }} />
+            {box({ x: 36, y: 46, w: 208, d: 188, z: 0, h: Z, dz: -30, st: "fx-hs1", cls: "fx-slab" })}
+
+            {/* 2 walls: back and right full height, front and left low, partitions half height */}
+            {piece({ x: 40, y: 50, w: 200, d: 4, h: H, st: "fx-hs2", cls: "fx-hwall" })}
+            {piece({ x: 236, y: 54, w: 4, d: 176, h: H, st: "fx-hs2", cls: "fx-hwall" })}
+            {piece({ x: 40, y: 54, w: 4, d: 176, h: 14, st: "fx-hs2", cls: "fx-hwall" })}
+            {piece({ x: 44, y: 226, w: 192, d: 4, h: 14, st: "fx-hs2", cls: "fx-hwall" })}
+            {piece({ x: 44, y: 138, w: 70, d: 4, h: 36, st: "fx-hs2", cls: "fx-hpart" })}
+            {piece({ x: 166, y: 138, w: 70, d: 4, h: 36, st: "fx-hs2", cls: "fx-hpart" })}
+            {piece({ x: 138, y: 54, w: 4, d: 84, h: 36, st: "fx-hs2", cls: "fx-hpart" })}
+            {piece({ x: 150, y: 142, w: 4, d: 84, h: 36, st: "fx-hs2", cls: "fx-hpart" })}
+
+            {/* 3 kitchen: tile floor, counter, fridge, island */}
+            {floor("fk", 44, 54, 94, 84, "fx-fl-tile", "fx-hs3")}
+            {piece({ x: 46, y: 56, w: 70, d: 12, h: 18, st: "fx-hs3", cls: "fx-furn" })}
+            {piece({ x: 118, y: 56, w: 18, d: 16, h: 40, st: "fx-hs3", cls: "fx-furn" })}
+            {piece({ x: 66, y: 96, w: 40, d: 18, h: 16, st: "fx-hs3", cls: "fx-soft" })}
+
+            {/* 4 bedroom: wood floor, bed with pillow, nightstand, wardrobe */}
+            {floor("fb", 142, 54, 94, 84, "fx-fl-wood", "fx-hs4")}
+            {piece({ x: 172, y: 58, w: 54, d: 44, h: 10, st: "fx-hs4", cls: "fx-furn" })}
+            {piece({ x: 174, y: 60, w: 50, d: 40, h: 4, z: Z + 10, st: "fx-hs4", cls: "fx-soft" })}
+            {piece({ x: 176, y: 61, w: 42, d: 9, h: 5, z: Z + 14, st: "fx-hs4", cls: "fx-soft" })}
+            {piece({ x: 160, y: 58, w: 10, d: 10, h: 12, st: "fx-hs4", cls: "fx-furn" })}
+            {piece({ x: 146, y: 106, w: 14, d: 28, h: 42, st: "fx-hs4", cls: "fx-furn" })}
+
+            {/* 5 bathroom: small tiles, tub, vanity, toilet */}
+            {floor("ft", 154, 142, 82, 84, "fx-fl-bath", "fx-hs5")}
+            {piece({ x: 200, y: 186, w: 34, d: 38, h: 14, st: "fx-hs5", cls: "fx-soft" })}
+            {piece({ x: 206, y: 145, w: 28, d: 12, h: 18, st: "fx-hs5", cls: "fx-furn" })}
+            {piece({ x: 160, y: 146, w: 12, d: 10, h: 10, st: "fx-hs5", cls: "fx-furn" })}
+            {piece({ x: 160, y: 144, w: 12, d: 4, h: 18, st: "fx-hs5", cls: "fx-furn" })}
+
+            {/* 6 living room: wood floor, rug, sofa, coffee table, armchair */}
+            {floor("fl", 44, 142, 106, 84, "fx-fl-wood", "fx-hs6")}
+            {floor("fr", 56, 158, 80, 60, "fx-rug", "fx-hs6")}
+            {piece({ x: 58, y: 198, w: 70, d: 18, h: 10, st: "fx-hs6", cls: "fx-soft" })}
+            {piece({ x: 58, y: 214, w: 70, d: 8, h: 22, st: "fx-hs6", cls: "fx-soft" })}
+            {piece({ x: 76, y: 170, w: 34, d: 16, h: 8, st: "fx-hs6", cls: "fx-furn" })}
+            {piece({ x: 124, y: 160, w: 18, d: 18, h: 12, st: "fx-hs6", cls: "fx-soft" })}
+        </SceneFrame>
     );
 }
 

@@ -985,105 +985,82 @@ html[lang="es"] :is(h1, h2, h3) {
   66% { opacity: 1; transform: var(--to); }
 }
 
-/* 3D map tile with a floating pin and pulse rings (Chesterfield hero). */
-.fx-map {
-  perspective: 1200px;
+/* House that builds itself room by room (HouseScene in fx.jsx), same
+   technique as the commercial building: faces carry --to/--from, one keyframe
+   per stage, alternate loop, pause checkbox, still under reduced motion.
+   Stages: 1 foundation, 2 walls, 3 kitchen, 4 bedroom, 5 bathroom, 6 living. */
+.fx-hwall {
+  border: 1px solid rgba(159, 227, 0, 0.8);
+  background: rgba(24, 24, 24, 0.75);
 }
-.fx-map-tile {
-  position: relative;
-  width: var(--tile, 280px);
-  height: var(--tile, 280px);
-  transform-style: preserve-3d;
-  transform: rotateX(60deg) rotateZ(-30deg);
-  border: 1.5px solid rgba(159, 227, 0, 0.6);
-  border-radius: 18px;
+.fx-hpart {
+  border: 1px solid rgba(159, 227, 0, 0.6);
+  background: rgba(24, 24, 24, 0.45);
+}
+.fx-furn {
+  border: 1px solid rgba(159, 227, 0, 0.7);
+  background: #2d2d2d;
+}
+.fx-soft {
+  border: 1px solid rgba(159, 227, 0, 0.85);
+  background: rgba(159, 227, 0, 0.24);
+}
+.fx-fl-tile {
+  background: repeating-conic-gradient(rgba(255, 255, 255, 0.09) 0 25%, transparent 0 50%) 0 0 / 12px 12px, #222;
+}
+.fx-fl-wood {
+  background: repeating-linear-gradient(90deg, rgba(159, 227, 0, 0.12) 0 1px, transparent 1px 9px), #262626;
+}
+.fx-fl-bath {
   background:
-    radial-gradient(circle at 50% 50%, rgba(159, 227, 0, 0.22), transparent 55%),
-    linear-gradient(rgba(159, 227, 0, 0.12) 1px, transparent 1px) 0 0 / 28px 28px,
-    linear-gradient(90deg, rgba(159, 227, 0, 0.12) 1px, transparent 1px) 0 0 / 28px 28px,
-    #161616;
-  box-shadow: 0 40px 80px rgba(0, 0, 0, 0.6), 0 0 40px rgba(159, 227, 0, 0.12);
+    linear-gradient(rgba(159, 227, 0, 0.14) 1px, transparent 1px) 0 0 / 7px 7px,
+    linear-gradient(90deg, rgba(159, 227, 0, 0.14) 1px, transparent 1px) 0 0 / 7px 7px,
+    #1f1f1f;
 }
-/* Roads: two thin bands crossing the tile. */
-.fx-map-tile::before,
-.fx-map-tile::after {
-  content: "";
-  position: absolute;
-  background: rgba(255, 255, 255, 0.12);
-}
-.fx-map-tile::before {
-  left: 0;
-  right: 0;
-  top: 58%;
-  height: 6px;
-  transform: rotate(-8deg);
-}
-.fx-map-tile::after {
-  top: 0;
-  bottom: 0;
-  left: 38%;
-  width: 6px;
-  transform: rotate(12deg);
-}
-.fx-map-ring {
-  position: absolute;
-  left: 50%;
-  top: 50%;
-  width: 46%;
-  aspect-ratio: 1;
-  translate: -50% -50%;
-  border: 1.5px solid rgba(159, 227, 0, 0.7);
-  border-radius: 50%;
-}
-.fx-map-ring + .fx-map-ring {
-  width: 80%;
-  border-color: rgba(159, 227, 0, 0.35);
-}
-/* The pin stands upright with its tip on the tile's center. */
-.fx-map-pin {
-  position: absolute;
-  left: 50%;
-  top: 50%;
-  width: 64px;
-  height: 86px;
-  margin: -84px 0 0 -32px;
-}
-.fx-map-pin svg {
-  width: 100%;
-  height: 100%;
-  filter: drop-shadow(0 0 18px rgba(159, 227, 0, 0.55));
+.fx-rug {
+  border: 1px solid rgba(159, 227, 0, 0.55);
+  background: rgba(159, 227, 0, 0.14);
 }
 @media (prefers-reduced-motion: no-preference) {
-  .fx-map-tile {
-    animation: fx-map-in 1.4s cubic-bezier(0.2, 0.8, 0.2, 1) both;
-  }
-  .fx-map-pin svg {
-    animation: fx-pin-drop 0.9s cubic-bezier(0.3, 1.4, 0.5, 1) 0.9s both;
-  }
-  .fx-map-ring {
-    animation: fx-ring 1.8s ease-out 1.3s 3 both;
-  }
-  .fx-map-ring + .fx-map-ring {
-    animation-delay: 1.7s;
+  .fx-build .fx-hs1 { animation: fx-hs1 13s ease-in-out infinite alternate both; }
+  .fx-build .fx-hs2 { animation: fx-hs2 13s ease-in-out infinite alternate both; }
+  .fx-build .fx-hs3 { animation: fx-hs3 13s ease-in-out infinite alternate both; }
+  .fx-build .fx-hs4 { animation: fx-hs4 13s ease-in-out infinite alternate both; }
+  .fx-build .fx-hs5 { animation: fx-hs5 13s ease-in-out infinite alternate both; }
+  .fx-build .fx-hs6 { animation: fx-hs6 13s ease-in-out infinite alternate both; }
+  .fx-build:has(.fx-pause:checked) [class*="fx-hs"] {
+    animation-play-state: paused;
   }
 }
-@keyframes fx-map-in {
-  from {
-    opacity: 0;
-    transform: rotateX(75deg) rotateZ(-60deg) scale(0.8);
-  }
+@keyframes fx-hs1 {
+  0%, 2% { opacity: 0; transform: var(--from); }
+  5% { opacity: 1; transform: var(--from); }
+  13% { transform: var(--to); }
 }
-@keyframes fx-pin-drop {
-  from {
-    opacity: 0;
-    transform: translateY(-90px);
-  }
+@keyframes fx-hs2 {
+  0%, 13% { opacity: 0; transform: var(--from); }
+  16% { opacity: 1; transform: var(--from); }
+  26% { transform: var(--to); }
 }
-@keyframes fx-ring {
-  from {
-    opacity: 0;
-    scale: 0.3;
-  }
+@keyframes fx-hs3 {
+  0%, 26% { opacity: 0; transform: var(--from); }
+  29% { opacity: 1; transform: var(--from); }
+  38% { transform: var(--to); }
+}
+@keyframes fx-hs4 {
+  0%, 38% { opacity: 0; transform: var(--from); }
+  41% { opacity: 1; transform: var(--from); }
+  50% { transform: var(--to); }
+}
+@keyframes fx-hs5 {
+  0%, 50% { opacity: 0; transform: var(--from); }
+  53% { opacity: 1; transform: var(--from); }
+  62% { transform: var(--to); }
+}
+@keyframes fx-hs6 {
+  0%, 62% { opacity: 0; transform: var(--from); }
+  65% { opacity: 1; transform: var(--from); }
+  74% { transform: var(--to); }
 }
 
 /* Photos tilted in 3D that straighten on hover. */
