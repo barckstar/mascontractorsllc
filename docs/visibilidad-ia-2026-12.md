@@ -46,7 +46,7 @@ No se tocó (decide Raúl, ver `preguntas-raul.md`): "family-owned", "hundreds o
 ### Fuera del sitio (lo que más pesa)
 - [ ] **Reseñas de Google** con el enlace `mascontractors.com/review`: meta 25–30. Que cuenten qué obra fue ("nos remodelaron el baño en Midlothian"), sin dictar el texto.
 - [ ] **Search Console:** revisar que el sitio esté incluido en las funciones de IA de Google y mirar el informe de rendimiento de IA (la guía de Google lo menciona).
-- [ ] **Cloudflare:** comprobar que el Bot Fight Mode esté apagado; según Perplexity, bloquea a su robot aunque haya regla de permitir. Mejor aún, poner `@` y `www` en "DNS only", como dice `CLAUDE.md`.
+- [x] **Cloudflare** (2026-12-18): el sitio no pasa por el proxy de Cloudflare (`@` y `www` en "DNS only", responden `Server: Vercel`), así que el Bot Fight Mode no afecta a ningún robot. OAI-SearchBot, PerplexityBot, Claude-SearchBot, Bingbot y GPTBot reciben 200. Mantenerlo así.
 - [ ] **Bing Webmaster → AI Performance:** cada mes, mirar la intención "Local" y la cuota de citas (baseline: 57 citas del 6 nov al 10 dic de 2026).
 - [ ] Listas de "los mejores" y prensa local: seguir `backlinks-plan-2026-12.md`.
 
