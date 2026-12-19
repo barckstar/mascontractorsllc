@@ -119,7 +119,7 @@ export default async function SiteLayout({ children, params }) {
       "https://www.google.com/maps?cid=10366607539159563905",
       "https://www.houzz.com/professionals/general-contractors/mas-contractors-llc-pfvwus-pf~852168474",
       "https://www.bbb.org/us/va/north-chesterfield/profile/construction/mas-contractors-llc-0603-63417310",
-      "https://www.yelp.com/biz/mas-contractors-richmond-2"
+      "https://www.yelp.com/biz/mas-contractors-north-chesterfield-2"
     ],
     "priceRange": "$$",
     "openingHoursSpecification": {
