@@ -39,7 +39,7 @@ No se tocó (decide Raúl, ver `preguntas-raul.md`): "family-owned", "hundreds o
 
 ### En el sitio (lo hace Claude)
 - [x] **BBB y Yelp en `sameAs`** (2026-12-18): ficha acreditada de BBB (ID 63417310) y `yelp.com/biz/mas-contractors-north-chesterfield-2`.
-- [x] **Página de Chesterfield** (2026-12-18): `/chesterfield-va` y `/es/chesterfield-va`. Datos verificados: permisos re-leídos en chesterfield.gov/4030 y /4361, licencia y BBB. Sin obras todavía: las ubicaciones de la galería son etiquetas de SEO, no obras confirmadas. Falta: sección de 3–5 obras cuando Raúl las confirme, y enlazarla desde los 3 posts de permisos (admin, con OK de Leo).
+- [x] **Página de Chesterfield** (2026-12-18): `/chesterfield-va` y `/es/chesterfield-va`. Datos verificados: permisos re-leídos en chesterfield.gov/4030 y /4361, licencia y BBB. Sin obras todavía: las ubicaciones de la galería son etiquetas de SEO, no obras confirmadas. Falta: sección de 3–5 obras cuando Raúl las confirme,. Enlazada desde los 3 posts de permisos el 2026-12-18 (en y es, aprobado por Leo).
 - [x] **Wikidata de Richmond** corregido (2026-12-18): el JSON-LD apuntaba a Q43668 (Louisville, KY); ahora Q43421.
 - [ ] **Fotos y casos reales en servicios:** Google pide experiencia de primera mano. Cada servicio debería tener 1–2 obras reales de MAS (qué se hizo, dónde, qué problema apareció), sin precios.
 - [ ] **Español:** si Raúl confirma que atienden en español, decirlo en About, en el resumen y en el JSON-LD (`knowsLanguage`). En Gemini ya salimos 2.º en español.
