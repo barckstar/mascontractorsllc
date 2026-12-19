@@ -382,8 +382,8 @@
     "carAlt": "Vehículo de MAS Contractors para visitas de presupuesto gratis en Richmond VA",
     "workAlt": "Equipo de MAS Contractors revisando planos del proyecto en Richmond VA",
     "futureBadge": "ILUMINANDO EL FUTURO",
-    "collabA": "El poder de ",
-    "collabB": "trabajar en equipo",
+    "collabA": "Cómo trabajamos ",
+    "collabB": "con usted",
     "collabText1": "La colaboración es el corazón de todo proyecto exitoso. Trabajamos de cerca con nuestros clientes, escuchamos sus necesidades e incorporamos sus comentarios en cada etapa.",
     "collabText2": "En MAS Contractors creemos que los mejores resultados salen de trabajar juntos. Esa forma de trabajar impulsa la creatividad y la innovación, y construye relaciones duraderas basadas en la confianza.",
     "buildEyebrow": "Desde los cimientos",
@@ -393,9 +393,9 @@
       "Drywall",
       "Acabados"
     ],
-    "finalA": "Llevamos",
-    "finalB": " su proyecto",
-    "finalC": "al siguiente nivel",
+    "finalA": "¿Listo para",
+    "finalB": " empezar",
+    "finalC": "su obra en Richmond?",
     "finalText": "Como contratistas, sabemos que cada proyecto es único, y nos comprometemos a entregar soluciones a la medida de lo que usted necesita.",
     "finalButton": "PIDA SU PRESUPUESTO AHORA"
   },
@@ -543,7 +543,29 @@
         "title": "Entrega",
         "text": "50 % por adelantado y 50 % al terminar. Entregamos calidad con total transparencia."
       }
-    ]
+    ],
+    "facts": {
+      "title": "MAS Contractors en resumen",
+      "intro": "MAS Contractors LLC es un contratista general con licencia de contratista Clase A de Virginia, con oficina en North Chesterfield, VA, que trabaja en Richmond y sus alrededores.",
+      "rows": {
+        "company": "Empresa",
+        "license": "Licencia",
+        "licenseValue": "Contratista Clase A de Virginia, DPOR n.º ",
+        "bbb": "Better Business Bureau",
+        "bbbValue": "Empresa acreditada por el BBB",
+        "office": "Oficina",
+        "officeValue": "North Chesterfield, VA",
+        "area": "Zona de servicio",
+        "areaValue": "Richmond, condado de Chesterfield, North Chesterfield, Midlothian, Henrico y Glen Allen, VA",
+        "services": "Servicios",
+        "servicesValue": "Remodelación de cocinas y baños, ampliaciones de casa y de cuartos, decks y porches, techos, revestimiento (siding), cambio de ventanas, instalación de puertas, carpintería de molduras y trabajos de azulejo",
+        "hours": "Horario",
+        "hoursValue": "Lunes a viernes, de 8 a. m. a 5 p. m.",
+        "contact": "Contacto",
+        "estimates": "Presupuestos",
+        "estimatesValue": "Visita y presupuesto gratis en el lugar"
+      }
+    }
   },
   "servicesPage": {
     "titleA": "Servicios de construcción y remodelación en ",

@@ -382,8 +382,8 @@
     "carAlt": "MAS Contractors fleet vehicle for free estimate site visits in Richmond VA",
     "workAlt": "MAS Contractors team discussing blueprints and project plans in Richmond VA",
     "futureBadge": "ILLUMINATING THE FUTURE",
-    "collabA": "Unlocking ",
-    "collabB": "Collaborative Excellence",
+    "collabA": "How We Work ",
+    "collabB": "With You",
     "collabText1": "Collaboration is at the heart of every successful project. We work closely with our clients, listening to their needs and incorporating their feedback at every stage.",
     "collabText2": "At MAS Contractors, we believe that the best results come from working together. Our collaborative approach not only enhances creativity and innovation but also builds lasting relationships based on trust.",
     "buildEyebrow": "From the ground up",
@@ -393,9 +393,9 @@
       "Drywall",
       "Finish"
     ],
-    "finalA": "Elevating",
+    "finalA": "Ready to Start",
     "finalB": " Your",
-    "finalC": "Construction Journey",
+    "finalC": "Richmond Project?",
     "finalText": "As contractors, we understand that every project is unique, and we are committed to delivering tailored solutions that meet your specific needs.",
     "finalButton": "GET A QUOTE NOW"
   },
@@ -543,7 +543,29 @@
         "title": "Completion",
         "text": "50% upfront, 50% upon completion. We deliver quality and transparency."
       }
-    ]
+    ],
+    "facts": {
+      "title": "MAS Contractors at a Glance",
+      "intro": "MAS Contractors LLC is a general contractor with a Virginia Class A contractor license, based in North Chesterfield, VA, serving Richmond and the surrounding area.",
+      "rows": {
+        "company": "Company",
+        "license": "License",
+        "licenseValue": "Virginia Class A Contractor, DPOR #",
+        "bbb": "Better Business Bureau",
+        "bbbValue": "BBB Accredited Business",
+        "office": "Office",
+        "officeValue": "North Chesterfield, VA",
+        "area": "Service area",
+        "areaValue": "Richmond, Chesterfield County, North Chesterfield, Midlothian, Henrico and Glen Allen, VA",
+        "services": "Services",
+        "servicesValue": "Kitchen and bathroom remodeling, home and room additions, decks and porches, roofing, siding, window replacement, door installation, trim carpentry and tile work",
+        "hours": "Hours",
+        "hoursValue": "Monday to Friday, 8 a.m. to 5 p.m.",
+        "contact": "Contact",
+        "estimates": "Estimates",
+        "estimatesValue": "Free on-site visit and estimate"
+      }
+    }
   },
   "servicesPage": {
     "titleA": "Construction & Remodeling Services in ",

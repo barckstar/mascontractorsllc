@@ -78,8 +78,9 @@ export default async function SiteLayout({ children, params }) {
     },
     "geo": {
       "@type": "GeoCoordinates",
-      "latitude": 37.5015,
-      "longitude": -77.5651
+      // Same pin as the Google Business Profile (read from its Maps link 2026-12-18).
+      "latitude": 37.4975,
+      "longitude": -77.6056
     },
     "areaServed": [
       { "@type": "City", "name": "Richmond", "sameAs": "https://www.wikidata.org/wiki/Q43668" },
@@ -107,9 +108,15 @@ export default async function SiteLayout({ children, params }) {
       "Residential Remodeling",
       "Deck Building"
     ],
+    // Profiles that describe this same business, so search engines and AI
+    // assistants join them into one entity. Add BBB and Yelp once their exact
+    // profile URLs are copied from a logged-in browser (both block bots).
+    "hasMap": "https://www.google.com/maps?cid=10366607539159563905",
     "sameAs": [
-      "https://www.facebook.com/buildandrenovaterva?_rdr",
-      "https://www.instagram.com/mascontractorsva/"
+      "https://www.facebook.com/buildandrenovaterva",
+      "https://www.instagram.com/mascontractorsva/",
+      "https://www.google.com/maps?cid=10366607539159563905",
+      "https://www.houzz.com/professionals/general-contractors/mas-contractors-llc-pfvwus-pf~852168474"
     ],
     "priceRange": "$$",
     "openingHoursSpecification": {

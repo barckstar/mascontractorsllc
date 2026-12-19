@@ -9,6 +9,7 @@ import { useI18n } from "@/i18n/I18nProvider";
 import { ABOUT_PHOTOS } from "@/content/aboutPhotos";
 import { EASE, fadeInUp, Eyebrow, PrimaryCta, Photo, GlowCard, reveal } from "./ui";
 import Certifications from "./Certifications";
+import { BUSINESS } from "@/content/business";
 
 const staggerContainer = {
     hidden: { opacity: 0 },
@@ -99,6 +100,37 @@ export default function AboutPageContent({ photos }) {
                 <m.div {...reveal} className="mt-16">
                     <Certifications />
                 </m.div>
+
+                {/* Plain facts in one block: a self-contained summary that people,
+                    search engines and AI assistants can quote as-is. Only verified
+                    data here (license checked on DPOR, BBB accreditation confirmed). */}
+                <div className="mx-auto mt-20 max-w-4xl rounded-3xl border border-white/10 bg-[#181818] p-8 md:p-12">
+                    <h2 className="mb-4 font-contrax text-2xl uppercase text-white md:text-3xl">{a.facts.title}</h2>
+                    <p className="mb-8 font-body text-lg leading-relaxed text-white/90">{a.facts.intro}</p>
+                    <dl className="grid gap-x-10 gap-y-5 font-body sm:grid-cols-[max-content_1fr]">
+                        {[
+                            [a.facts.rows.company, BUSINESS.name],
+                            [a.facts.rows.license, `${a.facts.rows.licenseValue}${BUSINESS.license.number}`],
+                            [a.facts.rows.bbb, a.facts.rows.bbbValue],
+                            [a.facts.rows.office, a.facts.rows.officeValue],
+                            [a.facts.rows.area, a.facts.rows.areaValue],
+                            [a.facts.rows.services, a.facts.rows.servicesValue],
+                            [a.facts.rows.hours, a.facts.rows.hoursValue],
+                            [a.facts.rows.estimates, a.facts.rows.estimatesValue],
+                        ].map(([term, value]) => (
+                            <React.Fragment key={term}>
+                                <dt className="font-bold text-[#9fe300]">{term}</dt>
+                                <dd className="text-white/90">{value}</dd>
+                            </React.Fragment>
+                        ))}
+                        <dt className="font-bold text-[#9fe300]">{a.facts.rows.contact}</dt>
+                        <dd className="text-white/90">
+                            <a href={BUSINESS.phoneHref} className="underline decoration-[#9fe300]/50 hover:text-[#9fe300]">{BUSINESS.phone}</a>
+                            {" · "}
+                            <a href={BUSINESS.emailHref} className="underline decoration-[#9fe300]/50 hover:text-[#9fe300]">{BUSINESS.email}</a>
+                        </dd>
+                    </dl>
+                </div>
             </section>
 
             {/* Mission, Vision, Values */}
