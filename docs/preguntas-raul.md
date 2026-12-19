@@ -35,7 +35,7 @@ Se quitaron porque no había cómo comprobarlos y ChatGPT/Copilot leen ese archi
 - [ ] "Founded in 2014" (la licencia DPOR es de diciembre de 2015). ¿Cuál es el año real?
 - [ ] "500+ projects" y "11+ years".
 - [ ] "Fully insured": ¿hay certificado de seguro (COI)? (ver también la pregunta del seguro arriba).
-- [ ] "Certified James Hardie installer": ¿hay certificado?
+- [ ] "Certified James Hardie installer": ¿hay certificado? **Ojo:** el post de techo y siding del blog (admin, post 17, en y es) todavía lo dice. Si no hay certificado, quitarlo de ahí también. Y los posts del deck (2) y de ampliaciones (7) dicen que MAS tramita los permisos: confirmarlo junto con la pregunta de la sección 5.
 - [ ] "Berkadia project in Richmond": ¿es real y se puede nombrar?
 
 ## 4. Decisiones
