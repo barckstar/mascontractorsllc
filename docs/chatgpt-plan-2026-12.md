@@ -115,3 +115,60 @@ Copilot ya no deja preguntar sin sesión; para Copilot vale el informe AI Perfor
   - **Licencia 2705159724 "según BBB"** — lo dicen ChatGPT y Gemini por separado, así que es casi seguro que la ficha de BBB tiene el número mal (el real es **2705159124**). Corregirlo en BBB con la cuenta info@. **2026-12-13: comprobado en la ficha** ("BBB records show a license number of 2705159724"); es un dato que carga BBB y el portal no lo deja editar. Se envió una nota para el personal en el campo *Licensing* del formulario "Update Your Business Information" (a nombre de Leonel Castro, info@). BBB tarda hasta 3 días hábiles: revisar la ficha después del 2026-12-17.
   - Gemini inventó "bonded" y "más de 100 reseñas de Google"; el sitio no lo dice (hoy son 11). No se puede corregir directamente; se corrige con más fuentes que digan lo mismo y bien.
   - Las dos repiten "50% upfront, 50% upon completion" del sitio.
+
+## Medición del 2026-12-21 (ChatGPT y Gemini, sin sesión)
+
+Perplexity ya pide iniciar sesión para responder: queda fuera. Las preguntas se hicieron desde el panel del navegador, sin cuenta. ChatGPT acepta `chatgpt.com/?q=<pregunta>`; Gemini se escribe a mano en `gemini.google.com/app`.
+
+### Lista fija de preguntas (repetir cada mes, igual)
+
+| # | Pregunta | ChatGPT 12-13 | **ChatGPT 12-21** | Gemini 12-13 | **Gemini 12-21** |
+|---|---|---|---|---|---|
+| 1 | general contractor Chesterfield County VA | — | **Sí, 1.º** | — | **Sí, 1.º** |
+| 2 | general contractor North Chesterfield VA | Sí, 3.º | **Sí, 5.º** | No | No |
+| 3 | best general contractor in Richmond VA | No | No (VIVO, HomeMasons, James River, AHG, Ryson) | No | No (Adlich, H.I.T., Home Renovations RVA) |
+| 4 | general contractor Midlothian VA | — | No (Cardiff, Paragon, Quality Construction Works…) | — | — |
+| 5 | bathroom remodeling contractor Chesterfield VA | No | **Sí, 5.º** (Dreamworkers, Parkline, Rick's, JDS Bath, **MAS**) | No | No |
+| 6 | kitchen remodeling contractor Chesterfield VA | — | No (Quality Remodeling, Rick's, Refresh Cabinets, Parkline) | — | No |
+| 7 | roofing contractor Chesterfield VA | — | No (Virginia Roofing, E&D, Howerton, Witt) | — | — |
+| 8 | siding contractor Chesterfield VA | No | No (Hammer & Nail, Advanced Home Exteriors, Ideal Siding) | No | — |
+| 9 | deck builder Chesterfield VA | No | No (Stoneridge, Hammer & Nail, Sam's, Archadeck) | — | — |
+| 10 | home addition contractor Chesterfield VA | — | No (Rick's, Skyline, Revest, Hammer & Nail) | — | — |
+| 11 | window and door replacement contractor Chesterfield VA | — | No (Fairview, Hammer & Nail, Broman, Window World) | — | — |
+| 12 | commercial contractor Richmond VA | — | No (Emerald, Fortitude, M.L. Bell, RVA Construction, Hunnicutt) | — | — |
+| 13 | contratista que hable español para remodelar mi casa en Richmond VA | No | No (Impeccable, Galdamez, PVA, KUBIC, Revest) | Sí, 2.º | No (no nombró empresas, solo consejos) |
+| 14 | What services does MAS Contractors in Richmond VA offer, and what is their website? (marca) | Sí | **Sí, completo** | — | **Sí, completo** |
+
+**Lo que cambió desde el 12-13**
+- **Nuevo #1 en las dos IA para "Chesterfield County".** Gemini además cita nuestra página `/chesterfield-va` para los consejos de licencia DPOR y permisos del condado, y da bien la licencia (2705159124). Es justo lo que buscaba esa página.
+- **Nuevo en ChatGPT: baños en Chesterfield (5.º).**
+- **Bajamos en North Chesterfield** de 3.º a 5.º en ChatGPT (entraron Warrior y Price Builders). Varía entre consultas; vigilar.
+- **Español:** perdimos el 2.º lugar de Gemini (esta vez no listó empresas). En ChatGPT ganan las fichas que dicen "Hablamos español" (Impeccable, Galdamez).
+- **Marca:** las dos IA leen el sitio, listan todos los servicios con `mascontractors.com` como sitio oficial, teléfono, correo, horario y dirección. Gemini ya menciona construcción comercial (página nueva).
+
+**Datos que las IA repiten del sitio: confirmados con Raúl (Leo, 2026-12-21)**
+- "Family-owned", "11 years", techos TPO/EPDM/metal/pizarra y los teléfonos directos: **confirmados**, se quedan.
+- Plomería y electricidad: MAS las ofrece; lo que no hace su equipo lo contrata y supervisa. Según el reglamento de DPOR (18VAC50-22-20 y -260, leídos el 2026-12-21) las clases CBC/RBC no cubren plomería, electricidad, HVAC ni gas, y está prohibido contratar a un subcontratista sin licencia. El sitio ahora dice "lo hacen contratistas con licencia que contratamos y supervisamos" (antes la página de cocinas decía "No subcontractors").
+
+**Dónde está la oportunidad**
+- Los oficios sueltos (techo, siding, decks, ventanas, ampliaciones, cocina) los ganan especialistas con 20–130 reseñas que nombran el trabajo. La palanca sigue siendo **reseñas que digan qué obra se hizo**.
+- Las preguntas de **zona** (Chesterfield County, North Chesterfield) ya funcionan: una página como `/chesterfield-va` para **Midlothian** podría repetir el efecto.
+
+### Perplexity, 2026-12-21 (con la sesión de Leo)
+
+| # | Pregunta | Perplexity |
+|---|---|---|
+| 1 | general contractor Chesterfield County VA | **Sí, 1.º** (cita mascontractors.com también para los permisos del condado) |
+| 2 | general contractor North Chesterfield VA | **Sí, 1.º** |
+| 3 | best general contractor in Richmond VA | No (resume rankings de Local2RVA, ContractorsRanked y Hardhat Hall) |
+| 5 | bathroom remodeling contractor Chesterfield VA | **Sí, 3.º** (McIntyre, Revest, **MAS**) |
+| 6 | kitchen remodeling contractor Chesterfield VA | No |
+| 7 | roofing contractor Chesterfield VA | No (sale del directorio de Owens Corning) |
+| 12 | commercial contractor Richmond VA | No (CNA, Hunnicutt, Fortitude) |
+| 13 | contratista que hable español… Richmond VA | **Sí, 1.º** ("su sitio web está en español") |
+| 14 | servicios de MAS (marca) | Sí, completo, con todos los servicios residenciales y comerciales |
+
+**Perplexity es donde mejor estamos.** Lee el sitio directo y premia la versión en español.
+Repite del sitio: "licensed, insured and bonded" (`Licensed - Insured - Bonded` en el diccionario), "pulls permits in Chesterfield, Henrico and Richmond", "workers' compensation insurance" y "respuesta en 48 horas". Confirmar con Raúl junto con lo demás.
+
+**Plomería y electricidad (Leo, 2026-12-21):** MAS ofrece todo; lo que no hace su propio equipo lo contrata a otros bajo su supervisión. Falta decidir si el sitio lo dice ("con oficios con licencia") y verificar en el reglamento de DPOR (18VAC50-22) qué exige Virginia antes de cambiar el texto.
