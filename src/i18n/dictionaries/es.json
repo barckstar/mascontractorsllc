@@ -427,7 +427,8 @@
     "button": "PIDA UN PRESUPUESTO GRATIS",
     "ready": "¿Listo para empezar su proyecto? Hablemos.",
     "areaLink": "Contratista en el condado de Chesterfield",
-    "expertiseLink": "Construcción comercial"
+    "expertiseLink": "Construcción comercial",
+    "areaLink2": "Contratista en Midlothian"
   },
   "certifications": {
     "dporAlt": "Licencia DPOR - Contratista de Virginia",
@@ -804,6 +805,10 @@
         "title": "Condado de Chesterfield"
       },
       {
+        "url": "/midlothian-va",
+        "title": "Midlothian, VA"
+      },
+      {
         "url": "/gallery",
         "title": "Galería"
       },
@@ -970,7 +975,9 @@
       "chesterfield": "Contratista general en el condado de Chesterfield",
       "chesterfieldEyebrow": "North Chesterfield, VA",
       "commercial": "Construcción comercial, licencia Clase A",
-      "commercialEyebrow": "Comercial · Richmond, VA"
+      "commercialEyebrow": "Comercial · Richmond, VA",
+      "midlothian": "Contratista general en Midlothian",
+      "midlothianEyebrow": "Midlothian, VA"
     },
     "privacy": {
       "title": "Política de privacidad | MAS Contractors LLC",
@@ -996,6 +1003,17 @@
         "Techos comerciales Richmond VA",
         "Remodelación de oficinas Richmond VA",
         "Contratista Clase A Richmond"
+      ]
+    },
+    "midlothian": {
+      "title": "Contratista general en Midlothian, VA | MAS Contractors",
+      "description": "Empresa familiar de contratista general Clase A que atiende Midlothian, VA desde North Chesterfield: cocinas, baños, ampliaciones, decks, techos y siding.",
+      "keywords": [
+        "Contratista general Midlothian VA",
+        "Remodelación Midlothian VA",
+        "Remodelación de cocina Midlothian",
+        "Remodelación de baño Midlothian",
+        "Permiso de construcción Midlothian"
       ]
     }
   },
@@ -1558,5 +1576,171 @@
         }
       ]
     ]
+  },
+  "midlothianPage": {
+    "eyebrow": "Midlothian, Virginia",
+    "h1": "Contratista general en Midlothian, VA",
+    "lead": "Midlothian forma parte del condado de Chesterfield, el mismo condado de nuestra oficina en North Chesterfield. MAS Contractors LLC es una empresa familiar de contratista general con licencia Clase A de Virginia: remodelamos cocinas y baños, construimos ampliaciones, decks y porches, y cambiamos techos, revestimientos, ventanas y puertas en casas de Midlothian.",
+    "ctaEstimate": "Pida un presupuesto gratis",
+    "ctaCall": "Llame al",
+    "buildSteps": [
+      "Cimientos",
+      "Muros",
+      "Cocina",
+      "Cuarto",
+      "Baño",
+      "Sala"
+    ],
+    "pauseAnimation": "Pausar animación",
+    "factsTitle": "Por qué nos llaman en Midlothian",
+    "facts": [
+      {
+        "title": "Mismo condado",
+        "text": "Nuestra oficina está en North Chesterfield, en el condado de Chesterfield como Midlothian, así que trabajamos con la misma oficina de permisos del condado en cada obra."
+      },
+      {
+        "title": "Licencia Clase A",
+        "text": "Licencia de contratista Clase A de Virginia, DPOR #{license}. Puede comprobarla en el buscador oficial del estado."
+      },
+      {
+        "title": "Empresa familiar",
+        "text": "MAS Contractors es una empresa familiar con más de 11 años en la construcción."
+      },
+      {
+        "title": "Presupuesto gratis",
+        "text": "Visitamos la casa, vemos el trabajo y le damos un presupuesto gratis."
+      }
+    ],
+    "verifyLicense": "Verificar la licencia en DPOR",
+    "servicesTitle": "Nuestros servicios en Midlothian",
+    "servicesText": "Cada página explica cómo se hace el trabajo, qué puede salir mal y qué preguntar antes de contratar.",
+    "permitsTitle": "¿Quién da los permisos de construcción en Midlothian?",
+    "permitsLead": "Midlothian es una comunidad no incorporada, no un pueblo con su propio departamento de construcción. Para una casa en la parte de Midlothian que está en el condado de Chesterfield, los permisos los da la oficina de Inspección de Edificios del condado de Chesterfield. Estos son los proyectos que más salen en nuestro tipo de trabajo:",
+    "permitsHead": {
+      "work": "Obra en una casa unifamiliar",
+      "permit": "¿Permiso?"
+    },
+    "yes": "Sí",
+    "no": "No",
+    "permitRows": [
+      {
+        "work": "Construir, reemplazar, ampliar o reparar la estructura de un deck, esté unido a la casa o no",
+        "permit": true
+      },
+      {
+        "work": "Construir una ampliación de la casa o de un garaje unido a ella",
+        "permit": true
+      },
+      {
+        "work": "Mover, agregar o quitar una pared",
+        "permit": true
+      },
+      {
+        "work": "Tubería o aparatos de plomería nuevos, como mover el fregadero de la cocina",
+        "permit": true
+      },
+      {
+        "work": "Cableado eléctrico nuevo, o cambiar el panel o el equipo de servicio",
+        "permit": true
+      },
+      {
+        "work": "Agrandar o abrir un hueco nuevo de ventana o puerta",
+        "permit": true
+      },
+      {
+        "work": "Cambiar ventanas y puertas sin cambios en la estructura",
+        "permit": false
+      },
+      {
+        "work": "Cambiar las tejas del techo, o reparar el siding o el drywall (las reparaciones de estructura sí llevan permiso)",
+        "permit": false
+      },
+      {
+        "work": "Instalar gabinetes, pisos nuevos o pintar",
+        "permit": false
+      },
+      {
+        "work": "Cambiar lavabos, inodoros o grifos",
+        "permit": false
+      }
+    ],
+    "permitsNotes": [
+      "Una dirección postal de Midlothian no dice por sí sola el condado: el permiso lo da el condado donde está la propiedad, que aparece en la factura del impuesto sobre la propiedad.",
+      "La lista de obras sin permiso vale para casas unifamiliares, no para apartamentos ni condominios.",
+      "El condado recibe la solicitud del dueño, de un contratista con licencia o de un representante del dueño con su permiso por escrito. Se puede presentar en línea en el portal ELM del condado.",
+      "Cada obra es distinta: en la visita del presupuesto gratis le decimos qué permisos creemos que necesitará su proyecto."
+    ],
+    "permitsSource": "Fuente: Inspección de Edificios del condado de Chesterfield, “Residential Permits and Inspections Processes” y “Residential Construction”, consultadas el 18 de diciembre de 2026.",
+    "guidesTitle": "Guías de permisos del condado de Chesterfield, incluido Midlothian",
+    "guides": [
+      {
+        "slug": "deck-permit-chesterfield-county-virginia",
+        "title": "¿Necesito permiso para construir un deck en el condado de Chesterfield?"
+      },
+      {
+        "slug": "home-addition-permit-chesterfield-county-virginia",
+        "title": "¿Necesito permiso para una ampliación en el condado de Chesterfield?"
+      },
+      {
+        "slug": "roof-replacement-siding-permit-chesterfield-county-virginia",
+        "title": "¿Necesito permiso para cambiar el techo o el siding en el condado de Chesterfield?"
+      }
+    ],
+    "readGuide": "Leer la guía",
+    "photosTitle": "Algunos de nuestros trabajos",
+    "photos": [
+      {
+        "src": "/gallery/BathroomRemodel-FreestandingTub.jpeg",
+        "alt": "Remodelación de baño con tina independiente por MAS Contractors",
+        "caption": "Remodelación de baño"
+      },
+      {
+        "src": "/gallery/Additions.jpeg",
+        "alt": "Ampliación tipo solárium en construcción por MAS Contractors",
+        "caption": "Ampliación tipo solárium"
+      },
+      {
+        "src": "/gallery/Trim.jpeg",
+        "alt": "Paneles de pared y techo artesonado por MAS Contractors",
+        "caption": "Carpintería de acabado"
+      }
+    ],
+    "seeGallery": "Ver toda la galería",
+    "faqTitle": "Preguntas frecuentes",
+    "faq": [
+      {
+        "q": "¿Midlothian está en el condado de Chesterfield?",
+        "a": "Sí. La Oficina del Censo de EE. UU. ubica Midlothian en el condado de Chesterfield. Midlothian es una comunidad no incorporada, así que los permisos y las inspecciones los manejan las oficinas del condado."
+      },
+      {
+        "q": "¿Quién da los permisos de construcción para una casa en Midlothian?",
+        "a": "Para una casa en la parte de Midlothian que está en el condado de Chesterfield, la oficina de Inspección de Edificios del condado de Chesterfield. El permiso siempre lo da el condado donde está la propiedad, que aparece en la factura del impuesto sobre la propiedad."
+      },
+      {
+        "q": "¿Necesito permiso para construir un deck en Midlothian?",
+        "a": "Sí, para una casa en el condado de Chesterfield. El condado exige permiso de construcción para construir, reemplazar, ampliar o reparar la estructura de un deck, esté o no unido a la casa."
+      },
+      {
+        "q": "¿Necesito permiso para remodelar mi cocina o mi baño en Midlothian?",
+        "a": "Depende del trabajo. En el condado de Chesterfield no necesitan permiso los gabinetes nuevos, los pisos nuevos, la pintura ni cambiar fregaderos, inodoros o grifos. Sí lo necesitan la tubería o los aparatos sanitarios nuevos, el cableado nuevo, un panel nuevo o mover una pared."
+      },
+      {
+        "q": "¿Cómo compruebo que un contratista tiene licencia en Virginia?",
+        "a": "Busque el nombre o el número de licencia del contratista en el buscador de licencias del Departamento de Regulación Profesional y Ocupacional de Virginia (DPOR). MAS Contractors LLC tiene la licencia Clase A #{license}."
+      },
+      {
+        "q": "¿Dan presupuestos gratis en Midlothian?",
+        "a": "Sí. Visitamos la casa, vemos el trabajo con usted y le damos un presupuesto gratis."
+      }
+    ],
+    "ctaTitle": "¿Planea una obra en Midlothian?",
+    "ctaText": "Cada obra es distinta y trae sus propios retos, por eso empezamos con una visita y un presupuesto gratis.",
+    "breadcrumbHome": "Inicio",
+    "breadcrumb": "Midlothian, VA",
+    "footerLink": "Midlothian, VA",
+    "sources": {
+      "permits": "https://www.chesterfield.gov/4030/Residential-Permits-and-Inspections-Proc",
+      "residential": "https://www.chesterfield.gov/4361/Residential-Construction"
+    }
   }
 }

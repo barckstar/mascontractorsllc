@@ -61,6 +61,8 @@ export default function LocalBusiness({ reviews = REVIEWS_SNAPSHOT }) {
                                 <h3 className="text-white font-bold mb-1">{lb.areaTitle}</h3>
                                 <p className="text-sm text-gray-400">{lb.areaText}</p>
                                 <Link href={href("/chesterfield-va")} className="text-sm text-[#9fe300] underline underline-offset-4 hover:text-white">{lb.areaLink}</Link>
+                                <span className="mx-2 text-gray-600">·</span>
+                                <Link href={href("/midlothian-va")} className="text-sm text-[#9fe300] underline underline-offset-4 hover:text-white">{lb.areaLink2}</Link>
                             </div>
                         </div>
 

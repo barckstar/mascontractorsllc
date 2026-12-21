@@ -239,13 +239,14 @@ const PHOTO = {
     gallery: "/gallery/FR1.jpg",
     services: "/gallery/CustomRoomAdditions1.png",
     chesterfield: "/gallery/Deck.jpeg",
+    midlothian: "/gallery/BathroomRemodel-FreestandingTub.jpeg",
     commercial: "/gallery/Berkadia4.jpg",
 };
 
 // Static pages: eyebrow and headline come from meta.og in the dictionary.
 export function pageImage(lang, key) {
     const og = getDictionary(lang).meta.og;
-    const EYEBROW = { home: og.tagline, services: og.servicesEyebrow, chesterfield: og.chesterfieldEyebrow, commercial: og.commercialEyebrow };
+    const EYEBROW = { home: og.tagline, services: og.servicesEyebrow, chesterfield: og.chesterfieldEyebrow, midlothian: og.midlothianEyebrow, commercial: og.commercialEyebrow };
     const TITLE = { home: og.homeTitle };
     return {
         alt: `MAS Contractors — ${TITLE[key] ?? og[key]}`,

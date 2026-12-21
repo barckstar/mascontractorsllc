@@ -427,7 +427,8 @@
     "button": "GET A FREE ESTIMATE",
     "ready": "Ready to start your project? Let's talk.",
     "areaLink": "Contractor in Chesterfield County",
-    "expertiseLink": "Commercial construction"
+    "expertiseLink": "Commercial construction",
+    "areaLink2": "Contractor in Midlothian"
   },
   "certifications": {
     "dporAlt": "DPOR License - Virginia Contractor",
@@ -804,6 +805,10 @@
         "title": "Chesterfield County, VA"
       },
       {
+        "url": "/midlothian-va",
+        "title": "Midlothian, VA"
+      },
+      {
         "url": "/gallery",
         "title": "Gallery"
       },
@@ -970,7 +975,9 @@
       "chesterfield": "General contractor in Chesterfield County",
       "chesterfieldEyebrow": "North Chesterfield, VA",
       "commercial": "Commercial construction, Class A licensed",
-      "commercialEyebrow": "Commercial · Richmond, VA"
+      "commercialEyebrow": "Commercial · Richmond, VA",
+      "midlothian": "General contractor in Midlothian",
+      "midlothianEyebrow": "Midlothian, VA"
     },
     "privacy": {
       "title": "Privacy Policy | MAS Contractors LLC",
@@ -996,6 +1003,17 @@
         "Commercial Roofing Richmond VA",
         "Office Build-Out Richmond VA",
         "Class A Contractor Richmond"
+      ]
+    },
+    "midlothian": {
+      "title": "General Contractor in Midlothian, VA | MAS Contractors",
+      "description": "Family-owned Class A general contractor serving Midlothian, VA from North Chesterfield: kitchens, bathrooms, additions, decks, roofing and siding.",
+      "keywords": [
+        "General Contractor Midlothian VA",
+        "Remodeling Contractor Midlothian",
+        "Kitchen Remodel Midlothian VA",
+        "Bathroom Remodel Midlothian VA",
+        "Midlothian VA Building Permit"
       ]
     }
   },
@@ -1558,5 +1576,171 @@
         }
       ]
     ]
+  },
+  "midlothianPage": {
+    "eyebrow": "Midlothian, Virginia",
+    "h1": "General Contractor in Midlothian, VA",
+    "lead": "Midlothian is part of Chesterfield County, the same county as our office in North Chesterfield. MAS Contractors LLC is a family-owned general contractor with a Virginia Class A license, and we remodel kitchens and bathrooms, build additions, decks and porches, and replace roofing, siding, windows and doors for homes in Midlothian.",
+    "ctaEstimate": "Get a Free Estimate",
+    "ctaCall": "Call",
+    "buildSteps": [
+      "Foundation",
+      "Walls",
+      "Kitchen",
+      "Bedroom",
+      "Bathroom",
+      "Living room"
+    ],
+    "pauseAnimation": "Pause animation",
+    "factsTitle": "Why Midlothian homeowners call us",
+    "facts": [
+      {
+        "title": "Same county",
+        "text": "Our office is in North Chesterfield, in Chesterfield County like Midlothian, so we work with the same county permit office on every job."
+      },
+      {
+        "title": "Class A license",
+        "text": "Virginia Class A contractor license, DPOR #{license}. You can check it on the state's official lookup."
+      },
+      {
+        "title": "Family-owned",
+        "text": "MAS Contractors is a family-owned company with more than 11 years in construction."
+      },
+      {
+        "title": "Free estimates",
+        "text": "We visit the house, look at the job and give you a free estimate."
+      }
+    ],
+    "verifyLicense": "Verify the license on DPOR",
+    "servicesTitle": "Our services in Midlothian",
+    "servicesText": "Each page explains how the work is done, what can go wrong and what to ask before you hire.",
+    "permitsTitle": "Who issues building permits in Midlothian?",
+    "permitsLead": "Midlothian is an unincorporated community, not a town with its own building department. For a home in the Chesterfield County part of Midlothian, permits come from Chesterfield County Building Inspection. These are the projects that come up most with our kind of work:",
+    "permitsHead": {
+      "work": "Work on a single-family home",
+      "permit": "Permit?"
+    },
+    "yes": "Yes",
+    "no": "No",
+    "permitRows": [
+      {
+        "work": "Building, replacing, adding to or structurally repairing a deck, attached to the house or not",
+        "permit": true
+      },
+      {
+        "work": "Building an addition onto the house or an attached garage",
+        "permit": true
+      },
+      {
+        "work": "Moving, adding or removing a wall",
+        "permit": true
+      },
+      {
+        "work": "New plumbing piping or fixtures, such as moving the kitchen sink",
+        "permit": true
+      },
+      {
+        "work": "New electrical wiring, or replacing a panel or service equipment",
+        "permit": true
+      },
+      {
+        "work": "Enlarging or adding a window or door opening",
+        "permit": true
+      },
+      {
+        "work": "Replacing windows and doors with no structural change",
+        "permit": false
+      },
+      {
+        "work": "Re-roofing, or repairing siding or drywall (structural repairs do need a permit)",
+        "permit": false
+      },
+      {
+        "work": "Installing cabinets, new floor coverings or painting",
+        "permit": false
+      },
+      {
+        "work": "Replacing sinks, toilets or faucets",
+        "permit": false
+      }
+    ],
+    "permitsNotes": [
+      "A Midlothian mailing address does not tell you the county by itself: the permit comes from the county where the property is, which is printed on your real estate tax bill.",
+      "The no-permit list applies to single-family homes, not apartments or condominiums.",
+      "The county takes applications from the property owner, a licensed contractor, or the owner's agent with written permission from the owner. Applications can be filed online through the county's ELM portal.",
+      "Every project is different: during the free estimate we tell you which permits we expect your job to need."
+    ],
+    "permitsSource": "Source: Chesterfield County Building Inspection, “Residential Permits and Inspections Processes” and “Residential Construction”, checked December 18, 2026.",
+    "guidesTitle": "Permit guides for Chesterfield County, including Midlothian",
+    "guides": [
+      {
+        "slug": "deck-permit-chesterfield-county-virginia",
+        "title": "Do I need a permit to build a deck in Chesterfield County?"
+      },
+      {
+        "slug": "home-addition-permit-chesterfield-county-virginia",
+        "title": "Do I need a permit for a home addition in Chesterfield County?"
+      },
+      {
+        "slug": "roof-replacement-siding-permit-chesterfield-county-virginia",
+        "title": "Do I need a permit for a roof replacement or siding in Chesterfield County?"
+      }
+    ],
+    "readGuide": "Read the guide",
+    "photosTitle": "Some of our work",
+    "photos": [
+      {
+        "src": "/gallery/BathroomRemodel-FreestandingTub.jpeg",
+        "alt": "Bathroom remodel with a freestanding tub by MAS Contractors",
+        "caption": "Bathroom remodel"
+      },
+      {
+        "src": "/gallery/Additions.jpeg",
+        "alt": "Sunroom addition under construction by MAS Contractors",
+        "caption": "Sunroom addition"
+      },
+      {
+        "src": "/gallery/Trim.jpeg",
+        "alt": "Wainscoting and coffered ceiling by MAS Contractors",
+        "caption": "Trim carpentry"
+      }
+    ],
+    "seeGallery": "See the full gallery",
+    "faqTitle": "Frequently asked questions",
+    "faq": [
+      {
+        "q": "Is Midlothian in Chesterfield County?",
+        "a": "Yes. The U.S. Census Bureau places Midlothian in Chesterfield County. Midlothian is an unincorporated community, so county offices handle permits and inspections there."
+      },
+      {
+        "q": "Who issues building permits for a home in Midlothian?",
+        "a": "For a home in the Chesterfield County part of Midlothian, Chesterfield County Building Inspection. The permit always comes from the county where the property is, which is printed on your real estate tax bill."
+      },
+      {
+        "q": "Do I need a permit to build a deck in Midlothian?",
+        "a": "Yes, for a home in Chesterfield County. The county requires a building permit to build, replace, add to or structurally repair a deck, whether it is attached to the house or not."
+      },
+      {
+        "q": "Do I need a permit to remodel my kitchen or bathroom in Midlothian?",
+        "a": "It depends on the work. In Chesterfield County, new cabinets, floor coverings, paint and replacing sinks, toilets or faucets do not need a permit. New plumbing piping or fixtures, new wiring, a new panel, or moving a wall do."
+      },
+      {
+        "q": "How do I check that a contractor is licensed in Virginia?",
+        "a": "Search the contractor's name or license number on the license lookup of the Virginia Department of Professional and Occupational Regulation (DPOR). MAS Contractors LLC holds Class A license #{license}."
+      },
+      {
+        "q": "Do you offer free estimates in Midlothian?",
+        "a": "Yes. We visit the house, look at the job with you and give you a free estimate."
+      }
+    ],
+    "ctaTitle": "Planning a project in Midlothian?",
+    "ctaText": "Every job is different and has its own challenges, so we start with a free visit and estimate.",
+    "breadcrumbHome": "Home",
+    "breadcrumb": "Midlothian, VA",
+    "footerLink": "Midlothian, VA",
+    "sources": {
+      "permits": "https://www.chesterfield.gov/4030/Residential-Permits-and-Inspections-Proc",
+      "residential": "https://www.chesterfield.gov/4361/Residential-Construction"
+    }
   }
 }
