@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { BUSINESS } from "@/content/business";
 import { localePath } from "@/i18n/config";
-import { Blueprint, HouseScene, Ticker, TiltPhotos, SpecNum } from "./fx";
+import { Blueprint, HouseScene, PhotoStrip, TiltPhotos, SpecNum } from "./fx";
 
 // Chesterfield County landing page. A server component on purpose: it is all
 // text, links and three photos, so it ships no JavaScript of its own and the
@@ -11,7 +11,7 @@ import { Blueprint, HouseScene, Ticker, TiltPhotos, SpecNum } from "./fx";
 // DPOR license and BBB accreditation. Project case studies wait for Raúl's
 // confirmed Chesterfield jobs (docs/preguntas-raul.md): the gallery's place
 // names are SEO labels, so photos here say what was built, never where.
-export default function ChesterfieldContent({ lang, t, services }) {
+export default function ChesterfieldContent({ lang, t, services, strip }) {
     const href = (path) => localePath(lang, path);
     const withLicense = (s) => s.replace("{license}", BUSINESS.license.number);
     const ctaClass =
@@ -51,7 +51,7 @@ export default function ChesterfieldContent({ lang, t, services }) {
                 </div>
             </section>
 
-            <Ticker items={services.map((s) => s.title)} />
+            <PhotoStrip strip={strip} galleryHref={href("/gallery")} />
 
             {/* Why us: verified facts only */}
             <section className="bg-[#151515] py-20">

@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { BUSINESS } from "@/content/business";
 import { localePath } from "@/i18n/config";
-import { Blueprint, BuildScene, Ticker, TiltPhotos, SpecNum } from "./fx";
+import { Blueprint, BuildScene, PhotoStrip, TiltPhotos, SpecNum } from "./fx";
 
 // Commercial construction landing page (server component, no client JS).
 // Facts only from verified sources: DPOR license lookup (Class A, CBC + RBC
@@ -9,7 +9,7 @@ import { Blueprint, BuildScene, Ticker, TiltPhotos, SpecNum } from "./fx";
 // list is the one the site already publishes (footer "Commercial Services"),
 // minus plumbing: MAS's license shows no plumbing specialty. Photos are
 // placeholders from the library until Raúl sends confirmed commercial jobs.
-export default function CommercialContent({ lang, t }) {
+export default function CommercialContent({ lang, t, strip }) {
     const href = (path) => localePath(lang, path);
     const withLicense = (s) => s.replace("{license}", BUSINESS.license.number);
     const cta =
@@ -65,7 +65,7 @@ export default function CommercialContent({ lang, t }) {
                 </div>
             </section>
 
-            <Ticker items={t.ticker} />
+            <PhotoStrip strip={strip} galleryHref={href("/gallery")} />
 
             {/* What we build: spec-sheet cards */}
             <section className="relative py-24">

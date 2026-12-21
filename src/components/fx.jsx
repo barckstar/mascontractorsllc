@@ -1,4 +1,5 @@
 import Image from "next/image";
+import Link from "next/link";
 
 // Premium "personality" kit shared by landing pages. Server components only:
 // pure HTML + the fx-* CSS in globals.css (no client JS, no WebGL). Decorative
@@ -156,20 +157,30 @@ export function HouseScene({ steps, pauseLabel }) {
     );
 }
 
-// Words strip that slides sideways with the scroll (static where unsupported).
-export function Ticker({ items }) {
-    const row = [...items, ...items];
+// Two rows of job photos that slide in opposite directions as the page
+// scrolls (scroll-driven CSS; a still, edge-faded row where unsupported or
+// with reduced motion). No autoplay, so it needs no pause control.
+export function PhotoStrip({ strip, galleryHref }) {
     return (
-        <div aria-hidden="true" className="fx-ticker border-y border-white/10 bg-[#121212] py-6">
-            <div className="fx-ticker-track">
-                {row.map((item, i) => (
-                    <span key={i} className="flex items-center gap-12 font-contrax text-2xl uppercase tracking-widest text-white/80 md:text-4xl">
-                        {item}
-                        <span className="text-secondary">✦</span>
-                    </span>
+        <section className="relative overflow-hidden border-y border-white/10 bg-[#121212] py-12">
+            <div className="container mx-auto mb-8 flex flex-wrap items-end justify-between gap-4 px-6 lg:px-16">
+                <h2 className="font-contrax text-2xl uppercase text-white md:text-3xl">{strip.title}</h2>
+                <Link href={galleryHref} className="font-body text-sm text-secondary underline underline-offset-4 hover:text-white">{strip.seeAll} →</Link>
+            </div>
+            <div className="fx-strip space-y-5">
+                {strip.rows.map((row, r) => (
+                    <ul key={r} className={`fx-strip-track ${r % 2 ? "fx-strip-rev" : ""}`}>
+                        {row.map((p) => (
+                            <li key={p.src} className="fx-strip-card group relative h-44 w-64 shrink-0 overflow-hidden rounded-2xl border border-white/10 md:h-56 md:w-80">
+                                <Image src={p.src} alt={p.alt} fill sizes="320px" quality={60} className="object-cover transition-transform duration-700 group-hover:scale-110" />
+                                <div className="absolute inset-0 bg-gradient-to-t from-black/75 via-transparent to-transparent" />
+                                <span className="absolute bottom-3 left-4 right-4 font-contrax text-[11px] uppercase tracking-[0.2em] text-secondary">{p.caption}</span>
+                            </li>
+                        ))}
+                    </ul>
                 ))}
             </div>
-        </div>
+        </section>
     );
 }
 

@@ -1380,15 +1380,6 @@
         ]
       }
     ],
-    "ticker": [
-      "Roof systems",
-      "Metal framing",
-      "Drywall",
-      "Doors & windows",
-      "Siding",
-      "LVP flooring",
-      "Paint & finish"
-    ],
     "photosTitle": "On the job",
     "photos": [
       {
@@ -1482,5 +1473,90 @@
     "sources": {
       "classes": "https://law.lis.virginia.gov/vacode/title54.1/chapter11/section54.1-1100/"
     }
+  },
+  "workStrip": {
+    "title": "Recent work",
+    "seeAll": "See the full gallery",
+    "rows": [
+      [
+        {
+          "src": "/gallery/Kitchen.jpeg",
+          "alt": "Kitchen remodel by MAS Contractors",
+          "caption": "Kitchen remodel"
+        },
+        {
+          "src": "/gallery/Bathroom.jpeg",
+          "alt": "Glass shower by MAS Contractors",
+          "caption": "Glass shower"
+        },
+        {
+          "src": "/gallery/BathroomRemodel-FreestandingTub.jpeg",
+          "alt": "Freestanding tub by MAS Contractors",
+          "caption": "Freestanding tub"
+        },
+        {
+          "src": "/gallery/TileWork-BathroomFloor.jpeg",
+          "alt": "Bathroom tile floor by MAS Contractors",
+          "caption": "Bathroom tile floor"
+        },
+        {
+          "src": "/gallery/FinishCarpentryGalery1.png",
+          "alt": "Built-in mudroom bench by MAS Contractors",
+          "caption": "Built-in mudroom bench"
+        },
+        {
+          "src": "/gallery/Trim.jpeg",
+          "alt": "Wainscoting and coffered ceiling by MAS Contractors",
+          "caption": "Wainscoting and coffered ceiling"
+        },
+        {
+          "src": "/gallery/multiple_bathrooms.jpg",
+          "alt": "Tile tub surround by MAS Contractors",
+          "caption": "Tile tub surround"
+        }
+      ],
+      [
+        {
+          "src": "/gallery/Deck.jpeg",
+          "alt": "Front porch and portico by MAS Contractors",
+          "caption": "Front porch and portico"
+        },
+        {
+          "src": "/gallery/Roofing.jpeg",
+          "alt": "New roof by MAS Contractors",
+          "caption": "New roof"
+        },
+        {
+          "src": "/gallery/Siding.jpeg",
+          "alt": "Siding by MAS Contractors",
+          "caption": "Siding"
+        },
+        {
+          "src": "/gallery/WindowReplacement-Exterior.jpeg",
+          "alt": "Replacement windows by MAS Contractors",
+          "caption": "Replacement windows"
+        },
+        {
+          "src": "/gallery/FrontDoorInstall.jpeg",
+          "alt": "Front door installation by MAS Contractors",
+          "caption": "Front door installation"
+        },
+        {
+          "src": "/gallery/RoomAddition-BlockWall.jpeg",
+          "alt": "Addition foundation wall by MAS Contractors",
+          "caption": "Addition foundation wall"
+        },
+        {
+          "src": "/gallery/Additions.jpeg",
+          "alt": "Sunroom addition by MAS Contractors",
+          "caption": "Sunroom addition"
+        },
+        {
+          "src": "/gallery/the_haven.jpg",
+          "alt": "Home under construction by MAS Contractors",
+          "caption": "Home under construction"
+        }
+      ]
+    ]
   }
 }

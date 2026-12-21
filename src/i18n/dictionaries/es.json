@@ -1380,15 +1380,6 @@
         ]
       }
     ],
-    "ticker": [
-      "Techos",
-      "Estructura metálica",
-      "Drywall",
-      "Puertas y ventanas",
-      "Revestimiento",
-      "Pisos LVP",
-      "Pintura y acabados"
-    ],
     "photosTitle": "En la obra",
     "photos": [
       {
@@ -1482,5 +1473,90 @@
     "sources": {
       "classes": "https://law.lis.virginia.gov/vacode/title54.1/chapter11/section54.1-1100/"
     }
+  },
+  "workStrip": {
+    "title": "Trabajos recientes",
+    "seeAll": "Ver toda la galería",
+    "rows": [
+      [
+        {
+          "src": "/gallery/Kitchen.jpeg",
+          "alt": "Remodelación de cocina por MAS Contractors",
+          "caption": "Remodelación de cocina"
+        },
+        {
+          "src": "/gallery/Bathroom.jpeg",
+          "alt": "Ducha de vidrio por MAS Contractors",
+          "caption": "Ducha de vidrio"
+        },
+        {
+          "src": "/gallery/BathroomRemodel-FreestandingTub.jpeg",
+          "alt": "Tina independiente por MAS Contractors",
+          "caption": "Tina independiente"
+        },
+        {
+          "src": "/gallery/TileWork-BathroomFloor.jpeg",
+          "alt": "Piso de azulejo en baño por MAS Contractors",
+          "caption": "Piso de azulejo en baño"
+        },
+        {
+          "src": "/gallery/FinishCarpentryGalery1.png",
+          "alt": "Banco de entrada a medida por MAS Contractors",
+          "caption": "Banco de entrada a medida"
+        },
+        {
+          "src": "/gallery/Trim.jpeg",
+          "alt": "Paneles de pared y techo artesonado por MAS Contractors",
+          "caption": "Paneles de pared y techo artesonado"
+        },
+        {
+          "src": "/gallery/multiple_bathrooms.jpg",
+          "alt": "Azulejo alrededor de la tina por MAS Contractors",
+          "caption": "Azulejo alrededor de la tina"
+        }
+      ],
+      [
+        {
+          "src": "/gallery/Deck.jpeg",
+          "alt": "Porche y pórtico de entrada por MAS Contractors",
+          "caption": "Porche y pórtico de entrada"
+        },
+        {
+          "src": "/gallery/Roofing.jpeg",
+          "alt": "Techo nuevo por MAS Contractors",
+          "caption": "Techo nuevo"
+        },
+        {
+          "src": "/gallery/Siding.jpeg",
+          "alt": "Revestimiento por MAS Contractors",
+          "caption": "Revestimiento"
+        },
+        {
+          "src": "/gallery/WindowReplacement-Exterior.jpeg",
+          "alt": "Ventanas de reemplazo por MAS Contractors",
+          "caption": "Ventanas de reemplazo"
+        },
+        {
+          "src": "/gallery/FrontDoorInstall.jpeg",
+          "alt": "Instalación de puerta de entrada por MAS Contractors",
+          "caption": "Instalación de puerta de entrada"
+        },
+        {
+          "src": "/gallery/RoomAddition-BlockWall.jpeg",
+          "alt": "Muro de cimientos de una ampliación por MAS Contractors",
+          "caption": "Muro de cimientos de una ampliación"
+        },
+        {
+          "src": "/gallery/Additions.jpeg",
+          "alt": "Ampliación tipo solárium por MAS Contractors",
+          "caption": "Ampliación tipo solárium"
+        },
+        {
+          "src": "/gallery/the_haven.jpg",
+          "alt": "Casa en construcción por MAS Contractors",
+          "caption": "Casa en construcción"
+        }
+      ]
+    ]
   }
 }

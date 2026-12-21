@@ -74,7 +74,7 @@ export default async function CommercialPage({ params }) {
     return (
         <>
             {jsonLd.map((d) => <JsonLd key={d["@type"]} data={d} />)}
-            <CommercialContent lang={lang} t={t} />
+            <CommercialContent lang={lang} t={t} strip={dict.workStrip} />
         </>
     );
 }

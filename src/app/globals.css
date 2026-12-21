@@ -1088,31 +1088,45 @@ html[lang="es"] :is(h1, h2, h3) {
   scale: 1.03;
 }
 
-/* Trades/places strip that slides sideways as the page scrolls (no autoplay). */
-.fx-ticker {
-  overflow: clip;
+/* Job-photo rows (PhotoStrip): edges fade out so cropped cards look intended;
+   the rows slide in opposite directions with the scroll where supported. */
+.fx-strip {
+  mask-image: linear-gradient(90deg, transparent, #000 7%, #000 93%, transparent);
 }
-.fx-ticker-track {
+.fx-strip-track {
   display: flex;
-  gap: 3rem;
+  gap: 1.25rem;
   width: max-content;
+  padding-inline: 1.5rem;
+}
+.fx-strip-card {
+  translate: 0 0;
+  scale: 1;
+  transition: scale 0.5s cubic-bezier(0.2, 0.8, 0.2, 1), border-color 0.3s;
+}
+.fx-strip-card:hover {
+  scale: 1.04;
+  border-color: rgba(159, 227, 0, 0.6);
 }
 @supports ((animation-timeline: view()) and (animation-range: entry)) {
   @media (prefers-reduced-motion: no-preference) {
-    .fx-ticker-track {
-      animation: fx-ticker linear both;
+    .fx-strip-track {
+      animation: fx-strip linear both;
       animation-timeline: view();
       animation-range: cover;
     }
+    .fx-strip-rev {
+      animation-name: fx-strip-rev;
+    }
   }
 }
-@keyframes fx-ticker {
-  from {
-    translate: 0 0;
-  }
-  to {
-    translate: -35% 0;
-  }
+@keyframes fx-strip {
+  from { translate: 0 0; }
+  to { translate: -30% 0; }
+}
+@keyframes fx-strip-rev {
+  from { translate: -30% 0; }
+  to { translate: 0 0; }
 }
 
 /* Sections that rise into place as they scroll into view. Content is visible

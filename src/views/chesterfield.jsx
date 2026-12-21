@@ -70,7 +70,7 @@ export default async function ChesterfieldPage({ params }) {
     return (
         <>
             {jsonLd.map((d) => <JsonLd key={d["@type"]} data={d} />)}
-            <ChesterfieldContent lang={lang} t={t} services={services} />
+            <ChesterfieldContent lang={lang} t={t} services={services} strip={dict.workStrip} />
         </>
     );
 }
