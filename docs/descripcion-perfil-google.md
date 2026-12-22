@@ -1,3 +1,9 @@
+> **Publicada el 2026-12-21** (Leo lo autorizó; Raúl ya había confirmado family-owned, 11+ años y el español). Texto final, 722 caracteres:
+>
+> MAS Contractors LLC is a family-owned general contractor based in North Chesterfield, Virginia, with more than 11 years in construction. We hold a Virginia Class A contractor license (DPOR 2705159124) and are a BBB Accredited Business. We remodel kitchens and bathrooms, build home additions, decks and porches, and install roofing, siding, windows, doors, tile and finish trim for homeowners and businesses in Richmond, Chesterfield County, Midlothian, Henrico and Glen Allen. We also handle commercial construction. Plumbing and electrical work is done by licensed trade contractors we hire and supervise. Every job is different, so we visit, listen and give you a free estimate before any work starts. Hablamos español.
+>
+> Fuera, por falta de prueba: "insured", "500 projects", "written" estimate y "we handle county permits". Siguiente paso: copiar este texto a Yelp, Houzz y BBB.
+
 # Nueva descripción del Perfil de Negocio de Google — borrador 2026-12-12
 
 **Para qué:** la descripción actual del Perfil de Google se copia sola a Bing Places, cada semana. Bing y ChatGPT la leen y la repiten como cierta. Hoy lleva datos que no podemos probar.
