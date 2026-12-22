@@ -2,8 +2,8 @@
   {
     "slug": "kitchen-remodeling",
     "shortTitle": "Kitchen",
-    "title": "Kitchen Remodeling in Richmond, VA",
-    "metaTitle": "Kitchen Remodeling Richmond VA | MAS Contractors LLC",
+    "title": "Kitchen Remodeling in Chesterfield & Richmond, VA",
+    "metaTitle": "Kitchen Remodeling Chesterfield & Richmond VA | MAS Contractors",
     "metaDescription": "Kitchen remodeling in Richmond, Chesterfield and Midlothian VA: custom cabinets, quartz countertops, tile and full remodels. Licensed & insured.",
     "heroText": "Transform the heart of your home with a kitchen built for your lifestyle and budget.",
     "img": "/gallery/Kitchen.jpeg",
@@ -62,7 +62,7 @@
         "answer": "Most kitchen remodels take 3 to 6 weeks from start to finish. Timeline depends on scope, material lead times, and any required permits. We give you a project schedule upfront and communicate every update along the way."
       },
       {
-        "question": "Do I need permits for a kitchen remodel in Virginia?",
+        "question": "Do I need permits for a kitchen remodel in Chesterfield County, VA?",
         "answer": "In Chesterfield County, a permit is required for moving, adding, or removing a wall and for electrical or plumbing work that goes beyond swapping fixtures. Replacing cabinets, plumbing fixtures like sinks and faucets, and floor coverings generally does not need one. MAS Contractors manages all required permits as part of the project — you won't need to visit any county offices."
       },
       {
@@ -326,7 +326,7 @@
         "answer": "Bathroom remodels can recover a good share of their cost at resale, but the exact return varies by scope, materials, and neighborhood, so we don't promise a percentage. A dated bathroom actively reduces your home's value and selling speed — so the quality-of-life return during ownership often outweighs the resale math alone."
       },
       {
-        "question": "Do I need a permit for bathroom remodeling in Virginia?",
+        "question": "Do I need a permit for bathroom remodeling in Chesterfield County, VA?",
         "answer": "Chesterfield County requires permits for plumbing changes (installing new piping or fixtures, relocating fixtures), electrical work beyond swapping a fixture, and structural modifications such as removing a wall or enlarging a window opening. Cosmetic work — replacing fixtures in the same location, new tile, a vanity swap — typically doesn't require a permit. Other localities, like Henrico and the City of Richmond, have their own offices and rules. MAS Contractors identifies all permit requirements before starting your project so there are no surprises."
       },
       {
@@ -674,6 +674,10 @@
     },
     "faq": [
       {
+        "question": "Do I need a permit to replace my roof in Chesterfield County?",
+        "answer": "Chesterfield County lists re-roofing a single-family home as work that needs no permit. Repairing or replacing structural parts of the roof does need one."
+      },
+      {
         "question": "How do I know if I need a roof repair or full replacement?",
         "answer": "Signs you need a replacement include: shingles older than 20 years, widespread granule loss, sagging decking, or recurring leaks in multiple areas. Localized damage like missing shingles or flashing failure can often be repaired. We offer free roof inspections with a photo report so you have clear, honest information before making a decision."
       },
@@ -749,8 +753,8 @@
   {
     "slug": "home-additions",
     "shortTitle": "Home Additions",
-    "title": "Home Additions in Richmond, VA",
-    "metaTitle": "Home Additions Contractor Richmond VA | MAS Contractors LLC",
+    "title": "Home Additions in Chesterfield & Richmond, VA",
+    "metaTitle": "Home Additions Chesterfield & Richmond VA | MAS Contractors",
     "metaDescription": "Home additions in Richmond, Chesterfield and Midlothian VA: room additions, second stories, in-law suites and sunrooms. Permits handled. Free estimates.",
     "heroText": "Add the space your family needs without the cost and stress of moving.",
     "img": "/img-9.jpg",
@@ -800,6 +804,10 @@
       ]
     },
     "faq": [
+      {
+        "question": "Do I need a permit for a home addition in Chesterfield County?",
+        "answer": "Yes. Chesterfield County requires a building permit to build an addition onto the house or an attached garage, and the new plumbing, electrical or mechanical work may need its own permits."
+      },
       {
         "question": "How much does a home addition cost in Richmond, VA?",
         "answer": "Additions vary more than any other project: a single room and a full second story are different worlds, and foundation type, roof tie-in, HVAC and electrical capacity all change the scope. We don't publish price ranges because every addition is different and comes with its own challenges. We visit, review your lot and goals, and give you a free, detailed estimate so you can plan accurately."
@@ -999,8 +1007,8 @@
   {
     "slug": "decks-porches",
     "shortTitle": "Decks",
-    "title": "Deck & Porch Construction in Richmond, VA",
-    "metaTitle": "Deck & Porch Builder Richmond VA | MAS Contractors LLC",
+    "title": "Deck & Porch Construction in Chesterfield & Richmond, VA",
+    "metaTitle": "Deck & Porch Builder Chesterfield & Richmond VA | MAS Contractors",
     "metaDescription": "Deck and porch builders in Richmond, Chesterfield and Midlothian VA: composite, Trex and wood decks, pergolas and screened porches. Permits handled.",
     "heroText": "Expand your living space outdoors with a custom deck or porch built to last decades.",
     "img": "/img-8.png",
@@ -1404,6 +1412,10 @@
     },
     "faq": [
       {
+        "question": "Do I need a permit to replace siding in Chesterfield County?",
+        "answer": "Replacing siding on a single-family home with an equivalent material needs no permit in Chesterfield County. Structural repairs do need one."
+      },
+      {
         "question": "What's the best siding for homes in Richmond, VA?",
         "answer": "James Hardie fiber cement siding is our top recommendation for Richmond's climate. It resists moisture, insects, fire, and UV fading far better than vinyl or wood, and comes with a 30-year warranty. Vinyl is a more budget-friendly option with low maintenance requirements."
       },
@@ -1483,8 +1495,8 @@
   {
     "slug": "window-replacement",
     "shortTitle": "Windows",
-    "title": "Window Replacement in Richmond, VA",
-    "metaTitle": "Window Replacement Richmond VA | MAS Contractors LLC",
+    "title": "Window Replacement in Chesterfield & Richmond, VA",
+    "metaTitle": "Window Replacement Chesterfield & Richmond VA | MAS Contractors",
     "metaDescription": "Window replacement in Richmond, Chesterfield and Glen Allen VA: ENERGY STAR certified, energy-efficient windows. Licensed & insured. Free estimates.",
     "heroText": "Reduce energy bills and upgrade your home's comfort with new energy-efficient windows.",
     "img": "/gallery/Windows.jpeg",
@@ -1534,6 +1546,10 @@
       ]
     },
     "faq": [
+      {
+        "question": "Do I need a permit to replace windows in Chesterfield County?",
+        "answer": "Replacing windows with no structural change needs no permit on a single-family home in Chesterfield County. Enlarging a window opening or adding a new one does."
+      },
       {
         "question": "How much do replacement windows cost in Richmond, VA?",
         "answer": "It depends on how many windows, their size and style, the frame material and whether the openings need repairs once the old units come out. We give you a free estimate with line-item pricing per window, so you can decide which ones to replace now and which can wait."
@@ -1739,8 +1755,8 @@
   {
     "slug": "door-installation",
     "shortTitle": "Doors",
-    "title": "Door Installation in Richmond, VA",
-    "metaTitle": "Door Installation Richmond VA | MAS Contractors LLC",
+    "title": "Door Installation in Chesterfield & Richmond, VA",
+    "metaTitle": "Door Installation Chesterfield & Richmond VA | MAS Contractors",
     "metaDescription": "Door installation in Richmond, Chesterfield and Midlothian VA: entry doors, French doors, sliding glass and interior doors. Licensed & insured. Free estimates.",
     "heroText": "Make a great first impression — and a secure one — with a professionally installed door.",
     "img": "/gallery/Doors.jpeg",
@@ -1790,6 +1806,10 @@
       ]
     },
     "faq": [
+      {
+        "question": "Do I need a permit to replace a door in Chesterfield County?",
+        "answer": "Replacing a door with no structural change needs no permit on a single-family home in Chesterfield County. Enlarging a door opening or adding a new one does."
+      },
       {
         "question": "How much does door installation cost in Richmond, VA?",
         "answer": "It depends on the door itself (interior or exterior, material, glass, hardware) and on the condition of the frame and opening. Every job is different, so we provide free estimates with labor and materials itemized clearly."
@@ -1991,8 +2011,8 @@
   {
     "slug": "trim-carpentry",
     "shortTitle": "Trim",
-    "title": "Trim & Finish Carpentry in Richmond, VA",
-    "metaTitle": "Trim & Finish Carpentry Richmond VA | MAS Contractors LLC",
+    "title": "Trim & Finish Carpentry in Chesterfield & Richmond, VA",
+    "metaTitle": "Trim & Finish Carpentry Chesterfield & Richmond VA | MAS Contractors",
     "metaDescription": "Trim and finish carpentry in Richmond, Chesterfield and Henrico VA: crown molding, coffered ceilings, wainscoting and custom built-ins. Free estimates.",
     "heroText": "The details that make a house feel like a custom home — delivered with expert precision.",
     "img": "/gallery/Trim.jpeg",
@@ -2239,8 +2259,8 @@
   {
     "slug": "room-additions",
     "shortTitle": "Room Additions",
-    "title": "Custom Room Additions in Richmond, VA",
-    "metaTitle": "Custom Room Additions Richmond VA | MAS Contractors LLC",
+    "title": "Custom Room Additions in Chesterfield & Richmond, VA",
+    "metaTitle": "Custom Room Additions Chesterfield & Richmond VA | MAS Contractors",
     "metaDescription": "Custom room additions in Richmond, Chesterfield and Midlothian VA: sunrooms, bonus rooms, garage conversions and finished basements. Free estimates.",
     "heroText": "Create the extra space your family needs — from sunrooms and bonus rooms to finished basements and converted garages.",
     "img": "/gallery/CustomRoomAdditions1.png",
@@ -2290,6 +2310,10 @@
       ]
     },
     "faq": [
+      {
+        "question": "Do I need a permit for a room addition or sunroom in Chesterfield County?",
+        "answer": "Yes. Chesterfield County requires a building permit to build an addition and to turn an existing deck or porch into a sunroom (Florida room)."
+      },
       {
         "question": "Can I convert my garage into living space in Chesterfield County?",
         "answer": "Yes, with a building permit: Chesterfield County's permit-required list includes converting a garage to a habitable space, and the finished room has to meet the residential building code like any other living space. MAS Contractors handles permit coordination and code compliance as part of the project."
@@ -2489,8 +2513,8 @@
   {
     "slug": "tile-work",
     "shortTitle": "Tile",
-    "title": "Tile Installation in Richmond, VA",
-    "metaTitle": "Tile Installation Richmond VA | MAS Contractors LLC",
+    "title": "Tile Installation in Chesterfield & Richmond, VA",
+    "metaTitle": "Tile Installation Chesterfield & Richmond VA | MAS Contractors",
     "metaDescription": "Tile installation in Richmond, Chesterfield and Henrico VA: custom showers, floors, backsplashes and steam rooms in porcelain, marble and large format.",
     "heroText": "Precision tile work that transforms any surface — from custom shower systems to large-format floor tile.",
     "img": "/gallery/TileGalery1.png",
@@ -2540,6 +2564,10 @@
       ]
     },
     "faq": [
+      {
+        "question": "Do I need a permit for new tile in Chesterfield County?",
+        "answer": "New floor coverings need no permit on a single-family home in Chesterfield County. New plumbing piping or fixtures behind the tile, such as moving a shower drain, do need a permit."
+      },
       {
         "question": "What's the best tile for a shower in Richmond, VA?",
         "answer": "Porcelain tile is our usual choice for Richmond showers. Tile tested at 0.5% water absorption or less (ASTM C373) can be certified as porcelain. Check the manufacturer's wear and slip-resistance ratings for wet floors. Natural stone and marble are beautiful but need the sealing and care their supplier specifies, and more precise installation."

@@ -74,7 +74,7 @@ export default async function MidlothianPage({ params }) {
     return (
         <>
             {jsonLd.map((d) => <JsonLd key={d["@type"]} data={d} />)}
-            <ChesterfieldContent lang={lang} t={t} services={services} strip={dict.workStrip} />
+            <ChesterfieldContent lang={lang} t={t} services={services} strip={dict.workStrip} area={dict.areaServices} />
         </>
     );
 }

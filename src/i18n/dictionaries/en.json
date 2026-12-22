@@ -1330,7 +1330,8 @@
     "sources": {
       "permits": "https://www.chesterfield.gov/4030/Residential-Permits-and-Inspections-Proc",
       "residential": "https://www.chesterfield.gov/4361/Residential-Construction"
-    }
+    },
+    "areaName": "Chesterfield County"
   },
   "commercialPage": {
     "eyebrow": "Commercial Construction · Richmond, VA",
@@ -1741,6 +1742,25 @@
     "sources": {
       "permits": "https://www.chesterfield.gov/4030/Residential-Permits-and-Inspections-Proc",
       "residential": "https://www.chesterfield.gov/4361/Residential-Construction"
-    }
+    },
+    "areaName": "Midlothian"
+  },
+  "areaServices": {
+    "notes": {
+      "kitchen-remodeling": "Cabinets, countertops, backsplash, floors and appliances. New cabinets and floor coverings need no county permit; moving the sink (new plumbing) or a wall does.",
+      "bathroom-remodeling": "Showers, tubs, tile and vanities. Swapping a sink, toilet or faucet needs no permit; new plumbing piping or fixtures do.",
+      "roofing": "Roof replacement and repair. Re-roofing a single-family home needs no county permit; structural repairs do.",
+      "home-additions": "Additions, primary suites and second stories. Building an addition needs a county building permit.",
+      "decks-porches": "Decks, porches and pergolas. Building, replacing, adding to or structurally repairing a deck needs a county permit, attached to the house or not.",
+      "siding": "Siding replacement and repair, including fiber cement. Replacing siding with an equivalent material needs no county permit; structural work does.",
+      "window-replacement": "Replacement windows. Replacing windows with no structural change needs no permit; enlarging or adding an opening does.",
+      "door-installation": "Entry, patio and interior doors. Replacing a door with no structural change needs no permit; enlarging or adding an opening does.",
+      "trim-carpentry": "Crown molding, wainscoting, coffered ceilings, built-ins and interior doors.",
+      "room-additions": "Sunrooms, bonus rooms and new rooms. Building an addition, or turning a deck or porch into a sunroom, needs a county permit.",
+      "tile-work": "Shower, floor and backsplash tile. New floor coverings need no county permit; new plumbing piping or fixtures behind the tile do."
+    },
+    "inArea": "in",
+    "permitNote": "Permit notes follow Chesterfield County's published lists for single-family homes (table and sources below).",
+    "cta": "See the service"
   }
 }

@@ -1330,7 +1330,8 @@
     "sources": {
       "permits": "https://www.chesterfield.gov/4030/Residential-Permits-and-Inspections-Proc",
       "residential": "https://www.chesterfield.gov/4361/Residential-Construction"
-    }
+    },
+    "areaName": "el condado de Chesterfield"
   },
   "commercialPage": {
     "eyebrow": "Construcción comercial · Richmond, VA",
@@ -1741,6 +1742,25 @@
     "sources": {
       "permits": "https://www.chesterfield.gov/4030/Residential-Permits-and-Inspections-Proc",
       "residential": "https://www.chesterfield.gov/4361/Residential-Construction"
-    }
+    },
+    "areaName": "Midlothian"
+  },
+  "areaServices": {
+    "notes": {
+      "kitchen-remodeling": "Gabinetes, encimeras, salpicadero, pisos y electrodomésticos. Los gabinetes y pisos nuevos no necesitan permiso del condado; mover el fregadero (plomería nueva) o una pared, sí.",
+      "bathroom-remodeling": "Duchas, tinas, azulejo y tocadores. Cambiar un lavabo, inodoro o grifo no necesita permiso; la tubería o los aparatos sanitarios nuevos, sí.",
+      "roofing": "Cambio y reparación de techos. Cambiar el techo de una casa unifamiliar no necesita permiso del condado; las reparaciones estructurales, sí.",
+      "home-additions": "Ampliaciones, suites principales y segundos pisos. Construir una ampliación necesita permiso de construcción del condado.",
+      "decks-porches": "Decks, porches y pérgolas. Construir, reemplazar, ampliar o reparar la estructura de un deck necesita permiso del condado, esté o no unido a la casa.",
+      "siding": "Cambio y reparación de revestimiento, incluido el de fibrocemento. Cambiarlo por un material equivalente no necesita permiso del condado; el trabajo estructural, sí.",
+      "window-replacement": "Ventanas de reemplazo. Cambiar ventanas sin cambios estructurales no necesita permiso; agrandar o abrir un hueco nuevo, sí.",
+      "door-installation": "Puertas de entrada, de patio e interiores. Cambiar una puerta sin cambios estructurales no necesita permiso; agrandar o abrir un hueco nuevo, sí.",
+      "trim-carpentry": "Molduras de corona, paneles de pared, techos artesonados, muebles empotrados y puertas interiores.",
+      "room-additions": "Solariums, cuartos extra y habitaciones nuevas. Construir una ampliación, o convertir un deck o porche en solarium, necesita permiso del condado.",
+      "tile-work": "Azulejo de duchas, pisos y salpicaderos. Los pisos nuevos no necesitan permiso del condado; la tubería o los aparatos sanitarios nuevos detrás del azulejo, sí."
+    },
+    "inArea": "en",
+    "permitNote": "Las notas de permisos siguen las listas publicadas por el condado de Chesterfield para casas unifamiliares (tabla y fuentes más abajo).",
+    "cta": "Ver el servicio"
   }
 }

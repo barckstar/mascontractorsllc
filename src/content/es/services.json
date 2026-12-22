@@ -2,8 +2,8 @@
   {
     "slug": "kitchen-remodeling",
     "shortTitle": "Cocinas",
-    "title": "Remodelación de cocinas en Richmond, VA",
-    "metaTitle": "Remodelación de cocinas en Richmond VA | MAS Contractors",
+    "title": "Remodelación de cocinas en Chesterfield y Richmond, VA",
+    "metaTitle": "Remodelación de cocinas en Chesterfield y Richmond VA | MAS Contractors",
     "metaDescription": "Remodelación de cocinas en Richmond, Chesterfield y Midlothian VA: gabinetes a medida, encimeras de cuarzo, azulejo y renovaciones completas.",
     "heroText": "Transforme el corazón de su hogar con una cocina hecha para su estilo de vida y su presupuesto.",
     "img": "/gallery/Kitchen.jpeg",
@@ -62,7 +62,7 @@
         "answer": "La mayoría tarda de 3 a 6 semanas de principio a fin. El plazo depende del alcance, de los tiempos de entrega de los materiales y de los permisos necesarios. Le damos el calendario del proyecto desde el principio y le informamos de cada novedad."
       },
       {
-        "question": "¿Necesito permisos para remodelar mi cocina en Virginia?",
+        "question": "¿Necesito permisos para remodelar mi cocina en el condado de Chesterfield, VA?",
         "answer": "En el condado de Chesterfield se requiere permiso para mover, agregar o quitar una pared y para trabajos eléctricos o de plomería que vayan más allá de cambiar accesorios. Reemplazar gabinetes, accesorios de plomería como fregaderos y grifos, y pisos generalmente no lo necesita. MAS Contractors gestiona todos los permisos requeridos como parte del proyecto; usted no tendrá que visitar ninguna oficina del condado."
       },
       {
@@ -255,7 +255,7 @@
     "slug": "bathroom-remodeling",
     "shortTitle": "Baños",
     "title": "Remodelación de baños en Chesterfield y Richmond, VA",
-    "metaTitle": "Remodelación de baños en Richmond VA | MAS Contractors",
+    "metaTitle": "Remodelación de baños en Chesterfield y Richmond VA | MAS Contractors",
     "metaDescription": "Remodelación de baños en Chesterfield, Richmond y Henrico VA: baños principales, duchas de azulejo, tinas, tocadores y adaptaciones ADA. Con licencia y seguro.",
     "heroText": "Convierta su baño en un refugio privado con mano de obra experta y materiales de primera.",
     "img": "/img-7.png",
@@ -326,7 +326,7 @@
         "answer": "Las remodelaciones de baño pueden recuperar una buena parte de su costo en la reventa, pero el retorno exacto varía según el alcance, los materiales y el barrio, por eso no prometemos un porcentaje. Un baño anticuado reduce activamente el valor de su casa y la rapidez de venta, así que el retorno en calidad de vida mientras es dueño suele pesar más que la cuenta de reventa."
       },
       {
-        "question": "¿Necesito permiso para remodelar un baño en Virginia?",
+        "question": "¿Necesito permiso para remodelar un baño en el condado de Chesterfield, VA?",
         "answer": "El condado de Chesterfield exige permisos para cambios de plomería (instalar tuberías o accesorios nuevos, reubicar accesorios), trabajo eléctrico más allá de cambiar un accesorio y modificaciones estructurales como quitar una pared o agrandar una ventana. El trabajo cosmético (cambiar accesorios en el mismo lugar, azulejo nuevo, un mueble de lavabo) normalmente no requiere permiso. Otras localidades, como Henrico y la ciudad de Richmond, tienen sus propias oficinas y reglas. MAS Contractors identifica todos los requisitos de permisos antes de empezar su proyecto para que no haya sorpresas."
       },
       {
@@ -514,7 +514,7 @@
     "slug": "roofing",
     "shortTitle": "Techos",
     "title": "Servicios de techos en Chesterfield y Richmond, VA",
-    "metaTitle": "Contratista de techos en Richmond VA | MAS Contractors",
+    "metaTitle": "Contratista de techos en Chesterfield y Richmond VA | MAS Contractors",
     "metaDescription": "Reemplazo y reparación de techos en Chesterfield, Richmond y Henrico VA: tejas arquitectónicas, techos metálicos y planos, canaletas, fascia y soffit.",
     "heroText": "Proteja su mayor inversión con un techo de calidad que aguante el clima de Virginia.",
     "img": "/img-5.png",
@@ -674,6 +674,10 @@
     },
     "faq": [
       {
+        "question": "¿Necesito permiso para cambiar el techo en el condado de Chesterfield?",
+        "answer": "El condado de Chesterfield incluye cambiar el techo de una casa unifamiliar entre los trabajos que no necesitan permiso. Reparar o reemplazar partes estructurales del techo sí lo necesita."
+      },
+      {
         "question": "¿Cómo sé si mi techo necesita reparación o reemplazo completo?",
         "answer": "Señales de que necesita reemplazo: tejas de más de 20 años, pérdida de gránulos en muchas zonas, cubierta hundida o goteras que se repiten en varios puntos. Los daños localizados, como tejas faltantes o fallas en los tapajuntas, muchas veces se pueden reparar. Ofrecemos inspecciones gratis con informe fotográfico para que decida con información clara y honesta."
       },
@@ -749,8 +753,8 @@
   {
     "slug": "home-additions",
     "shortTitle": "Ampliaciones",
-    "title": "Ampliaciones de casas en Richmond, VA",
-    "metaTitle": "Ampliaciones de casas en Richmond VA | MAS Contractors",
+    "title": "Ampliaciones de casas en Chesterfield y Richmond, VA",
+    "metaTitle": "Ampliaciones de casas en Chesterfield y Richmond VA | MAS Contractors",
     "metaDescription": "Ampliaciones de casas en Richmond, Chesterfield y Midlothian VA: habitaciones nuevas, segundos pisos, suites para familiares y solariums. Permisos incluidos.",
     "heroText": "Gane el espacio que su familia necesita sin el costo ni el estrés de mudarse.",
     "img": "/img-9.jpg",
@@ -800,6 +804,10 @@
       ]
     },
     "faq": [
+      {
+        "question": "¿Necesito permiso para una ampliación en el condado de Chesterfield?",
+        "answer": "Sí. El condado de Chesterfield exige permiso de construcción para construir una ampliación de la casa o un garaje adosado, y la plomería, la electricidad o la climatización nuevas pueden necesitar sus propios permisos."
+      },
       {
         "question": "¿Cuánto cuesta ampliar una casa en Richmond, VA?",
         "answer": "Las ampliaciones varían más que cualquier otro proyecto: una habitación y un segundo piso completo son mundos distintos, y el tipo de cimentación, la unión con el techo, el aire acondicionado y la capacidad eléctrica cambian el alcance. No publicamos rangos de precio porque cada ampliación es diferente y trae sus propios retos. Lo visitamos, revisamos su terreno y lo que necesita, y le damos un presupuesto detallado y gratis para que planee con precisión."
@@ -999,8 +1007,8 @@
   {
     "slug": "decks-porches",
     "shortTitle": "Decks",
-    "title": "Construcción de decks y porches en Richmond, VA",
-    "metaTitle": "Decks y porches en Richmond VA | MAS Contractors",
+    "title": "Construcción de decks y porches en Chesterfield y Richmond, VA",
+    "metaTitle": "Decks y porches en Chesterfield y Richmond VA | MAS Contractors",
     "metaDescription": "Construcción de decks y porches en Richmond, Chesterfield y Midlothian VA: composite, Trex y madera, pérgolas y porches con malla. Permisos incluidos.",
     "heroText": "Lleve su espacio de vida al aire libre con un deck o porche a medida hecho para durar décadas.",
     "img": "/img-8.png",
@@ -1244,7 +1252,7 @@
     "slug": "siding",
     "shortTitle": "Revestimiento",
     "title": "Instalación y reemplazo de revestimiento en Chesterfield y Richmond, VA",
-    "metaTitle": "Revestimiento (siding) en Richmond VA | MAS Contractors",
+    "metaTitle": "Revestimiento (siding) en Chesterfield y Richmond VA | MAS Contractors",
     "metaDescription": "Instalación y reemplazo de revestimiento en Chesterfield, Richmond, Midlothian y Henrico VA: fibrocemento James Hardie, vinilo y LP SmartSide.",
     "heroText": "Proteja el exterior de su casa y mejore su fachada con una instalación de revestimiento profesional.",
     "img": "/gallery/Siding.jpeg",
@@ -1404,6 +1412,10 @@
     },
     "faq": [
       {
+        "question": "¿Necesito permiso para cambiar el revestimiento en el condado de Chesterfield?",
+        "answer": "Cambiar el revestimiento de una casa unifamiliar por un material equivalente no necesita permiso en el condado de Chesterfield. Las reparaciones estructurales sí lo necesitan."
+      },
+      {
         "question": "¿Cuál es el mejor revestimiento para casas en Richmond, VA?",
         "answer": "El revestimiento de fibrocemento James Hardie es nuestra primera recomendación para el clima de Richmond. Resiste la humedad, los insectos, el fuego y la decoloración por el sol mucho mejor que el vinilo o la madera, y tiene garantía de 30 años. El vinilo es una opción más económica y de poco mantenimiento."
       },
@@ -1483,8 +1495,8 @@
   {
     "slug": "window-replacement",
     "shortTitle": "Ventanas",
-    "title": "Reemplazo de ventanas en Richmond, VA",
-    "metaTitle": "Reemplazo de ventanas en Richmond VA | MAS Contractors",
+    "title": "Reemplazo de ventanas en Chesterfield y Richmond, VA",
+    "metaTitle": "Reemplazo de ventanas en Chesterfield y Richmond VA | MAS Contractors",
     "metaDescription": "Reemplazo de ventanas en Richmond, Chesterfield y Glen Allen VA: ventanas de eficiencia energética con certificación ENERGY STAR. Presupuesto gratis.",
     "heroText": "Pague menos de energía y gane comodidad en su casa con ventanas nuevas de eficiencia energética.",
     "img": "/gallery/Windows.jpeg",
@@ -1534,6 +1546,10 @@
       ]
     },
     "faq": [
+      {
+        "question": "¿Necesito permiso para cambiar ventanas en el condado de Chesterfield?",
+        "answer": "Cambiar ventanas sin cambios estructurales no necesita permiso en una casa unifamiliar del condado de Chesterfield. Agrandar el hueco de una ventana o abrir uno nuevo sí."
+      },
       {
         "question": "¿Cuánto cuestan las ventanas de reemplazo en Richmond, VA?",
         "answer": "Depende de cuántas ventanas sean, su tamaño y estilo, el material del marco y si los huecos necesitan reparaciones al sacar las viejas. Le damos un presupuesto gratis con el precio desglosado por ventana, para que decida cuáles cambiar ahora y cuáles pueden esperar."
@@ -1739,8 +1755,8 @@
   {
     "slug": "door-installation",
     "shortTitle": "Puertas",
-    "title": "Instalación de puertas en Richmond, VA",
-    "metaTitle": "Instalación de puertas en Richmond VA | MAS Contractors",
+    "title": "Instalación de puertas en Chesterfield y Richmond, VA",
+    "metaTitle": "Instalación de puertas en Chesterfield y Richmond VA | MAS Contractors",
     "metaDescription": "Instalación de puertas en Richmond, Chesterfield y Midlothian VA: puertas de entrada, francesas, corredizas de vidrio e interiores. Presupuesto gratis.",
     "heroText": "Cause una gran primera impresión, y una segura, con una puerta instalada por profesionales.",
     "img": "/gallery/Doors.jpeg",
@@ -1790,6 +1806,10 @@
       ]
     },
     "faq": [
+      {
+        "question": "¿Necesito permiso para cambiar una puerta en el condado de Chesterfield?",
+        "answer": "Cambiar una puerta sin cambios estructurales no necesita permiso en una casa unifamiliar del condado de Chesterfield. Agrandar el hueco de una puerta o abrir uno nuevo sí."
+      },
       {
         "question": "¿Cuánto cuesta instalar una puerta en Richmond, VA?",
         "answer": "Depende de la puerta (interior o exterior, material, vidrio, herrajes) y del estado del marco y el hueco. Cada trabajo es diferente, así que le damos un presupuesto gratis con la mano de obra y los materiales desglosados con claridad."
@@ -1991,8 +2011,8 @@
   {
     "slug": "trim-carpentry",
     "shortTitle": "Molduras",
-    "title": "Molduras y carpintería de acabados en Richmond, VA",
-    "metaTitle": "Molduras y carpintería en Richmond VA | MAS Contractors",
+    "title": "Molduras y carpintería de acabados en Chesterfield y Richmond, VA",
+    "metaTitle": "Molduras y carpintería en Chesterfield y Richmond VA | MAS Contractors",
     "metaDescription": "Molduras y carpintería de acabados en Richmond, Chesterfield y Henrico VA: molduras de corona, techos artesonados, zócalos y muebles empotrados a medida.",
     "heroText": "Los detalles que hacen que una casa se sienta hecha a medida, con precisión de experto.",
     "img": "/gallery/Trim.jpeg",
@@ -2239,8 +2259,8 @@
   {
     "slug": "room-additions",
     "shortTitle": "Habitaciones nuevas",
-    "title": "Ampliaciones de habitaciones a medida en Richmond, VA",
-    "metaTitle": "Ampliación de habitaciones en Richmond VA | MAS Contractors",
+    "title": "Ampliaciones de habitaciones a medida en Chesterfield y Richmond, VA",
+    "metaTitle": "Ampliación de habitaciones en Chesterfield y Richmond VA | MAS Contractors",
     "metaDescription": "Ampliaciones de habitaciones en Richmond, Chesterfield y Midlothian VA: solariums, cuartos extra, conversión de garajes y sótanos terminados.",
     "heroText": "Cree el espacio extra que su familia necesita: solariums, cuartos extra, sótanos terminados y garajes convertidos.",
     "img": "/gallery/CustomRoomAdditions1.png",
@@ -2290,6 +2310,10 @@
       ]
     },
     "faq": [
+      {
+        "question": "¿Necesito permiso para un cuarto nuevo o un solarium en el condado de Chesterfield?",
+        "answer": "Sí. El condado de Chesterfield exige permiso de construcción para construir una ampliación y para convertir un deck o porche existente en solarium (Florida room)."
+      },
       {
         "question": "¿Puedo convertir mi garaje en espacio habitable en el condado de Chesterfield?",
         "answer": "Sí, con permiso de construcción: la lista de trabajos con permiso del condado de Chesterfield incluye convertir un garaje en espacio habitable, y el cuarto terminado tiene que cumplir el código de construcción residencial como cualquier otro espacio habitable. MAS Contractors gestiona la coordinación de permisos y el cumplimiento del código como parte del proyecto."
@@ -2489,8 +2513,8 @@
   {
     "slug": "tile-work",
     "shortTitle": "Azulejo",
-    "title": "Instalación de azulejo en Richmond, VA",
-    "metaTitle": "Instalación de azulejo en Richmond VA | MAS Contractors",
+    "title": "Instalación de azulejo en Chesterfield y Richmond, VA",
+    "metaTitle": "Instalación de azulejo en Chesterfield y Richmond VA | MAS Contractors",
     "metaDescription": "Instalación de azulejo en Richmond, Chesterfield y Henrico VA: duchas a medida, pisos, salpicaderos y cuartos de vapor en porcelana, mármol y gran formato.",
     "heroText": "Azulejo instalado con precisión que transforma cualquier superficie, desde duchas a medida hasta pisos de gran formato.",
     "img": "/gallery/TileGalery1.png",
@@ -2540,6 +2564,10 @@
       ]
     },
     "faq": [
+      {
+        "question": "¿Necesito permiso para poner azulejo nuevo en el condado de Chesterfield?",
+        "answer": "Los pisos nuevos no necesitan permiso en una casa unifamiliar del condado de Chesterfield. La tubería o los aparatos sanitarios nuevos detrás del azulejo, como mover el desagüe de una ducha, sí necesitan permiso."
+      },
       {
         "question": "¿Cuál es el mejor azulejo para una ducha en Richmond, VA?",
         "answer": "El porcelanato es nuestra opción habitual para las duchas de Richmond. Una pieza con absorción de agua de 0.5 % o menos (ASTM C373) puede certificarse como porcelanato. Revise las clasificaciones de desgaste y antideslizamiento del fabricante para pisos mojados. La piedra natural y el mármol son hermosos, pero necesitan el sellado y el cuidado que indica su proveedor, y una instalación más precisa."

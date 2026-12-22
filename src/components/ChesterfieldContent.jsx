@@ -11,7 +11,7 @@ import { Blueprint, HouseScene, PhotoStrip, TiltPhotos, SpecNum } from "./fx";
 // DPOR license and BBB accreditation. Project case studies wait for Raúl's
 // confirmed Chesterfield jobs (docs/preguntas-raul.md): the gallery's place
 // names are SEO labels, so photos here say what was built, never where.
-export default function ChesterfieldContent({ lang, t, services, strip }) {
+export default function ChesterfieldContent({ lang, t, services, strip, area }) {
     const href = (path) => localePath(lang, path);
     const withLicense = (s) => s.replace("{license}", BUSINESS.license.number);
     const ctaClass =
@@ -79,22 +79,26 @@ export default function ChesterfieldContent({ lang, t, services, strip }) {
                 <div className="container mx-auto px-6 lg:px-16">
                     <h2 className="fx-rise mb-4 text-center font-contrax text-3xl uppercase text-white md:text-5xl">{t.servicesTitle}</h2>
                     <p className="mx-auto mb-12 max-w-2xl text-center font-body text-gray-400">{t.servicesText}</p>
-                    <ul className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+                    {/* One card per service: what we do in this area and the county permit
+                        rule for it, so "deck builder Midlothian" finds a direct answer. */}
+                    <ul className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
                         {services.map((s, i) => (
                             <li key={s.slug} className="fx-rise">
                                 <Link
                                     href={href(`/services/${s.slug}`)}
-                                    className="group flex h-full items-center justify-between gap-4 rounded-2xl border border-white/10 bg-[#1e1e1e] px-6 py-5 font-body text-white transition-colors hover:border-secondary hover:text-secondary"
+                                    className="group flex h-full flex-col rounded-2xl border border-white/10 bg-[#1e1e1e] p-6 transition-colors hover:border-secondary"
                                 >
-                                    <span className="flex items-center gap-4">
-                                        <span aria-hidden="true" className="font-contrax text-xs tracking-[0.2em] text-secondary/70">{`MAS-${String(i + 1).padStart(2, "0")}`}</span>
-                                        {s.title}
-                                    </span>
-                                    <span aria-hidden="true" className="text-secondary transition-transform group-hover:translate-x-1">→</span>
+                                    <span aria-hidden="true" className="mb-3 font-contrax text-xs tracking-[0.2em] text-secondary/70">{`MAS-${String(i + 1).padStart(2, "0")}`}</span>
+                                    <h3 className="mb-3 font-contrax text-lg uppercase text-white transition-colors group-hover:text-secondary">
+                                        {s.shortTitle} {area.inArea} {t.areaName}
+                                    </h3>
+                                    <p className="mb-5 flex-1 font-body text-sm leading-relaxed text-white/75">{area.notes[s.slug]}</p>
+                                    <span className="font-body text-sm text-secondary">{area.cta} →</span>
                                 </Link>
                             </li>
                         ))}
                     </ul>
+                    <p className="mt-8 text-center font-body text-sm text-gray-500">{area.permitNote}</p>
                 </div>
             </section>
 
